@@ -82,10 +82,22 @@ Mimo wspomnianych postępów miniaturyzacji, napęd wciąż jest dość kosztown
 
 Takie decyzje projektantów mogły być powodowane tym, że dotychczasowo nano satelity wykonywały bardzo proste, krótkoterminowe misje. To jednak się zmienia, a załączony napęd zapewnia szereg możliwości:
 
-*Podnoszenie/utrzymywanie orbity (orbit-raising)*
-- Beihangkongshi-1 (12U, NPT30-I2-1U; 55 W, 0,8 mN): 2 wypalenia po 90 min → +700 m wysokości; po 11 wypaleniach łącznie >3 km @rafalskyi2021iodine (Fig. 4: "for each firing gives an altitude change between 200 m and 400 m at a thrust and power of about 0.8 mN and 55 W")
-- Beihangkongshi-1: "Manoeuvres 1A and 1B demonstrate that the propulsion system can be used for orbit maintenance to compensate for this drag." @rafalskyi2021iodine
-- EYE / SPHERE-1 (6U Sony, rezystojęt wodny Pale Blue): przedłużenie życia misji o ~2,5 roku @nasaSoa2026 (s. 88: "The water propulsion system is expected to prolong the satellite's life by 2.5 years.")
+
+*Utrzymywanie orbity*
+
+Niska oribta okołoziemska to obszar, w którym wciąż występuje szczątkowa atmosfera. Stawia ona opór na satelitach, i z czasem wytraca ich prędkość, tym samym obniżając orbite i prowadząc do upadku na ziemie.
+
+Zespołowi eksperymentalnej satelity Beihangkongshi-1 udało się, za pomocą silnika Halla, wykonać manewr podtrzymywania orbity:
+
+#rys("images/41586_2021_4015_Fig4_HTML.webp", [Wysokość orbity satelity w ciągu trzech miesięcy - manewry 1A i 1B pokazują powrót do oryginalnej wysokości @rafalskyi2021iodine.])
+
+W innym przypadku, napęd bazujący na wodzie pozwolił satelicie Star Sphere 1 przedłużyć swoją misje o 2,5 lat. @nasaSoa2026 (s. 83)
+
+
+*Podnoszenie orbity*
+
+Nano satelity są zazwyczaj wypuszczane jednocześnie, ze wspólnego kontenera na tej samej niskiej orbicie - napęd pozwala na jej podniesienie. Wspomniane wcześniej eksperymenty z satelitą Beihangkongshi-1 pozwoliły na wzniesienie orbity o 3 km.
+
 
 *Unikanie kolizji*
 - NorSat-TD: zdolność unikania kolizji jako cel misji @nasaSoa2026 (s. 89: "included a demonstration of satellite collision avoidance maneuvers") - [uwaga: wykonanie konkretnego manewru CA niewiadome; ref. SOTA dot. integracji testowej z 2021]
