@@ -24,7 +24,7 @@ Abstract of the thesis.
 
 #pagebreak()
 
-#outline(title: "Spis treści")
+#outline(title: "Spis treści", depth: 3)
 
 
 
@@ -71,57 +71,39 @@ Europejska Agencja Kosmiczna organizuje nawet zawody dla młodzieży w budowaniu
 
 === Nano-satelity a nano-silniki
 
-// Uwaga do numeracji stron:
-// @nasaSoa2026 -> strony drukowane rozdz. 4 (PDF ma ~55 str. okładki/wstępu przed nimi, np. str. 65 wyd. = str. 10 PDF)
-// @hsu2023compendium -> strony PDF = strony drukowane
+Mimo wspomnianych postępów miniaturyzacji, napęd wciąż jest dość kosztownym objętościowo elementem, z którego projektanci nano satelit często rezygnują. Wśród ponad trzech tysięcy łącznie wzniesionych nano satelit, jedyne \~280 posiada napęd @nanosatsDatabase.
 
-==== *Jak dużo nano-satów faktycznie ma napęd*
+// - zastrzeżenie: kryterium "propulsion module" w bazie niejawne - strona keyword "Propulsion" wlicza też żagle deorbitacyjne (NanoSail-D, LightSail) → 8% traktować raczej jako górną granicę @kuluPropulsionKeyword
+// - paradoks oferty: rynek rejestruje 336 systemów napędowych smallsat (2023), a ~92% floty nadal bez napędu @hsu2023compendium (s. 15)
 
-- 3417 nanosatów wyniesionych (do 31.07.2026), w tym tylko *279* z modułem napędowym → *ok. 8%* floty @nanosatsDatabase
-  - figura: "Total nanosatellites and CubeSats launched" - legenda: "Nanosats launched incl. launch failures" = 3417; "Nanosats with propulsion modules" = 279; "CubeSats launched to beyond LEO" = 37; "CubeSats launched incl. launch failures" = 3165
-  - // potencjalna figura do pracy: https://www.nanosats.eu/img/fig/Nanosats_total_2026-07-31.svg
-  - na wykresie linia napędów jest niemal płaska na tle eksponencjalnego wzrostu floty - napęd nie nadąża za tempem wynoszenia
-- niezależne potwierdzenie akademickie: "Nanosatellites launched with propulsion modules is 222, but here many could be unknown." → 222/2714 = *8,2%* (stan 30.09.2024) @kulu2024statistics (s. 3, sekcja 2.3)
-- względem samych CubeSatów ~9% (222 z 2381 "successfully to orbit") @kulu2024statistics (s. 3)
-- zastrzeżenie: kryterium "propulsion module" w bazie niejawne - strona keyword "Propulsion" wlicza też żagle deorbitacyjne (NanoSail-D, LightSail) → 8% traktować raczej jako górną granicę @kuluPropulsionKeyword
-- opinie z przeglądów: "very few have seen actual implementation in space" @krejci2018ieee (abstrakt, s. 362); "their limited propulsion capabilities have often been a constraint in achieving certain mission objectives" @alnaqbi2024review (abstrakt)
-- paradoks oferty: rynek rejestruje 336 systemów napędowych smallsat (2023), a ~92% floty nadal bez napędu @hsu2023compendium (s. 15)
-- kontekst floty: 3165 CubeSatów; rekord roczny 2025: 401; średnio 2021-2025 ~347/rok; tylko 37 CubeSatów poza LEO (w tym 18 interplanetarnych) @nanosatsDatabase (blok "Facts as of 2026 July 31" + figury)
-- form factor: dominanta 3U (>1300 wystrzelonych), dalej 6U (14,8%) i 1U (11,5%) @kulu2024statistics (Fig. 5, s. 5)
+> Czy ten wykres musi tu być, czy uwierzą po prostu mojemu cytowaniu?
 
-==== *Po co go wykorzystują jeśli już*
+#rys("images/Nanosats_total_2026-07-31.svg", [Łączna liczba nano satelit. Na jasno-zielono liczba satelit z napędem @nanosatsDatabase.])
 
-- *podnoszenie orbity (orbit-raising)*
-  - Beihangkongshi-1 (12U, NPT30-I2-1U; 55 W, 0,8 mN): 2 wypalenia po 90 min → +700 m wysokości; po 11 wypaleniach łącznie >3 km @rafalskyi2021iodine (Fig. 4: "for each firing gives an altitude change between 200 m and 400 m at a thrust and power of about 0.8 mN and 55 W")
-  - NorSat-TD (35 kg, SFL DEFIANT, NPT30-I2-1.5U): 26.01.2024 manewr podniesienia orbity - odzyskanie ~20 km straconych na drag @nosa2024norsattd ("...tente den norske nasjonale satellitten NorSat-TD rakettmotoren sin for å gå opp til en høyere bane")
-- *utrzymanie orbity (station-keeping / drag makeup)*
-  - Beihangkongshi-1: "Manoeuvres 1A and 1B demonstrate that the propulsion system can be used for orbit maintenance to compensate for this drag." @rafalskyi2021iodine
-  - EYE / SPHERE-1 (6U Sony, rezystojęt wodny Pale Blue): przedłużenie życia misji o ~2,5 roku @nasaSoa2026 (s. 88: "The water propulsion system is expected to prolong the satellite's life by 2.5 years.")
-- *unikanie kolizji*
-  - NorSat-TD: zdolność unikania kolizji jako cel misji @nasaSoa2026 (s. 89: "included a demonstration of satellite collision avoidance maneuvers") - [uwaga: wykonanie konkretnego manewru CA niewiadome; ref. SOTA dot. integracji testowej z 2021]
-  - GMS-T (Enpulsion Micro R3): "propulsive capability for collision avoidance" @nasaSoa2026 (s. 86)
-  - Beihangkongshi-1: "In addition, all firings are representative of collision avoidance manoeuvres." @rafalskyi2021iodine
-- *deorbitacja końca misji*
-  - UWE-4 (1U, NanoFEEP): obniżenie orbity (2020) - pierwsza deorbitacja EP na 1U @kramer2020uwe4 @nasaSoa2026 (s. 86)
-  - NanoAvionics EPSS: "provides satellites with decommissioning utility at the end of mission, meeting the space debris mitigation requirements of ESA and NASA" @hsu2023compendium (s. 132)
-  - bezpaliwowo: NanoSail-D2 - żagiel 10 m² z orbity 650 km → reentrja po 240 dniach @nasaSoa2026 (s. 102)
-- *formacje / rendezvous*
-  - CanX-4 i CanX-5: autonomiczne utrzymywanie formacji od 1 km do 50 m separacji @nasaSoa2026 (s. 77)
-  - CPOD (2×3U, VACCO R236fa): zbliżenie z 997 km do minimum 0,36 km @nasaSoa2026 (s. 78)
-  - GOMX-4B (NanoProp 6U): demonstracja lotu formacyjnego (2018) @nasaSoa2026 (s. 77)
-- *misje poza LEO*
-  - MarCO-A/B: 5 manewrów TCM w trasie do Marsa + przekaźnik telemetrii EDL InSight (XI 2018) @nasaSoa2026 (s. 78) @jpl2018marco
-  - Lunar IceCube i LunaH-Map (6U, Artemis I): BIT-3 (jod stały) jako napęd główny transferu księżycowego @nasaSoa2026 (s. 89-90); LunaH-Map padł przez zablokowany zawór zbiornika - lekcja dla kwalifikacji @nasa2023lunahmap
-- puenta: "iodine enables substantial system miniaturization and simplification, which provides small satellites and satellite constellations with new capabilities for deployment, collision avoidance, end-of-life disposal and space exploration" @rafalskyi2021iodine (abstrakt)
+Takie decyzje projektantów mogły być powodowane tym, że dotychczasowo nano satelity wykonywały bardzo proste, krótkoterminowe misje. To jednak się zmienia, a załączony napęd zapewnia szereg możliwości:
 
-*De-orbitacja*
-- czy obecnie jest problemem, że trzeba je projektować tak, żeby same sie deorbitowały? czy gdyby miały zdolność do świadomego deorbitowania, to mogłyby tam siedzieć dłużej?
+*Podnoszenie/utrzymywanie orbity (orbit-raising)*
+- Beihangkongshi-1 (12U, NPT30-I2-1U; 55 W, 0,8 mN): 2 wypalenia po 90 min → +700 m wysokości; po 11 wypaleniach łącznie >3 km @rafalskyi2021iodine (Fig. 4: "for each firing gives an altitude change between 200 m and 400 m at a thrust and power of about 0.8 mN and 55 W")
+- Beihangkongshi-1: "Manoeuvres 1A and 1B demonstrate that the propulsion system can be used for orbit maintenance to compensate for this drag." @rafalskyi2021iodine
+- EYE / SPHERE-1 (6U Sony, rezystojęt wodny Pale Blue): przedłużenie życia misji o ~2,5 roku @nasaSoa2026 (s. 88: "The water propulsion system is expected to prolong the satellite's life by 2.5 years.")
+
+*Unikanie kolizji*
+- NorSat-TD: zdolność unikania kolizji jako cel misji @nasaSoa2026 (s. 89: "included a demonstration of satellite collision avoidance maneuvers") - [uwaga: wykonanie konkretnego manewru CA niewiadome; ref. SOTA dot. integracji testowej z 2021]
+- GMS-T (Enpulsion Micro R3): "propulsive capability for collision avoidance" @nasaSoa2026 (s. 86)
+- Beihangkongshi-1: "In addition, all firings are representative of collision avoidance manoeuvres." @rafalskyi2021iodine
+
+*Deorbitacja końca misji*
+- UWE-4 (1U, NanoFEEP): obniżenie orbity (2020) - pierwsza deorbitacja EP na 1U @kramer2020uwe4 @nasaSoa2026 (s. 86)
+
+> Czy obecnie jest problemem, że trzeba je projektować tak, żeby same sie deorbitowały? czy gdyby miały zdolność do świadomego deorbitowania, to mogłyby tam siedzieć dłużej?
 - regulacje wymagają *rezultatu* (zejścia z LEO w limicie czasu), nie narzucają środka - pasywna samodeorbitacja to tylko jeden z wariantów:
   - FCC 22-74 (IX 2022): "space stations ending their mission in, or passing through, the LEO region below 2000 km altitude and planning disposal through uncontrolled atmospheric re-entry to complete disposal as soon as practicable following end of mission, and no later than five years after the end of mission" @fcc2022deorbit (¶18; 47 CFR § 25.283(e))
   - kluczowa definicja: "end of mission" = "the time at which the individual spacecraft is no longer capable of conducting collision avoidance maneuvers" → satelita z napędem sam decyduje, kiedy startuje 5-letni zegar @fcc2022deorbit (¶18)
   - obowiązuje też satelity non-US z dostępem do rynku USA; w życie 09.09.2024, wymóg od 29.09.2024 (wcześniej 2-letnie grandfathering) @fcc2025guide
   - ESA (wewnętrzne wymogi, XI 2023): faza disposal w LEO skrócona "from 25 to a maximum of five years", P(sukcesu) > 90%, dodatkowe wymogi dla konstelacji @esoc2023requirements; Zero Debris Charter (2023) - niewiążący, cel na 2030 @esa2023charter
-  - IADC 5.3.2 i ODMSP pkt 4-1.b: klasyczne 25 lat - wciąż standard poza FCC/ESA @iadc2025guidelines @usg2019odmsp
+
+> Dalsze notatkie o deorbitacji
+
 - bez napędu zgodność z 5 latami = praca nisko → krótka misja:
   - CubeSat 1-3U: start \<400 km → życie \<6 mies.; >550 km → >5 lat niezależnie od aktywności słonecznej @russell2026lifetime
   - CubeSat 5 kg (i = 30°): 500 km → 7,4 lat; 550 km → 15,8; 600 km → 31,8; 650 km → 61,4 lat @brito2015decay (tab. 1-3); wniosek autorów: "the maximum altitude at which this satellite can be allocated is around 550 km" dla zgodności z europejskim kodem
@@ -132,6 +114,44 @@ Europejska Agencja Kosmiczna organizuje nawet zawody dla młodzieży w budowaniu
   - typowy cykl misji z EP: "orbit raising, orbit maintenance, and de-orbit" @nasaSoa2026 (s. 95-96)
   - dla CubeSatów naukowych FCC przewiduje zwolnienia case-by-case (NASA SMD opiera deorbitację na naturalnym opadzie) @fcc2025guide
 - praktyka (ESA SER 2026): 88-99% satelitów \<1000 kg kończących misję od 2020 spełnia 25-letnią regułę - ale głównie *naturalnie* (niska orbita); przy progu 5 lat z niezgodnych naprawia zgodność tylko 5-35% @esa2026ser (Exec. Summary s. 5-6; Fig. 6.28)
+
+*Formacje / rendezvous*
+- CanX-4 i CanX-5: autonomiczne utrzymywanie formacji od 1 km do 50 m separacji @nasaSoa2026 (s. 77)
+- CPOD (2×3U, VACCO R236fa): zbliżenie z 997 km do minimum 0,36 km @nasaSoa2026 (s. 78)
+- GOMX-4B (NanoProp 6U): demonstracja lotu formacyjnego (2018) @nasaSoa2026 (s. 77)
+
+
+*Misje poza niską orbitą ziemi*
+
+- MarCO-A/B: 5 manewrów TCM w trasie do Marsa + przekaźnik telemetrii EDL InSight (XI 2018) @nasaSoa2026 (s. 78) @jpl2018marco
+- Lunar IceCube i LunaH-Map (6U, Artemis I): BIT-3 (jod stały) jako napęd główny transferu księżycowego @nasaSoa2026 (s. 89-90); LunaH-Map padł przez zablokowany zawór zbiornika - lekcja dla kwalifikacji @nasa2023lunahmap
+
+> zajebiste, można dać ich obrazki
+
+
+
+== Przegląd literatury
+
+// ABIE-X: On-orbit proof-of-concept experiment of air-breathing ion engine
+// Ziomki twierdzą że "Very low Earth orbit" jeszcze nie śmiga bo jest opór powietrza, a oni zrobią silnik co będzie na tym działał
+// https://www.sciencedirect.com/science/article/pii/S0094576526003620
+
+// Electric propulsion for satellites and spacecraft: established technologies and novel approaches
+//
+// https://vpn.student.pwr.edu.pl/https//iopscience.iop.org/article/10.1088/0963-0252/25/3/033002/meta
+
+// Electric propulsion for small satellites
+//
+// https://vpn.student.pwr.edu.pl/https//iopscience.iop.org/article/10.1088/0741-3335/57/1/014005
+
+// Electric propulsion: comparisons between different concepts
+//
+// https://vpn.student.pwr.edu.pl/https///iopscience.iop.org/article/10.1088/0741-3335/53/12/124011
+
+// Plasma propulsion for telecommunication satellites
+//
+// https://iopscience.iop.org/article/10.1088/1742-6596/1326/1/012001
+
 
 ==== *Jakie technologie napędu wykorzystują, jak często, i czemu takie a nie inne. Jakie są trendy wzrostowo-spadkowe wykorzystania*
 
@@ -166,12 +186,6 @@ Europejska Agencja Kosmiczna organizuje nawet zawody dla młodzieży w budowaniu
 // SZKIC - notatki, docelowo przerobić na pełną prozę.
 // Układ: potrzeba -> stan ogólny -> co lata -> kierunki -> wyzwania -> puenta.
 
-*Dlaczego nanosatelita potrzebuje napędu:*
-- funkcje: podnoszenie orbity (orbit-raising), utrzymanie orbity (station-keeping), unikanie kolizji, formacje i podloty, deorbitacja końca misji, trajektorie międzyplanetarne @krejci2018ieee @nasaSoa2026
-- wymóg regulatorowy: FCC (IX 2022) - deorbitacja w ≤ 5 lat po zakończeniu misji dla satelitów z licencją FCC; napęd (lub mechanizm bezpaliwowy) staje się wymogiem projektowym @fcc2022deorbit
-- realne przypadki: UWE-4 (1U) - *obniżenie orbity* (demonstracja deorbitacji; ~5 µN z eksperymentu rotacji) - NIE faktyczny unik kolizji @kramer2020uwe4 @nasaSoa2026 (s. 86); NorSat-TD - napęd NPT30-I2: zdolność unikania kolizji jako cel misji + realny manewr podniesienia orbity (+~20 km, 01.2024) @nasaSoa2026 (s. 89) @nosa2024norsattd; LituanicaSAT-2 - EPSS na ADN: korekta orientacji, unik kolizji, wydłużenie życia @nasaSoa2026 (s. 73)
-- kontekst rynkowy: 3417 nanosatelitów wyniesionych do VII 2026, spodziewane tysiące kolejnych @nanosatsDatabase - napęd wciąż tylko u mniejszości floty, jego udział rośnie @hsu2023compendium
-
 *Zakresy parametrów urządzeń dla smallsatów (NASA SOTA 2026):* @nasaSoa2026
 - cold gas: 10 µN - 3.6 N, I~sp~ 40-110 s
 - elektrotermiczne: 0.1 mN - 1 N, I~sp~ 20-350 s
@@ -179,14 +193,6 @@ Europejska Agencja Kosmiczna organizuje nawet zawody dla młodzieży w budowaniu
 - silnik jonowy z siatkami (GIT): 0.1-20 mN, I~sp~ 500-3000 s
 - Hall: 0.25-55 mN, I~sp~ 200-1920 s
 - PPT/VAT: 4-500 µN, I~sp~ 87-3200 s
-
-*Stan ogólny (rynek i dojrzałość):*
-- liczba systemów napędowych dla smallsatów w compendium Aerospace: 115 (2019) → 336 (2023); elektrycznych 155, chemicznych 167 @hsu2023compendium
-- dojrzałość: chemiczne \~37% z TRL ≥ 7, elektryczne \~16% - EP dogania, ale wolniej @hsu2023compendium
-- EP: impuls całkowity rząd wielkości wyższy niż chemiczne, ale siła \< 75 mN/kW mocy i wymóg wielogodzinnej pracy @nasaSoa2026 @mazouffre2016ep
-- klasa nanosatelity: 1-10 kg, \~100 W mocy na busa - dla napędu realnie zostaje pojedyncze - kilkadziesiąt W @hsu2023compendium
-- TRL-e samoraportowane przez producentów, trudne do weryfikacji -> NASA SOTA klasyfikuje urządzenia po "Progress toward Mission Infusion": Concept / In-Development / Engineering-to-Flight / Flight-Demonstrated @nasaSoa2026
-- rynek przesycony ("over-abundance"): duplikaty technologii u wielu producentów, churn i przejęcia start-upów @hsu2023compendium
 
 *Co realnie lata (technologie + przykłady):*
 - cold gas - dominanta liczbowo; MarCO (2018): pierwsze międzyplanetarne napędzane CubeSaty, VACCO MiPS (mikrotechnologia ChEMS™), R236fa, 8 × 25 mN, 755 N·s, ΔV 40 m/s @vaccoMarco @hsu2023compendium (s. 110) @nasaSoa2026
@@ -214,27 +220,6 @@ Europejska Agencja Kosmiczna organizuje nawet zawody dla młodzieży w budowaniu
 - kwalifikacja: brak standardów TRL/kwalifikacji dedykowanych mikro-napędom @hsu2023compendium @nasaSoa2026
 - puenta: FEEP i GIT na jodzie przeszły z pokazów do operacyjnej fazy; silniki jonowe w technologii MEMS z siatkami dopiero wchodzą - stąd potrzeba charakterystyki prototypu (ta praca)
 
-== Przegląd literatury
-
-// ABIE-X: On-orbit proof-of-concept experiment of air-breathing ion engine
-// Ziomki twierdzą że "Very low Earth orbit" jeszcze nie śmiga bo jest opór powietrza, a oni zrobią silnik co będzie na tym działał
-// https://www.sciencedirect.com/science/article/pii/S0094576526003620
-
-// Electric propulsion for satellites and spacecraft: established technologies and novel approaches
-//
-// https://vpn.student.pwr.edu.pl/https//iopscience.iop.org/article/10.1088/0963-0252/25/3/033002/meta
-
-// Electric propulsion for small satellites
-//
-// https://vpn.student.pwr.edu.pl/https//iopscience.iop.org/article/10.1088/0741-3335/57/1/014005
-
-// Electric propulsion: comparisons between different concepts
-//
-// https://vpn.student.pwr.edu.pl/https///iopscience.iop.org/article/10.1088/0741-3335/53/12/124011
-
-// Plasma propulsion for telecommunication satellites
-//
-// https://iopscience.iop.org/article/10.1088/1742-6596/1326/1/012001
 
 = Zagadnienie
 
