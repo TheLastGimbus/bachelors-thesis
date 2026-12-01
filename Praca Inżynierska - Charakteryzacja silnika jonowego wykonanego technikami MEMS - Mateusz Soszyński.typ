@@ -2,6 +2,9 @@
 
 #show: thesis
 
+// works best with screens captured on half of my home monitor, in 140% terminal size
+#let terminal-oc-font-size = 10pt
+
 #title-page(
   "Charakteryzacja silnika jonowego wykonanego technikami MEMS",
   "Mateusz Soszyński",
@@ -322,11 +325,12 @@ Nasze stanowisko znajdowało się w budynku M6-bis na ul. Długiej.
 
 tak @quadrupole ale też nie @quadrupoleFork
 
-#figure(terminal(read("images/oc-ut61-1.txt"), font-size: 10pt), caption: [Zapytanie o zaimplementowanie komunikacji z miernikiem UT61E+.]),
+#figure(terminal(read("images/oc-qp-ut61-1.txt"), font-size: terminal-oc-font-size), kind: image, caption: [Zapytanie o zaimplementowanie komunikacji z miernikiem UT61E+ w quadrupole.]),
 
 #figure(
-  terminal(read("images/oc-ut61-2.txt"), font-size: 10pt),
-  caption: [LLM odkodowujący protokół komunikacji z miernikiem.],
+  terminal(read("images/oc-qp-ut61-2.txt"), font-size: terminal-oc-font-size),
+  kind: image,
+  caption: [LLM samodzielnie odkodowujący protokół komunikacji z miernikiem.],
 )
 
 ==== Próżniomierz jako alternatywa dla przepływomierza
@@ -335,13 +339,34 @@ tak @quadrupole ale też nie @quadrupoleFork
 
 === Automatyczna kontrola zaworu
 
+==== Projekt części mechanicznych
+
 #grid(
   columns: 2,
   rys("images/kretacz/krecidlo.png", "krecidlo"), rys("images/kretacz/nad-krecidlo.png", "krecidlo"),
   rys("images/kretacz/trzymak-dol.png", "dol"), rys("images/kretacz/all.png", "all"),
 )
 
+==== Kod sterownika
+
+> prompt kodu sterownika
+
+#figure(terminal(read("images/oc-kretacz-1.txt"), font-size: 8pt), kind: image, caption: [Zapytanie do OpenCode o sterownik do automatycznej kontroli zaworu.])
+
+> komendy sterujące zaworem
+
+#figure(terminal(read("images/oc-kretacz-2.txt"), font-size: 8pt), kind: image, caption: [Notatki LLM'a o implementacji zaworu.])
+
+> dodanie sterownika do quadrupole
+
+#figure(terminal(read("images/oc-qp-kretacz-1.txt"), font-size: terminal-oc-font-size), kind: image, caption: [Zapytanie do OpenCode o implementacje sterownika zaworu w quadrupole.])
+
+
+==== Kalibracja ADC w Arduino
+
 #rys("kretacz/em_vs_arduino.png", "Napięcie na mierniku EuroMeasure w funkcji napięcia odczytanego przez Arduino")
+
+
 
 == Pomiary
 

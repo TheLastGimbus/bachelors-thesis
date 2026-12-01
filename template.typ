@@ -201,13 +201,13 @@
     },
 )
 
-#let terminal(ansi-body, font-size: 1em) = {
-  set align(left)
-  ansi-render(
+#let terminal(ansi-body, font-size: 1em) = box()[
+  #set align(left)
+  #ansi-render(
     ansi-body,
     clip: true,
     font: none,
     size: font-size,
     inset: font-size,
   )
-}
+]
