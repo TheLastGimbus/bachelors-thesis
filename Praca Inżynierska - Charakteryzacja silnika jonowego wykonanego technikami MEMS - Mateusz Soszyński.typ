@@ -235,11 +235,27 @@ Mimo ogromu przestrzeni na orbicie ziemi, unikanie kolizji może być konieczne 
 
 = Zagadnienie
 
+Tutaj, z tego co pamiętam, musi być opisane co będe robił? nie wiem xd
 
 
 = Charakteryzacja
 
+Przeprowadzenie charakteryzacji silnika wymagało od nas wpierw przygotowania stanowiska pomiarowego. Większość standardowych przyrządów była dostępna na miejscu, jednak żeby z nimi pracować, musieliśmy opracować autorskie rozwiązania:
+- obudowę silnika, drukowaną w 3D
+- oprogramowanie do zbierania pomiarów z mierników
+- automatyczną kontrole zaworu komory próżniowej
+
+
 == Stanowisko pomiarowe
+
+Nasze stanowisko miało miejsce w budynku M6-bis na ul. Długiej. Jego elementy:
+1. Komora próżniowa
+2. Próżniomierz
+3. Zasilacz wysoko-napięciowy
+4. Zestaw multimetrów
+5. Komputer
+
+> narysować legende na tym rysunku
 
 #rys("images/stanowisko.jpg", "Całe stanowisko pomiarowe")
 
