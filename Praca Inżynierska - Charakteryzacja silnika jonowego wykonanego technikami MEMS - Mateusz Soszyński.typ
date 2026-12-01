@@ -87,7 +87,7 @@ Takie decyzje projektantów mogły być powodowane tym, że dotychczasowo nano s
 
 Niska oribta okołoziemska to obszar, w którym wciąż występuje szczątkowa atmosfera. Stawia ona opór na satelitach, i z czasem wytraca ich prędkość, tym samym obniżając orbite i prowadząc do upadku na ziemie.
 
-Zespołowi eksperymentalnej satelity Beihangkongshi-1 udało się, za pomocą silnika Halla, wykonać manewr podtrzymywania orbity:
+Zespołowi eksperymentalnej nano satelity Beihangkongshi-1 udało się, za pomocą silnika Halla, wykonać manewr podtrzymywania orbity:
 
 #rys("images/41586_2021_4015_Fig4_HTML.webp", [Wysokość orbity satelity w ciągu trzech miesięcy - manewry 1A i 1B pokazują powrót do oryginalnej wysokości @rafalskyi2021iodine.])
 
@@ -96,13 +96,13 @@ W innym przypadku, napęd bazujący na wodzie pozwolił satelicie Star Sphere 1 
 
 *Podnoszenie orbity*
 
-Nano satelity są zazwyczaj wypuszczane jednocześnie, ze wspólnego kontenera na tej samej niskiej orbicie - napęd pozwala na jej podniesienie. Wspomniane wcześniej eksperymenty z satelitą Beihangkongshi-1 pozwoliły na wzniesienie orbity o 3 km.
+Nano satelity są zazwyczaj wypuszczane jednocześnie, ze wspólnego kontenera na tej samej niskiej orbicie - napęd pozwala na jej podniesienie. Wspomniane wcześniej eksperymenty z nano satelitą Beihangkongshi-1 pozwoliły na wzniesienie orbity o 3 km.
 
 
 *Unikanie kolizji*
-- NorSat-TD: zdolność unikania kolizji jako cel misji @nasaSoa2026 (s. 89: "included a demonstration of satellite collision avoidance maneuvers") - [uwaga: wykonanie konkretnego manewru CA niewiadome; ref. SOTA dot. integracji testowej z 2021]
-- GMS-T (Enpulsion Micro R3): "propulsive capability for collision avoidance" @nasaSoa2026 (s. 86)
-- Beihangkongshi-1: "In addition, all firings are representative of collision avoidance manoeuvres." @rafalskyi2021iodine
+
+Mimo ogromu przestrzeni na orbicie ziemi, unikanie kolizji może być konieczne w przypadku licznie zgrupowanych konstelacji, jak np. Starlink. Takie możliwości zaprezentowały np. NorSat-TD, GSM-T @nasaSoa2026 (s. 86, 89), czy wspomniana wcześniej Beihangkongshi-1 @rafalskyi2021iodine.
+
 
 *Deorbitacja końca misji*
 - UWE-4 (1U, NanoFEEP): obniżenie orbity (2020) - pierwsza deorbitacja EP na 1U @kramer2020uwe4 @nasaSoa2026 (s. 86)
