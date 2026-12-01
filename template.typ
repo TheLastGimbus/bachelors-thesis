@@ -188,14 +188,14 @@
         )
       }
     })
-    let legenda = oznaczenia
-      .enumerate(start: 1)
-      .filter(((i, o)) => "opis" in o)
-      .map(((i, o)) => box(str(i) + " – " + o.opis))
-    if legenda.len() > 0 {
-      set par(justify: false, first-line-indent: 0pt)
-      align(center, legenda.join(legend-separator))
-    }
   },
-  caption: cap,
+  caption: cap
+    + {
+      set par(justify: false)
+      oznaczenia
+        .enumerate(start: 1)
+        .filter(((i, o)) => "opis" in o)
+        .map(((i, o)) => box(str(i) + " – " + o.opis))
+        .join(legend-separator)
+    },
 )
