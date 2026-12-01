@@ -78,7 +78,10 @@ Mimo wspomnianych postępów miniaturyzacji, napęd wciąż jest dość kosztown
 
 > Czy ten wykres musi tu być, czy uwierzą po prostu mojemu cytowaniu?
 
-#rys("images/Nanosats_total_2026-07-31.svg", [Łączna liczba nano satelit. Na jasno-zielono liczba satelit z napędem @nanosatsDatabase.])
+#rys(
+  "images/Nanosats_total_2026-07-31.svg",
+  [Łączna liczba nano satelit. Na jasno-zielono liczba satelit z napędem @nanosatsDatabase.],
+)
 
 Takie decyzje projektantów mogły być powodowane tym, że dotychczasowo nano satelity wykonywały bardzo proste, krótkoterminowe misje. To jednak się zmienia, a załączony napęd zapewnia szereg możliwości:
 
@@ -89,7 +92,10 @@ Niska oribta okołoziemska to obszar, w którym wciąż występuje szczątkowa a
 
 Zespołowi eksperymentalnej nano satelity Beihangkongshi-1 udało się, za pomocą silnika Halla, wykonać manewr podtrzymywania orbity:
 
-#rys("images/41586_2021_4015_Fig4_HTML.webp", [Wysokość orbity satelity w ciągu trzech miesięcy - manewry 1A i 1B pokazują powrót do oryginalnej wysokości @rafalskyi2021iodine.])
+#rys(
+  "images/41586_2021_4015_Fig4_HTML.webp",
+  [Wysokość orbity satelity w ciągu trzech miesięcy - manewry 1A i 1B pokazują powrót do oryginalnej wysokości @rafalskyi2021iodine.],
+)
 
 W innym przypadku, napęd bazujący na wodzie pozwolił satelicie Star Sphere 1 przedłużyć swoją misje o 2,5 lat. @nasaSoa2026 (s. 83)
 
