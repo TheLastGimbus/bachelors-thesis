@@ -370,6 +370,12 @@ tak @quadrupole ale też nie @quadrupoleFork
 
 == Pomiary
 
+=== Wygrzewanie silnika
+
+=== Charakterystyki prądowo-napięciowe
+
+tak
+
 == Wnioski z pomiarów
 
 
