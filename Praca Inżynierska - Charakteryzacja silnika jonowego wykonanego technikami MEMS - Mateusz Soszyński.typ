@@ -248,16 +248,21 @@ Przeprowadzenie charakteryzacji silnika wymagało od nas wpierw przygotowania st
 
 == Stanowisko pomiarowe
 
-Nasze stanowisko miało miejsce w budynku M6-bis na ul. Długiej. Jego elementy:
-1. Komora próżniowa
-2. Próżniomierz
-3. Zasilacz wysoko-napięciowy
-4. Zestaw multimetrów
-5. Komputer
+Nasze stanowisko znajdowało się w budynku M6-bis na ul. Długiej.
 
-> narysować legende na tym rysunku
-
-#rys("images/stanowisko.jpg", "Całe stanowisko pomiarowe")
+#rys-oznaczony(
+  "images/stanowisko.jpg",
+  "Całe stanowisko pomiarowe",
+  (
+    (x: 50%, y: 45%, opis: "Komora próżniowa"),
+    (x: 9%, y: 53%, opis: "Próżniomierz"),
+    (x: 78%, y: 14%, opis: "Zasilacz wysokonapięciowy"),
+    (x: 75%, y: 75%, opis: "Multimetry"),
+    (x: 18%, y: 70%, opis: "Komputer"),
+    (x: 18%, y: 18%, opis: "Woltomierz EuroMeasure"),
+    (x: 40%, y: 18%, opis: "Zailacz do EuroMeasure"),
+  ),
+)
 
 === Obudowa silnika
 

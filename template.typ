@@ -136,3 +136,67 @@
 ]
 
 #let rys(path, cap, ..imgArgs) = figure(image(path, ..imgArgs), caption: cap)
+
+// Kulka z numerem nakładana na obrazek w `rys-oznaczony`. x i y to pozycja środka
+// kulki w procentach szerokości/wysokości obrazka. Jawne `top + left` jest ważne:
+// bez niego place kotwiczy się w pozycji przepływu (za obrazkiem), nie w rogu
+// kontenera.
+#let oznacznik(n, x, y, r, border-color, background-color, text-color) = place(
+  top + left,
+  dx: x - r,
+  dy: y - r,
+  circle(
+    radius: r,
+    fill: background-color,
+    stroke: r * 0.1 + border-color,
+    inset: 0pt,
+    align(center + horizon, text(
+      fill: text-color,
+      weight: "bold",
+      str(n),
+    )),
+  ),
+)
+
+// Jak `rys`, tylko że na obrazku są nakładane numerki, a pod nim legenda.
+// Obrazek nie jest edytowany — kulki to nakładka rysowana przez Typsta.
+// oznaczenia to dicty z nazwanymi kluczami: (x: 50%, y: 50%) + opcjonalny
+// `opis` — wpisy z opisem tworzą legendę "numer – opis" pod rysunkiem.
+// Numery kulek (1, 2, ...) nadawane są automatycznie, wg kolejności na liście.
+#let rys-oznaczony(
+  path,
+  cap,
+  oznaczenia,
+  width: 100%,
+  radius: 10pt,
+  border-color: black,
+  background-color: white,
+  text-color: black,
+  legend-separator: ", ",
+) = figure(
+  {
+    block(width: width, breakable: false, {
+      image(path, width: 100%)
+      for (i, o) in oznaczenia.enumerate(start: 1) {
+        oznacznik(
+          i,
+          o.x,
+          o.y,
+          radius,
+          border-color,
+          background-color,
+          text-color,
+        )
+      }
+    })
+    let legenda = oznaczenia
+      .enumerate(start: 1)
+      .filter(((i, o)) => "opis" in o)
+      .map(((i, o)) => box(str(i) + " – " + o.opis))
+    if legenda.len() > 0 {
+      set par(justify: false, first-line-indent: 0pt)
+      align(center, legenda.join(legend-separator))
+    }
+  },
+  caption: cap,
+)
