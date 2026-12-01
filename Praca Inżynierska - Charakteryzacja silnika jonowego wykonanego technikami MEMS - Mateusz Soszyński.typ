@@ -27,7 +27,7 @@ Abstract of the thesis.
 
 #pagebreak()
 
-#outline(title: "Spis treści", depth: 3)
+#outline(title: "Spis treści")
 
 
 
