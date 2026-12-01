@@ -303,13 +303,17 @@ Nasze stanowisko znajdowało się w budynku M6-bis na ul. Długiej.
 
 #grid(
   columns: 2,
-  rys("images/3d-enc/pic-all.jpg", "tak"), rys("images/3d-enc/pic-all-zoom.jpg", "tak"),
+  rys("images/3d-enc/pic-goldpin_hs-3.jpg", "tak"), rys("images/3d-enc/pic-all.jpg", "tak"),
 )
 
-#grid(
-  columns: 2,
-  rys("images/3d-enc/pic-goldpin_hs-2.jpg", "tak"), rys("images/3d-enc/pic-goldpin_hs-3.jpg", "tak"),
-)
+#rys-oznaczony("images/3d-enc/pic-all-zoom.jpg", "Wewnętrzna konstrukcja silnika", radius: 8pt, (
+  (x: 75%, y: 60%, opis: "Katoda"),
+  (x: 55%, y: 55%, opis: "Anoda"),
+  (x: 33%, y: 50%, opis: "Anty-katoda"),
+  (x: 80%, y: 33%, opis: "Siatka filtrująca jony"),
+  (x: 75%, y: 27%, opis: "Sonda wychwytująca jony"),
+  (x: 55%, y: 75%, opis: "Miejsce na magnes"),
+)),
 
 
 === Urządzenia do pomiarów elektrycznych i ich automatyzacja
