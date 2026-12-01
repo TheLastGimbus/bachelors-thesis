@@ -316,7 +316,20 @@ Nasze stanowisko znajdowało się w budynku M6-bis na ul. Długiej.
 )),
 
 
-=== Urządzenia do pomiarów elektrycznych i ich automatyzacja
+=== Urządzenia do pomiarów i ich automatyzacja
+
+==== Oprogramowanie "quadrupole"
+
+tak @quadrupole ale też nie @quadrupoleFork
+
+#figure(terminal(read("images/oc-ut61-1.txt"), font-size: 10pt), caption: [Zapytanie o zaimplementowanie komunikacji z miernikiem UT61E+.]),
+
+#figure(
+  terminal(read("images/oc-ut61-2.txt"), font-size: 10pt),
+  caption: [LLM odkodowujący protokół komunikacji z miernikiem.],
+)
+
+==== Próżniomierz jako alternatywa dla przepływomierza
 
 #rys("sccm equals f(U_prozniomiez)/fit-log-log.png", "Funkcja strumienia masy w zależności od ciśnienia w komorze")
 

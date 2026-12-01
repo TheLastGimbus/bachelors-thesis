@@ -1,4 +1,5 @@
 // Szablon pracy dyplomowej – PWr, W12 WEFiM (wzór strony tytułowej: inz_pl_w12n.docx)
+#import "@preview/ansi-render:0.9.2": *
 
 #let thesis(body) = {
   // Official .docx template uses "EB Garamond", but i like liberation :)
@@ -199,3 +200,14 @@
         .join(legend-separator)
     },
 )
+
+#let terminal(ansi-body, font-size: 1em) = {
+  set align(left)
+  ansi-render(
+    ansi-body,
+    clip: true,
+    font: none,
+    size: font-size,
+    inset: font-size,
+  )
+}
