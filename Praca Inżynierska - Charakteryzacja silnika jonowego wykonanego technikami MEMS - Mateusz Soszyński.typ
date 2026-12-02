@@ -1,4 +1,5 @@
 #import "template.typ": *
+#import "@preview/lilaq:0.6.0" as lq
 
 #show: thesis
 
@@ -351,15 +352,27 @@ tak @quadrupole ale też nie @quadrupoleFork
 
 > prompt kodu sterownika
 
-#figure(terminal(read("images/oc-kretacz-1.txt"), font-size: 8pt), kind: image, caption: [Zapytanie do OpenCode o sterownik do automatycznej kontroli zaworu.])
+#figure(
+  terminal(read("images/oc-kretacz-1.txt"), font-size: 8pt),
+  kind: image,
+  caption: [Zapytanie do OpenCode o sterownik do automatycznej kontroli zaworu.],
+)
 
 > komendy sterujące zaworem
 
-#figure(terminal(read("images/oc-kretacz-2.txt"), font-size: 8pt), kind: image, caption: [Notatki LLM'a o implementacji zaworu.])
+#figure(
+  terminal(read("images/oc-kretacz-2.txt"), font-size: 8pt),
+  kind: image,
+  caption: [Notatki LLM'a o implementacji zaworu.],
+)
 
 > dodanie sterownika do quadrupole
 
-#figure(terminal(read("images/oc-qp-kretacz-1.txt"), font-size: terminal-oc-font-size), kind: image, caption: [Zapytanie do OpenCode o implementacje sterownika zaworu w quadrupole.])
+#figure(
+  terminal(read("images/oc-qp-kretacz-1.txt"), font-size: terminal-oc-font-size),
+  kind: image,
+  caption: [Zapytanie do OpenCode o implementacje sterownika zaworu w quadrupole.],
+)
 
 
 ==== Kalibracja ADC w Arduino
@@ -374,7 +387,26 @@ tak @quadrupole ale też nie @quadrupoleFork
 
 === Charakterystyki prądowo-napięciowe
 
-tak
+#let (u-a, i-a) = lq.load-txt(
+  read("pomiary/i_a-u_a/u_ak_100V/11-23-0-u_ak_100V sccm_0.265-0-.csv"),
+  delimiter: "\t",
+  skip-rows: 2,
+  usecols: (1, 2),
+  // ostatnia kolumna (czas jako napis) nie jest liczbą – pomijamy jej konwersję
+  converters: (rest: float, "8": v => v),
+)
+// I_a jest zapisane w A – przeliczamy na µA dla czytelności osi
+#let i-a = i-a.map(v => v * 1e6)
+
+#figure(
+  lq.diagram(
+    width: 100%,
+    xlabel: [$U_"a"$ [V]],
+    ylabel: [$I_"a"$ [µA]],
+    lq.plot(u-a, i-a, mark: "o", stroke: none),
+  ),
+  caption: [Charakterystyka prądowo-napięciowa silnika przy $U_"ak" = 100$ V i przepływie 0,265 sccm],
+)
 
 == Wnioski z pomiarów
 
