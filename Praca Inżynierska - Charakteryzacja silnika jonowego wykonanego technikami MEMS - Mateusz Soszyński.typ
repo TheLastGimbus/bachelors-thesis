@@ -7,6 +7,14 @@
 // works best with screens captured on half of my home monitor, in 140% terminal size
 #let terminal-oc-font-size = 10pt
 
+// niech będzie pochyły bo to taka śmieszna nazwa własna
+#let fancy-words = ("quadrupol", "LLM")
+// case-insensitive version:
+// #show regex("(?i)(" + fancy-words.join("|") + ")[\\w'’-]*"): emph
+// case-sensitve:
+#show regex("(" + fancy-words.join("|") + ")[\\w'’-]*"): emph
+
+
 #title-page(
   "Charakteryzacja silnika jonowego wykonanego technikami MEMS",
   "Mateusz Soszyński",
@@ -325,6 +333,8 @@ Ostatnim elementem obudowy jest zatyczka, którą nakłada się na otwartą czę
 
 Zaprojektowaną obudowę wydrukowałem na drukarce żywicznej Asiga. Posiada ona bardzo dużą precyzję, dzięki czemu elementy elementy idealnie do siebie pasowały - jest to szczególnie ważne w miejscach łączeń, przez które będzie przepływał gaz.
 
+> myśałem żeby pisać o tym, że gaz sie nie wydostaje z porów (jak w FDM), ale troche mi sie nie chciało?
+
 #figure(
   grid(
     columns: 2,
@@ -347,9 +357,33 @@ Zaprojektowaną obudowę wydrukowałem na drukarce żywicznej Asiga. Posiada ona
 
 ==== Oprogramowanie "quadrupole"
 
-tak @quadrupole ale też nie @quadrupoleFork
+Przeprowadzanie pomiarów na silniku wymaga powiązania odczytów z wielu urządzeń (często różnych marek) - napięcie głównego zasilacza, prąd przepływający przez silnik, czy ciśnienie w komorze. Większosć nowoczesnych przyżądów posiada jakiś rodzaj interfejsu z komputerem i dedykowane oprogramowanie - interfejsy te różnią się, jednak są stosunkowo proste.
 
-#figure(terminal(read("images/oc-qp-ut61-1.txt"), font-size: terminal-oc-font-size), kind: image, caption: [Zapytanie o zaimplementowanie komunikacji z miernikiem UT61E+ w quadrupole.]),
+Okazało się, że w laboratorium dostrzeżono już ten problem, i powstało oprogramowanie "quadrupole" @quadrupole. Posiada ono zbiór skryptów, które sprowadzają komunikację z każdym przyżądem do wspólnej bazy, co umożliwia wykreślanie danych z nich na wspólnym wykresie i zapis do pomiarów pliku.
+
+W quadrupole'u nie było obsługi mierników z których korzystałem, dlatego zacząłem je impolementować we własnej kopii programu @quadrupoleFork.
+
+> tu dać screena quadrupola
+
+==== Wykorzystanie sztucznej inteligencji do implementacji
+
+Zadanie implementacji komunikacji przyżądów jest zadaniem zasadniczo powtarzalnym:
+- znaleźć dokumentacje producenta w internecie
+- napisać kod który odczyta komendy wysyłane po USB
+- dostosować odczyt do formatu wymaganego przez quadrupole
+
+Na dzień dzisiejszy, modele sztucznej inteligencji (precyzyjniej "LLM-y" #footnote["Large Language Model" - "Duży Model Językowy", czyli model uczenia maszynowego który posługuje się naturalnym językiem.]) radzą sobie świetnie z takimi zadaniami. Uruchomione w odpowiednim programie potrafią już nie tylko pisać kod, ale też uruchamiać komendy na komputerze, zestawiać własny kod z rzeczywistością i poprawiać go aż do uzyskania działającego efektu..
+
+Wykorzystując program OpenCode @opencode zadawałem LLM'owi następujące zadanie:
+
+#[
+  #set par(first-line-indent: 0pt)
+
+  > "Do tego komputera podłączony jest miernik _XYZ_, który obecnie odczytuje _ABC_. Skomunikuj się z nim oraz napisz jego implementacje w quadrupole.
+
+  LLM następnie wyszukiwał dokumentacjie producenta (lub wręcz samemu dekodował komunikaty USB jeśli jej nie znalazł), pisał implementacje oraz sprawdzał, czy poprawnie odczytuje ona spodziewane "_ABC_".
+]
+#figure(terminal(read("images/oc-qp-ut61-1.txt"), font-size: terminal-oc-font-size), kind: image, caption: [Zapytanie o implementacje komunikacji z miernikiem UT61E+ w quadrupole.]),
 
 #figure(
   terminal(read("images/oc-qp-ut61-2.txt"), font-size: terminal-oc-font-size),
