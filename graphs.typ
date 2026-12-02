@@ -126,6 +126,8 @@
 //   mode         – "points" | "points+line" | "line"
 //   xlim/ylim    – auto albo (min, max); każde z nich może samo być auto
 //   grid-major/grid-minor – linie siatki przy głównych / pośrednich tickach
+//   x-exponent/y-exponent – none | auto; Wyłącza/włącza skalowanie osi w postaci "×10^n"
+//                  domyślnie dzieli ticki przez 10^n przy wartościach ≥ 1000
 //   fit-pos      – gdzie wstawić tabelkę, np. top + left, bottom + right
 #let graph(
   x,
@@ -140,6 +142,8 @@
   mode: "points",
   grid-major: false,
   grid-minor: false,
+  x-exponent: none,
+  y-exponent: none,
   fit-pos: top + left,
   width: 100%,
   height: 7cm,
@@ -210,8 +214,8 @@
     grid: grid,
     legend: none,
     // mirror = przeciwległy bok osi; `ticks: false` zostawia ramkę, ale bez ticków
-    xaxis: (mirror: (ticks: false)),
-    yaxis: (mirror: (ticks: false)),
+    xaxis: (mirror: (ticks: false), exponent: x-exponent),
+    yaxis: (mirror: (ticks: false), exponent: y-exponent),
     data,
     ..fit-children,
   )
