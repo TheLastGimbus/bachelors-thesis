@@ -176,7 +176,7 @@
 ) = figure(
   {
     block(width: width, breakable: false, {
-      image(path, width: 100%)
+      image(path, width: 100%, height: auto)
       for (i, o) in oznaczenia.enumerate(start: 1) {
         oznacznik(
           i,

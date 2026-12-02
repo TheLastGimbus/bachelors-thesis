@@ -277,41 +277,63 @@ Nasze stanowisko znajdowało się w budynku M6-bis na ul. Długiej.
 
 === Obudowa silnika
 
-#rys("images/3d-enc/pic-pcb.jpg", "Złącze komory próżniowej, pod które projektowana była obudowa", width: 60%)
+Aby umieścić silnik w komorze próżniowej oraz przeprowadzać na nim eksperymenty, konieczne było zaprojektowanie obudowy, która:
+- zmieści się w wąskiej tubie komory
+- połączy elektrycznie silnik do wyprowadzeń poza komore
+- doprawadzi gaz precyzyjnie do silnika
+- umożliwi szybką wymiane jego elementów
 
-#figure(caption: "Płytka PCB", grid(
+Jako połączenie silnika ze światem zewnętrznym wykorzystaliśmy złącze, które było już wykorzystywane w innych projektach. Posiada ono płytkę PCB z otworem przepuszczający gaz z zaworu, oraz goldpiny połączone ze szczelnymi wyprowadzeniami elektrycznymi na zewnątrz.
+
+Jako pierwszy etap projektowania obudowy, zamodelowałem tą właśnie płytkę, a następdnie dodawałem wokół niej kolejne elementy.
+
+#grid(
+  columns: (40%, 60%),
+  rys("images/3d-enc/pic-pcb.jpg", [Złącze komory próżniowej.], height: 7cm),
+  rys("images/3d-enc/pcb-angle.png", [Model płytki PCB.], height: 7cm),
+)
+
+Pierwszy element jest złączem do otworu na gaz, oraz otacza listwę damskich goldpinów, dzięki czemu całość jest stabilna mechanicznie.
+
+#figure(caption: "Pierwszy element obudowy - połączenie z płytką PCB.", grid(
+  // columns: 3,
   columns: 2,
-  image("images/3d-enc/pcb-angle.png"), image("images/3d-enc/pcb-top.png"),
-))
-
-#figure(caption: "Otoczka do goldpinów", grid(
-  columns: 3,
   image("images/3d-enc/goldpin_hs-angle.png"),
-  image("images/3d-enc/goldpin_hs-angle-section.png"),
+  // image("images/3d-enc/goldpin_hs-angle-section.png"),
+
   image("images/3d-enc/goldpin_hs-side-section.png"),
 ))
 
-#figure(caption: "Trzymak do krzemu", {
+Drugi element zapewnia właściwą strukturę śilnika:
+- 5 szczelin na elementy, z otworami na pogo-piny do kontaktu elektrycznego
+- kanał przekierowujący gaz między anode a anty-katode
+- miejsce na magnes
+
+#figure(caption: [Obudowa silnika w różnych perspektywach i przekroju.], {
   grid(
-    columns: 3,
-    image("images/3d-enc/si_hs-angle-back.png"),
-    image("images/3d-enc/si_hs-angle.png"),
+    columns: 2,
+    image("images/3d-enc/si_hs-angle-back.png"), image("images/3d-enc/si_hs-angle.png"),
+    image("images/3d-enc/si_hs-side.png"),
+    // image("images/3d-enc/si_hs-side-section.png"),
     image("images/3d-enc/si_hs-angle-section.png"),
-  )
-  grid(
-    columns: (40%, 40%),
-    image("images/3d-enc/si_hs-side.png"), image("images/3d-enc/si_hs-side-section.png"),
   )
 })
 
-#rys("images/3d-enc/all-angle.png", "Finał"),
+Ostatnim elementem obudowy jest zatyczka, którą nakłada się na otwartą część obudowy - zapobiega wydostawaniu się gazu bokiem.
 
-#grid(
-  columns: 2,
-  rys("images/3d-enc/pic-goldpin_hs-3.jpg", "tak"), rys("images/3d-enc/pic-all.jpg", "tak"),
+#rys("images/3d-enc/all-angle.png", "Wszystkie elementy obudowy razem.", height: 9cm),
+
+Zaprojektowaną obudowę wydrukowałem na drukarce żywicznej Asiga. Posiada ona bardzo dużą precyzję, dzięki czemu elementy elementy idealnie do siebie pasowały - jest to szczególnie ważne w miejscach łączeń, przez które będzie przepływał gaz.
+
+#figure(
+  grid(
+    columns: 2,
+    image("images/3d-enc/pic-goldpin_hs-3.jpg"), image("images/3d-enc/pic-all.jpg"),
+  ),
+  caption: [Wydrukowana obudowa na płytce PCB.],
 )
 
-#rys-oznaczony("images/3d-enc/pic-all-zoom.jpg", "Wewnętrzna konstrukcja silnika", radius: 8pt, (
+#rys-oznaczony("images/3d-enc/pic-all-zoom.jpg", "Wewnętrzna konstrukcja silnika.", radius: 8pt, (
   (x: 75%, y: 60%, opis: "Katoda"),
   (x: 55%, y: 55%, opis: "Anoda"),
   (x: 33%, y: 50%, opis: "Anty-katoda"),
