@@ -337,7 +337,31 @@ tak @quadrupole ale też nie @quadrupoleFork
 
 ==== Próżniomierz jako alternatywa dla przepływomierza
 
-#rys("sccm equals f(U_prozniomiez)/fit-log-log.png", "Funkcja strumienia masy w zależności od ciśnienia w komorze")
+#let (pressure-pa, mass-flow) = lq.load-txt(
+  read("sccm equals f(U_prozniomiez)/filter/steady_points.csv"),
+  delimiter: ",",
+  skip-rows: 1,
+  usecols: (4, 2),
+  converters: (rest: float, "4": u => calc.pow(10, (1.667 * (float(u)) - 9.333)), "6": v => v),
+)
+
+#figure(
+  graph(
+    pressure-pa,
+    mass-flow,
+    xscale: "log",
+    yscale: "log",
+    xlim: (0.001, 0.1),
+    ylim: (0.001, 0.1),
+    xlabel: [Napięcie Arduino [V]],
+    ylabel: [Napięcie EuroMeasure [V]],
+    fit: "poly3",
+    width: 90%,
+    height: 8cm,
+  ),
+  caption: [Funkcja strumienia masy w zależności od ciśnienia w komorze],
+)
+
 
 === Automatyczna kontrola zaworu
 
@@ -377,8 +401,6 @@ tak @quadrupole ale też nie @quadrupoleFork
 
 
 ==== Kalibracja ADC w Arduino
-
-#rys("kretacz/em_vs_arduino.png", "Napięcie na mierniku EuroMeasure w funkcji napięcia odczytanego przez Arduino")
 
 #let (arduino-v, em-v) = lq.load-txt(
   read("kretacz/euromeasure_vs_arduino.csv"),
@@ -436,16 +458,16 @@ tak @quadrupole ale też nie @quadrupoleFork
     let i-a = i-a.map(v => v * 1e6)
 
     // figure(
-      graph(
-        u-a,
-        i-a,
-        width: 100%,
-        height: 128pt,
-        xlim: (400, 1800),
-        ylim: (0, 300),
-        xlabel: [$"U"_"a"$ [V]],
-        ylabel: [$"I"_"a"$ [µA]],
-      )
+    graph(
+      u-a,
+      i-a,
+      width: 100%,
+      height: 128pt,
+      xlim: (400, 1800),
+      ylim: (0, 300),
+      xlabel: [$"U"_"a"$ [V]],
+      ylabel: [$"I"_"a"$ [µA]],
+    )
     //   caption: [Charakterystyka prądowo-napięciowa silnika przy $U_"ak" = 100$ V i przepływie 0,265 sccm],
     // )
   }),
