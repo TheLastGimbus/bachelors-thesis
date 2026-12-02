@@ -1,4 +1,5 @@
 #import "template.typ": *
+#import "graphs.typ": *
 #import "@preview/lilaq:0.6.0" as lq
 
 #show: thesis
@@ -379,6 +380,28 @@ tak @quadrupole ale też nie @quadrupoleFork
 
 #rys("kretacz/em_vs_arduino.png", "Napięcie na mierniku EuroMeasure w funkcji napięcia odczytanego przez Arduino")
 
+#let (arduino-v, em-v) = lq.load-txt(
+  read("kretacz/euromeasure_vs_arduino.csv"),
+  delimiter: "\t",
+  skip-rows: 2,
+  usecols: (0, 1),
+  // ostatnia kolumna (data jako napis) nie jest liczbą
+  converters: (rest: float, "3": v => v),
+)
+// plik zawiera odczyt Arduino po dzielniku 1:2 – przeliczamy na napięcie wejściowe
+#let arduino-v = arduino-v.map(v => v * 2)
+
+#figure(
+  graph(
+    arduino-v,
+    em-v,
+    xlabel: [Napięcie Arduino [V]],
+    ylabel: [Napięcie EuroMeasure [V]],
+    fit: "linear",
+  ),
+  caption: [Napięcie na mierniku EuroMeasure w funkcji napięcia odczytanego przez Arduino (wykres w Typst/Lilaq)],
+)
+
 
 
 == Pomiary
@@ -399,11 +422,11 @@ tak @quadrupole ale też nie @quadrupoleFork
 #let i-a = i-a.map(v => v * 1e6)
 
 #figure(
-  lq.diagram(
-    width: 100%,
-    xlabel: [$U_"a"$ [V]],
-    ylabel: [$I_"a"$ [µA]],
-    lq.plot(u-a, i-a, mark: "o", stroke: none),
+  graph(
+    u-a,
+    i-a,
+    xlabel: [$"U"_"a"$ [V]],
+    ylabel: [$"I"_"a"$ [µA]],
   ),
   caption: [Charakterystyka prądowo-napięciowa silnika przy $U_"ak" = 100$ V i przepływie 0,265 sccm],
 )
