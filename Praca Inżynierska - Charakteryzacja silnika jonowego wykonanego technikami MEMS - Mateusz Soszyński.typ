@@ -381,7 +381,7 @@ Wykorzystując program OpenCode @opencode zadawałem LLM'owi następujące zadan
 
   > "Do tego komputera podłączony jest miernik _XYZ_, który obecnie odczytuje _ABC_. Skomunikuj się z nim oraz napisz jego implementacje w quadrupole.
 
-  LLM następnie wyszukiwał dokumentacjie producenta (lub wręcz samemu dekodował komunikaty USB jeśli jej nie znalazł), pisał implementacje oraz sprawdzał, czy poprawnie odczytuje ona spodziewane "_ABC_".
+  LLM następnie wyszukiwał dokumentacjie producenta (lub wręcz samemu dekodował komunikaty USB jeśli jej nie znalazł), pisał implementacje na wzór już istniejących, oraz sprawdzał, czy poprawnie odczytuje ona spodziewane "_ABC_".
 ]
 #figure(terminal(read("images/oc-qp-ut61-1.txt"), font-size: terminal-oc-font-size), kind: image, caption: [Zapytanie o implementacje komunikacji z miernikiem UT61E+ w quadrupole.]),
 
