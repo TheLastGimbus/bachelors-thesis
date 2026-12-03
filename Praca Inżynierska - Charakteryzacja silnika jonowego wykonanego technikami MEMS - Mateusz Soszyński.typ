@@ -398,6 +398,10 @@ Wykorzystując program OpenCode @opencode zadawałem LLM'owi następujące zadan
 
 ==== Próżniomierz jako alternatywa dla przepływomierza
 
+Początkowo, do pomiaru przepływu gazu używaliśmy przepływomierza "Alicat Mass Flow Meter M". Okazało się jednak, że zakresy w których poprawnie pracuje są wyższe niż drobne ilości gazu na których chcemy testować silnik.
+
+Założyliśmy, że skoro pompa próżniowa cały czas odprowadza tyle samo gazu, to po ustabilizowaniu się próżni, musi występować korelacja miedzy przepływem doprowadzanym do komory, a ciśnieniem. Zebrane pomiary potwierdziły tą teorie.
+
 #let (pressure-pa, mass-flow) = lq.load-txt(
   read("sccm equals f(U_prozniomiez)/filter/steady_points.csv"),
   delimiter: ",",
@@ -414,14 +418,18 @@ Wykorzystując program OpenCode @opencode zadawałem LLM'owi następujące zadan
     yscale: "log",
     xlim: (0.001, 0.1),
     ylim: (0.001, 0.1),
-    xlabel: [Napięcie Arduino [V]],
-    ylabel: [Napięcie EuroMeasure [V]],
+    xlabel: [Ciśnienie [Pa]],
+    ylabel: [Strumień masy [mg/s]],
     fit: "poly3",
     width: 90%,
     height: 8cm,
   ),
-  caption: [Funkcja strumienia masy w zależności od ciśnienia w komorze],
+  caption: [Funkcja strumienia masy w zależności od ciśnienia w komorze.],
 )
+
+Stosunkowo dobrze pasująca okazała się funkcja sześcienna. Tak więc, odczyty z próżniomierza, we wszystkich pomiarach, traktowaliśmy jako odczyt przepływu po przeliczeniu przez:
+
+$ y["mg/s"] = f(x["Pa"]) =  -81.755 * x^3  + 12.655 * x^2 + 0.29 * x + 2.17 * 10^(-3) $
 
 
 === Automatyczna kontrola zaworu
@@ -505,7 +513,9 @@ Przygotowałem więc charakterystyke napięciowo-napięciową między wskazaniem
   caption: [Napięcie na mierniku EuroMeasure w funkcji napięcia odczytanego przez Arduino.],
 )
 
-Wynika z niego, że odczyt z Arduino należy przeliczyć funkcją $y = x*1.02 - 0.0236$.
+Wynika z niego, że odczyt z Arduino należy przeliczyć funkcją:
+
+$ y = x*1.02 - 0.0236 $
 
 #figure(supplement: "Kod", caption: [Skalibrowana funkcja odczytu napięcia.], [
   ```cpp
