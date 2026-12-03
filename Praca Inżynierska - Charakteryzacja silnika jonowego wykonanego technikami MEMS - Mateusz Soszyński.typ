@@ -291,7 +291,7 @@ Aby umieścić silnik w komorze próżniowej oraz przeprowadzać na nim eksperym
 - doprawadzi gaz precyzyjnie do silnika
 - umożliwi szybką wymiane jego elementów
 
-Jako połączenie silnika ze światem zewnętrznym wykorzystaliśmy złącze, które było już wykorzystywane w innych projektach. Posiada ono płytkę PCB z otworem przepuszczający gaz z zaworu, oraz goldpiny połączone ze szczelnymi wyprowadzeniami elektrycznymi na zewnątrz.
+Jako połączenie silnika ze światem zewnętrznym wykorzystaliśmy złącze, które było już wykorzystywane w innych projektach. Posiada ono płytkę PCB z otworem przepuszczającym gaz z zaworu, oraz goldpiny połączone ze szczelnymi wyprowadzeniami na zewnątrz.
 
 Jako pierwszy etap projektowania obudowy, zamodelowałem tą właśnie płytkę, a następdnie dodawałem wokół niej kolejne elementy.
 
@@ -343,7 +343,9 @@ Zaprojektowaną obudowę wydrukowałem na drukarce żywicznej Asiga. Posiada ona
   caption: [Wydrukowana obudowa na płytce PCB.],
 )
 
-#rys-oznaczony("images/3d-enc/pic-all-zoom.jpg", "Wewnętrzna konstrukcja silnika.", radius: 8pt, (
+> to na tyle szczegółowo opisuje silnik, że myśłe że to przeniose to jakiegoś bardziej ogólnego rozdzaiłu niż samej obudowy
+
+#rys-oznaczony("images/3d-enc/pic-all-zoom.jpg", [Wewnętrzna konstrukcja silnika.], radius: 7pt, width: 70%, (
   (x: 75%, y: 60%, opis: "Katoda"),
   (x: 55%, y: 55%, opis: "Anoda"),
   (x: 33%, y: 50%, opis: "Anty-katoda"),
@@ -352,6 +354,9 @@ Zaprojektowaną obudowę wydrukowałem na drukarce żywicznej Asiga. Posiada ona
   (x: 55%, y: 75%, opis: "Miejsce na magnes"),
 )),
 
+> bardzo z dupy zdanie które nie wiem gdzie indziej wepchnąć xd a myśle że powinno sie pojawić, chociażby żeby klepać cytowania
+
+Cały model wykonałem w programie Onshape @onshape.
 
 === Urządzenia do pomiarów i ich automatyzacja
 
@@ -443,7 +448,11 @@ Analogicznie jak w przypadku obudowy silnika, w pierwszej kolejności zamodelowa
   rys("images/kretacz/all.png", [Całość nakładki.]),
 )
 
-#rys("images/kretacz/irl.jpg", [Wydrukowana konstrukcja zamontowana na zaworze.])
+> tu tak samo z dupy zdanie jak z obudową. może też w jakimś ogólnikowym rozdziale o "używanych narzędziach" będzie to?
+
+Model uchwytu, tak samo jak obudowy silnika, w całości zaprojektowałem w Onshape @onshape.
+
+#rys("images/kretacz/irl.jpg", [Wydrukowana konstrukcja zamontowana na zaworze.], width: 70%)
 
 ==== Kod sterownika
 
