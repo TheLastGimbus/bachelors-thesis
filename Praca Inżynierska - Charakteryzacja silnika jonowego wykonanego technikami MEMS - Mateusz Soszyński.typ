@@ -421,33 +421,41 @@ Wykorzystując program OpenCode @opencode zadawałem LLM'owi następujące zadan
 
 === Automatyczna kontrola zaworu
 
+Przepływ gazu do silnika regulowany jest zaworem z precyzyjnym pokrętłem. W celu uzyskania żądanego przepływu w teorii wystarczyłoby więc nastawić pokrętło w miejsce, w którym przepływomierz/próżniomierz wskaże dany pomiar.
+
+W praktyce jednak okazało się, że w całym układzie gazu wpływającego przez zawór, rozprężającego się w komorze, a następnie odpompowywanego przez pompę próżniową - występuje spora bezwładność. Często przeprowadzanie charakterystyki kończyło się z 80% przepływu początkowego, co czyniło go mało wiarygodnym.
+
+Zaprojektowałem więc "nakładkę" na pokrętło z silnikiem krokowym, sterowanym przez Arduino, które na bierząco monitoruje ciśnienie w komorze.
+
 ==== Projekt części mechanicznych
+
+Analogicznie jak w przypadku obudowy silnika, w pierwszej kolejności zamodelowałem sam zawór, a następnie reszte części dookoła niego.
 
 #grid(
   columns: 2,
-  rys("images/kretacz/krecidlo.png", "krecidlo"), rys("images/kretacz/nad-krecidlo.png", "krecidlo"),
-  rys("images/kretacz/trzymak-dol.png", "dol"), rys("images/kretacz/all.png", "all"),
+  rys("images/kretacz/krecidlo.png", [Model zaworu.]),
+  rys("images/kretacz/nad-krecidlo.png", [Nakładka na pokrętło z łącznikiem do silnika krokowego.]),
+
+  rys(
+    "images/kretacz/trzymak-dol.png",
+    [Dolna część uchwytu łączącego silnik krokowy z zaworem. Górna jest odbiciem lustrzanym.],
+  ),
+  rys("images/kretacz/all.png", [Całość nakładki.]),
 )
+
+#rys("images/kretacz/irl.jpg", [Wydrukowana konstrukcja zamontowana na zaworze.])
 
 ==== Kod sterownika
 
-> prompt kodu sterownika
+Analogicznie jak w przypadku obsługi mierników w quadrupole, cały kod do sterownika został napisany przez LLM'a. W zapytaniu wyjaśniłem dokładnie, jaka jest rola sterownika, w jakim środowisku pracuje, i na jakich jego funkcjach mi zależy. Wskazałem również swoje notatki na komputerze z obsługi próżniomierza. W ciągu 30 sekund LLM napisał klarowny kod który spełniał wszystkie założenia.
 
 #figure(
-  terminal(read("images/oc-kretacz-1.txt"), font-size: 8pt),
+  terminal(read("images/oc-kretacz-1-2.txt"), font-size: 8pt),
   kind: image,
-  caption: [Zapytanie do OpenCode o sterownik do automatycznej kontroli zaworu.],
+  caption: [Zapytanie do OpenCode o sterownik do automatycznej kontroli zaworu, oraz odpowiedź LLM'a z opisem funkcji i instrukcjami użycia.],
 )
 
-> komendy sterujące zaworem
-
-#figure(
-  terminal(read("images/oc-kretacz-2.txt"), font-size: 8pt),
-  kind: image,
-  caption: [Notatki LLM'a o implementacji zaworu.],
-)
-
-> dodanie sterownika do quadrupole
+Analogicznie jak z profesjonalnymi miernikami, poprosiłem LLM'a o zaimplementowanie obsługi sterownika zaworu w quadrupole.
 
 #figure(
   terminal(read("images/oc-qp-kretacz-1.txt"), font-size: terminal-oc-font-size),
@@ -457,6 +465,12 @@ Wykorzystując program OpenCode @opencode zadawałem LLM'owi następujące zadan
 
 
 ==== Kalibracja ADC w Arduino
+
+Dzięki odczytowi próżniomierza przez sterownik zaworu, mogliśmy oszczędzić sobie dodatkowych mierników na stanowisku. Obniżałoby to jednak precyzje tego odczytu, ponieważ:
+- przetwornik ADC w Arduino jest niższej jakości
+- sygnał z próżniomierza 0-10 V jest przepuszczany przeż dzielnik napięcia 1:2, a następnie mnożony razy 2 - tolerancja rezystorów może dodać odchyłek
+
+Przygotowałem więc charakterystyke napięciowo-napięciową między wskazaniem Arduino a miernika EuroMeasure, który jest najdokładniejszym w laboratorium.
 
 #let (arduino-v, em-v) = lq.load-txt(
   read("kretacz/euromeasure_vs_arduino.csv"),
@@ -476,10 +490,32 @@ Wykorzystując program OpenCode @opencode zadawałem LLM'owi następujące zadan
     xlabel: [Napięcie Arduino [V]],
     ylabel: [Napięcie EuroMeasure [V]],
     fit: "linear",
+    width: 60%,
+    height: 5cm,
   ),
-  caption: [Napięcie na mierniku EuroMeasure w funkcji napięcia odczytanego przez Arduino (wykres w Typst/Lilaq)],
+  caption: [Napięcie na mierniku EuroMeasure w funkcji napięcia odczytanego przez Arduino.],
 )
 
+Wynika z niego, że odczyt z Arduino należy przeliczyć funkcją $y = x*1.02 - 0.0236$.
+
+#figure(supplement: "Kod", caption: [Skalibrowana funkcja odczytu napięcia.], [
+  ```cpp
+  // Składniki A i B
+  const float CAL_GAIN = 1.02f;
+  const float CAL_OFFSET = 0.0236f;
+
+  float readVoltage() {
+    float vcc = readVcc();
+    analogRead(PIN_ADC);
+    // Uśrednianie 16 odczytów
+    long sum = 0;
+    for (int i = 0; i < 16; i++) sum += analogRead(PIN_ADC);
+    // Kalibacja odczytu z napięciem zasilania
+    float v = sum / 16.0f / 1023.0f * vcc * DIVIDER;
+    // Kalibracja funkcją liniową
+    return v * CAL_GAIN + CAL_OFFSET;
+  }
+  ```])
 
 
 == Pomiary
