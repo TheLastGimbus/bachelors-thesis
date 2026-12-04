@@ -368,7 +368,7 @@ Okazało się, że w laboratorium dostrzeżono już ten problem, i powstało opr
 
 W quadrupole'u nie było obsługi mierników z których korzystałem, dlatego zacząłem je impolementować we własnej kopii programu @quadrupoleFork.
 
-> tu dać screena quadrupola
+#rys("images/quadrupole-ss.png", [Program quadrupole połączony z przepływomierzem Alicat.], width: 85%)
 
 ==== Wykorzystanie sztucznej inteligencji do implementacji
 
