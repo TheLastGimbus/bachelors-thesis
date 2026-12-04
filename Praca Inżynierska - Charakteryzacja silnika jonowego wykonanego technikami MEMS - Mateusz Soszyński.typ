@@ -252,10 +252,28 @@ Mimo ogromu przestrzeni na orbicie ziemi, unikanie kolizji może być konieczne 
 - puenta: FEEP i GIT na jodzie przeszły z pokazów do operacyjnej fazy; silniki jonowe w technologii MEMS z siatkami dopiero wchodzą - stąd potrzeba charakterystyki prototypu (ta praca)
 
 
-= Zagadnienie
+= Cel pracy
 
-Tutaj, z tego co pamiętam, musi być opisane co będe robił? nie wiem xd
+Celem mojej pracy jest scharakteryzowanie prototypowego silnika jonowego zaprojektowanego przez mojego promotora, dr inż. Piotra Szyszkę.
 
+Silnik działa na zasadzie ekstrakcji jonów przez siatkę po zjonizowaniu gazu przez wyładowanie typu Penninga. Sama jego konstrukcja jest bardzo prosta - składa się na 3 równoległe płytki krzemowe, magnes, i kanalik doprowadzający gaz. Na zdjęciu poniżej widać również elektrody 4 i 5 - wychwytują one jony wyrzucone przez silnik, aby później dało się zmierzyć generowany przez niego ciąg.
+
+#rys-oznaczony("images/3d-enc/pic-all-zoom.jpg", [Konstrukcja silnika.], radius: 7pt, width: 11cm, (
+  (x: 75%, y: 60%, opis: "Katoda"),
+  (x: 55%, y: 55%, opis: "Anoda"),
+  (x: 33%, y: 50%, opis: "Anty-katoda"),
+  (x: 80%, y: 33%, opis: "Siatka filtrująca jony"),
+  (x: 75%, y: 27%, opis: "Sonda wychwytująca jony"),
+  (x: 55%, y: 75%, opis: "Miejsce na magnes"),
+)),
+
+#figure(caption: [Obrys elektrod silnika - kolejno katoda, anoda, i anty-katoda.], grid(
+  gutter: 2cm,
+  columns: 3,
+  image("images/katoda.svg"), image("images/anoda.svg"), image("images/anty-katoda.svg"),
+))
+
+Ponieważ projekt jest w bardzo wczesnej fazie, większość mojej pracy polegała na zaprojektowaniu całego stanowiska pomiarowego, a sama charakteryzacja zajęła mniejszą część pracy.
 
 = Charakteryzacja
 
@@ -343,17 +361,6 @@ Zaprojektowaną obudowę wydrukowałem na drukarce żywicznej Asiga. Posiada ona
   caption: [Wydrukowana obudowa na płytce PCB.],
 )
 
-> to na tyle szczegółowo opisuje silnik, że myśłe że to przeniose to jakiegoś bardziej ogólnego rozdzaiłu niż samej obudowy
-
-#rys-oznaczony("images/3d-enc/pic-all-zoom.jpg", [Wewnętrzna konstrukcja silnika.], radius: 7pt, width: 70%, (
-  (x: 75%, y: 60%, opis: "Katoda"),
-  (x: 55%, y: 55%, opis: "Anoda"),
-  (x: 33%, y: 50%, opis: "Anty-katoda"),
-  (x: 80%, y: 33%, opis: "Siatka filtrująca jony"),
-  (x: 75%, y: 27%, opis: "Sonda wychwytująca jony"),
-  (x: 55%, y: 75%, opis: "Miejsce na magnes"),
-)),
-
 > bardzo z dupy zdanie które nie wiem gdzie indziej wepchnąć xd a myśle że powinno sie pojawić, chociażby żeby klepać cytowania
 
 Cały model wykonałem w programie Onshape @onshape.
@@ -429,7 +436,7 @@ Założyliśmy, że skoro pompa próżniowa cały czas odprowadza tyle samo gazu
 
 Stosunkowo dobrze pasująca okazała się funkcja sześcienna. Tak więc, odczyty z próżniomierza, we wszystkich pomiarach, traktowaliśmy jako odczyt przepływu po przeliczeniu przez:
 
-$ y["mg/s"] = f(x["Pa"]) =  -81.755 * x^3  + 12.655 * x^2 + 0.29 * x + 2.17 * 10^(-3) $
+$ y["mg/s"] = f(x["Pa"]) = -81.755 * x^3 + 12.655 * x^2 + 0.29 * x + 2.17 * 10^(-3) $
 
 
 === Automatyczna kontrola zaworu

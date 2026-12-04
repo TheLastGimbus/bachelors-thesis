@@ -1,0 +1,3583 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="23.550571mm"
+   height="25.892126mm"
+   viewBox="0 0 23.550571 25.892126"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="anoda.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.71268238"
+     inkscape:cx="-125.58189"
+     inkscape:cy="273.61417"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-138.11249,-76.2)">
+    <path
+       d="m 155.90308,96.522645 -0.0503,0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path1" />
+    <path
+       d="M 155.85281,96.943333 155.702,97.340208"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path2" />
+    <path
+       d="m 155.702,97.340208 -0.24077,0.346604"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path3" />
+    <path
+       d="m 155.46123,97.686812 -0.31486,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path4" />
+    <path
+       d="m 155.14637,97.96727 -0.3757,0.198438"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path5" />
+    <path
+       d="m 154.77067,98.165708 -0.41011,0.100541"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path6" />
+    <path
+       d="m 154.36056,98.266249 h -0.42333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path7" />
+    <path
+       d="m 153.93723,98.266249 -0.41275,-0.100541"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path8" />
+    <path
+       d="M 153.52448,98.165708 153.14877,97.96727"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path9" />
+    <path
+       d="m 153.14877,97.96727 -0.31485,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path10" />
+    <path
+       d="m 152.83392,97.686812 -0.24078,-0.346604"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path11" />
+    <path
+       d="m 152.59314,97.340208 -0.15081,-0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path12" />
+    <path
+       d="m 152.44233,96.943333 -0.0503,-0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path13" />
+    <path
+       d="m 152.39206,96.522645 0.0503,-0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path14" />
+    <path
+       d="m 152.44233,96.101958 0.15081,-0.394229"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path15" />
+    <path
+       d="m 152.59314,95.707729 0.24078,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path16" />
+    <path
+       d="m 152.83392,95.358479 0.31485,-0.280459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path17" />
+    <path
+       d="m 153.14877,95.07802 0.37571,-0.198437"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path18" />
+    <path
+       d="m 153.52448,94.879583 0.41275,-0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path19" />
+    <path
+       d="m 153.93723,94.779041 h 0.42333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path20" />
+    <path
+       d="m 154.36056,94.779041 0.41011,0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path21" />
+    <path
+       d="m 154.77067,94.879583 0.3757,0.198437"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path22" />
+    <path
+       d="m 155.14637,95.07802 0.31486,0.280459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path23" />
+    <path
+       d="m 155.46123,95.358479 0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path24" />
+    <path
+       d="m 155.702,95.707729 0.15081,0.394229"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path25" />
+    <path
+       d="m 155.85281,96.101958 0.0503,0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path26" />
+    <path
+       d="m 160.16287,94.064666 -0.0503,0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path27" />
+    <path
+       d="m 160.1126,94.485354 -0.15081,0.394229"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path28" />
+    <path
+       d="m 159.96179,94.879583 -0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path29" />
+    <path
+       d="m 159.72102,95.228833 -0.3175,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path30" />
+    <path
+       d="m 159.40352,95.509291 -0.37306,0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path31" />
+    <path
+       d="m 159.03046,95.705083 -0.41275,0.103187"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path32" />
+    <path
+       d="m 158.61771,95.80827 h -0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path33" />
+    <path
+       d="m 158.19437,95.80827 -0.4101,-0.103187"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path34" />
+    <path
+       d="m 157.78427,95.705083 -0.37571,-0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path35" />
+    <path
+       d="m 157.40856,95.509291 -0.3175,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path36" />
+    <path
+       d="m 157.09106,95.228833 -0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path37" />
+    <path
+       d="m 156.85029,94.879583 -0.14817,-0.394229"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path38" />
+    <path
+       d="m 156.70212,94.485354 -0.0529,-0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path39" />
+    <path
+       d="m 156.64921,94.064666 0.0529,-0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path40" />
+    <path
+       d="m 156.70212,93.643979 0.14817,-0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path41" />
+    <path
+       d="m 156.85029,93.247104 0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path42" />
+    <path
+       d="m 157.09106,92.897854 0.3175,-0.280459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path43" />
+    <path
+       d="m 157.40856,92.617395 0.37571,-0.195791"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path44" />
+    <path
+       d="m 157.78427,92.421604 0.4101,-0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path45" />
+    <path
+       d="m 158.19437,92.321062 h 0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path46" />
+    <path
+       d="m 158.61771,92.321062 0.41275,0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path47" />
+    <path
+       d="m 159.03046,92.421604 0.37306,0.195791"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path48" />
+    <path
+       d="m 159.40352,92.617395 0.3175,0.280459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path49" />
+    <path
+       d="m 159.72102,92.897854 0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path50" />
+    <path
+       d="m 159.96179,93.247104 0.15081,0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path51" />
+    <path
+       d="m 160.1126,93.643979 0.0503,0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path52" />
+    <path
+       d="m 155.90308,91.604041 -0.0503,0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path53" />
+    <path
+       d="M 155.85281,92.024729 155.702,92.421604"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path54" />
+    <path
+       d="m 155.702,92.421604 -0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path55" />
+    <path
+       d="m 155.46123,92.770854 -0.31486,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path56" />
+    <path
+       d="m 155.14637,93.051312 -0.3757,0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path57" />
+    <path
+       d="m 154.77067,93.247104 -0.41011,0.100541"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path58" />
+    <path
+       d="m 154.36056,93.347645 h -0.42333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path59" />
+    <path
+       d="m 153.93723,93.347645 -0.41275,-0.100541"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path60" />
+    <path
+       d="m 153.52448,93.247104 -0.37571,-0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path61" />
+    <path
+       d="m 153.14877,93.051312 -0.31485,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path62" />
+    <path
+       d="m 152.83392,92.770854 -0.24078,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path63" />
+    <path
+       d="m 152.59314,92.421604 -0.15081,-0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path64" />
+    <path
+       d="m 152.44233,92.024729 -0.0503,-0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path65" />
+    <path
+       d="m 152.39206,91.604041 0.0503,-0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path66" />
+    <path
+       d="m 152.44233,91.183354 0.15081,-0.39423"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path67" />
+    <path
+       d="m 152.59314,90.789124 0.24078,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path68" />
+    <path
+       d="m 152.83392,90.439874 0.31485,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path69" />
+    <path
+       d="m 153.14877,90.159416 0.37571,-0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path70" />
+    <path
+       d="m 153.52448,89.963624 0.41275,-0.103187"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path71" />
+    <path
+       d="m 153.93723,89.860437 h 0.42333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path72" />
+    <path
+       d="m 154.36056,89.860437 0.41011,0.103187"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path73" />
+    <path
+       d="m 154.77067,89.963624 0.3757,0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path74" />
+    <path
+       d="m 155.14637,90.159416 0.31486,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path75" />
+    <path
+       d="m 155.46123,90.439874 0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path76" />
+    <path
+       d="m 155.702,90.789124 0.15081,0.39423"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path77" />
+    <path
+       d="m 155.85281,91.183354 0.0503,0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path78" />
+    <path
+       d="m 147.38614,96.522645 -0.0503,0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path79" />
+    <path
+       d="m 147.33587,96.943333 -0.15081,0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path80" />
+    <path
+       d="m 147.18506,97.340208 -0.24077,0.346604"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path81" />
+    <path
+       d="m 146.94429,97.686812 -0.3175,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path82" />
+    <path
+       d="m 146.62679,97.96727 -0.37306,0.198438"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path83" />
+    <path
+       d="m 146.25373,98.165708 -0.41275,0.100541"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path84" />
+    <path
+       d="m 145.84098,98.266249 h -0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path85" />
+    <path
+       d="m 145.41764,98.266249 -0.4101,-0.100541"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path86" />
+    <path
+       d="M 145.00754,98.165708 144.63183,97.96727"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path87" />
+    <path
+       d="m 144.63183,97.96727 -0.3175,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path88" />
+    <path
+       d="m 144.31433,97.686812 -0.24077,-0.346604"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path89" />
+    <path
+       d="m 144.07356,97.340208 -0.14817,-0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path90" />
+    <path
+       d="m 143.92539,96.943333 -0.0529,-0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path91" />
+    <path
+       d="m 143.87248,96.522645 0.0529,-0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path92" />
+    <path
+       d="m 143.92539,96.101958 0.14817,-0.394229"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path93" />
+    <path
+       d="m 144.07356,95.707729 0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path94" />
+    <path
+       d="m 144.31433,95.358479 0.3175,-0.280459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path95" />
+    <path
+       d="m 144.63183,95.07802 0.37571,-0.198437"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path96" />
+    <path
+       d="m 145.00754,94.879583 0.4101,-0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path97" />
+    <path
+       d="m 145.41764,94.779041 h 0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path98" />
+    <path
+       d="m 145.84098,94.779041 0.41275,0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path99" />
+    <path
+       d="m 146.25373,94.879583 0.37306,0.198437"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path100" />
+    <path
+       d="m 146.62679,95.07802 0.3175,0.280459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path101" />
+    <path
+       d="m 146.94429,95.358479 0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path102" />
+    <path
+       d="m 147.18506,95.707729 0.15081,0.394229"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path103" />
+    <path
+       d="m 147.33587,96.101958 0.0503,0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path104" />
+    <path
+       d="m 143.12635,94.064666 -0.0503,0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path105" />
+    <path
+       d="m 143.07608,94.485354 -0.15081,0.394229"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path106" />
+    <path
+       d="m 142.92527,94.879583 -0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path107" />
+    <path
+       d="m 142.6845,95.228833 -0.31486,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path108" />
+    <path
+       d="m 142.36964,95.509291 -0.3757,0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path109" />
+    <path
+       d="m 141.99394,95.705083 -0.41275,0.103187"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path110" />
+    <path
+       d="m 141.58119,95.80827 h -0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path111" />
+    <path
+       d="m 141.15785,95.80827 -0.4101,-0.103187"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path112" />
+    <path
+       d="m 140.74775,95.705083 -0.37571,-0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path113" />
+    <path
+       d="m 140.37204,95.509291 -0.31485,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path114" />
+    <path
+       d="m 140.05719,95.228833 -0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path115" />
+    <path
+       d="M 139.81642,94.879583 139.6656,94.485354"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path116" />
+    <path
+       d="m 139.6656,94.485354 -0.0503,-0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path117" />
+    <path
+       d="m 139.61533,94.064666 0.0503,-0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path118" />
+    <path
+       d="m 139.6656,93.643979 0.15082,-0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path119" />
+    <path
+       d="m 139.81642,93.247104 0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path120" />
+    <path
+       d="m 140.05719,92.897854 0.31485,-0.280459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path121" />
+    <path
+       d="m 140.37204,92.617395 0.37571,-0.195791"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path122" />
+    <path
+       d="m 140.74775,92.421604 0.4101,-0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path123" />
+    <path
+       d="m 141.15785,92.321062 h 0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path124" />
+    <path
+       d="m 141.58119,92.321062 0.41275,0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path125" />
+    <path
+       d="m 141.99394,92.421604 0.3757,0.195791"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path126" />
+    <path
+       d="m 142.36964,92.617395 0.31486,0.280459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path127" />
+    <path
+       d="m 142.6845,92.897854 0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path128" />
+    <path
+       d="m 142.92527,93.247104 0.15081,0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path129" />
+    <path
+       d="m 143.07608,93.643979 0.0503,0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path130" />
+    <path
+       d="m 151.64594,98.980624 -0.0529,0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path131" />
+    <path
+       d="m 151.59302,99.401312 -0.14817,0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path132" />
+    <path
+       d="m 151.44485,99.798187 -0.24077,0.349253"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path133" />
+    <path
+       d="m 151.20408,100.14744 -0.3175,0.28046"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path134" />
+    <path
+       d="m 150.88658,100.4279 -0.37571,0.19579"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path135" />
+    <path
+       d="m 150.51087,100.62369 -0.4101,0.10054"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path136" />
+    <path
+       d="m 150.10077,100.72423 h -0.42333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path137" />
+    <path
+       d="m 149.67744,100.72423 -0.41275,-0.10054"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path138" />
+    <path
+       d="m 149.26469,100.62369 -0.37307,-0.19579"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path139" />
+    <path
+       d="m 148.89162,100.4279 -0.3175,-0.28046"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path140" />
+    <path
+       d="m 148.57412,100.14744 -0.24077,-0.349253"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path141" />
+    <path
+       d="m 148.33335,99.798187 -0.15081,-0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path142" />
+    <path
+       d="m 148.18254,99.401312 -0.0503,-0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path143" />
+    <path
+       d="m 148.13227,98.980624 0.0503,-0.418041"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path144" />
+    <path
+       d="m 148.18254,98.562583 0.15081,-0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path145" />
+    <path
+       d="m 148.33335,98.165708 0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path146" />
+    <path
+       d="m 148.57412,97.816458 0.3175,-0.280459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path147" />
+    <path
+       d="m 148.89162,97.535999 0.37307,-0.195791"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path148" />
+    <path
+       d="m 149.26469,97.340208 0.41275,-0.103188"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path149" />
+    <path
+       d="m 149.67744,97.23702 h 0.42333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path150" />
+    <path
+       d="m 150.10077,97.23702 0.4101,0.103188"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path151" />
+    <path
+       d="m 150.51087,97.340208 0.37571,0.195791"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path152" />
+    <path
+       d="m 150.88658,97.535999 0.3175,0.280459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path153" />
+    <path
+       d="m 151.20408,97.816458 0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path154" />
+    <path
+       d="m 151.44485,98.165708 0.14817,0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path155" />
+    <path
+       d="m 151.59302,98.562583 0.0529,0.418041"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path156" />
+    <path
+       d="m 151.64594,94.064666 -0.0529,0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path157" />
+    <path
+       d="m 151.59302,94.485354 -0.14817,0.394229"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path158" />
+    <path
+       d="m 151.44485,94.879583 -0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path159" />
+    <path
+       d="m 151.20408,95.228833 -0.3175,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path160" />
+    <path
+       d="m 150.88658,95.509291 -0.37571,0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path161" />
+    <path
+       d="m 150.51087,95.705083 -0.4101,0.103187"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path162" />
+    <path
+       d="m 150.10077,95.80827 h -0.42333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path163" />
+    <path
+       d="m 149.67744,95.80827 -0.41275,-0.103187"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path164" />
+    <path
+       d="m 149.26469,95.705083 -0.37307,-0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path165" />
+    <path
+       d="m 148.89162,95.509291 -0.3175,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path166" />
+    <path
+       d="m 148.57412,95.228833 -0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path167" />
+    <path
+       d="m 148.33335,94.879583 -0.15081,-0.394229"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path168" />
+    <path
+       d="m 148.18254,94.485354 -0.0503,-0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path169" />
+    <path
+       d="m 148.13227,94.064666 0.0503,-0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path170" />
+    <path
+       d="m 148.18254,93.643979 0.15081,-0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path171" />
+    <path
+       d="m 148.33335,93.247104 0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path172" />
+    <path
+       d="m 148.57412,92.897854 0.3175,-0.280459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path173" />
+    <path
+       d="m 148.89162,92.617395 0.37307,-0.195791"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path174" />
+    <path
+       d="m 149.26469,92.421604 0.41275,-0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path175" />
+    <path
+       d="m 149.67744,92.321062 h 0.42333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path176" />
+    <path
+       d="m 150.10077,92.321062 0.4101,0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path177" />
+    <path
+       d="m 150.51087,92.421604 0.37571,0.195791"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path178" />
+    <path
+       d="m 150.88658,92.617395 0.3175,0.280459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path179" />
+    <path
+       d="m 151.20408,92.897854 0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path180" />
+    <path
+       d="m 151.44485,93.247104 0.14817,0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path181" />
+    <path
+       d="m 151.59302,93.643979 0.0529,0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path182" />
+    <path
+       d="m 147.38614,91.604041 -0.0503,0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path183" />
+    <path
+       d="m 147.33587,92.024729 -0.15081,0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path184" />
+    <path
+       d="m 147.18506,92.421604 -0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path185" />
+    <path
+       d="m 146.94429,92.770854 -0.3175,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path186" />
+    <path
+       d="m 146.62679,93.051312 -0.37306,0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path187" />
+    <path
+       d="m 146.25373,93.247104 -0.41275,0.100541"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path188" />
+    <path
+       d="m 145.84098,93.347645 h -0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path189" />
+    <path
+       d="m 145.41764,93.347645 -0.4101,-0.100541"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path190" />
+    <path
+       d="m 145.00754,93.247104 -0.37571,-0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path191" />
+    <path
+       d="m 144.63183,93.051312 -0.3175,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path192" />
+    <path
+       d="m 144.31433,92.770854 -0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path193" />
+    <path
+       d="m 144.07356,92.421604 -0.14817,-0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path194" />
+    <path
+       d="m 143.92539,92.024729 -0.0529,-0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path195" />
+    <path
+       d="m 143.87248,91.604041 0.0529,-0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path196" />
+    <path
+       d="m 143.92539,91.183354 0.14817,-0.39423"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path197" />
+    <path
+       d="m 144.07356,90.789124 0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path198" />
+    <path
+       d="m 144.31433,90.439874 0.3175,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path199" />
+    <path
+       d="m 144.63183,90.159416 0.37571,-0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path200" />
+    <path
+       d="m 145.00754,89.963624 0.4101,-0.103187"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path201" />
+    <path
+       d="m 145.41764,89.860437 h 0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path202" />
+    <path
+       d="m 145.84098,89.860437 0.41275,0.103187"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path203" />
+    <path
+       d="m 146.25373,89.963624 0.37306,0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path204" />
+    <path
+       d="m 146.62679,90.159416 0.3175,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path205" />
+    <path
+       d="m 146.94429,90.439874 0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path206" />
+    <path
+       d="m 147.18506,90.789124 0.15081,0.39423"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path207" />
+    <path
+       d="m 147.33587,91.183354 0.0503,0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path208" />
+    <path
+       d="m 155.90308,81.769479 -0.0503,0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path209" />
+    <path
+       d="M 155.85281,82.190166 155.702,82.584395"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path210" />
+    <path
+       d="m 155.702,82.584395 -0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path211" />
+    <path
+       d="m 155.46123,82.933645 -0.31486,0.280459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path212" />
+    <path
+       d="m 155.14637,83.214104 -0.3757,0.198437"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path213" />
+    <path
+       d="m 154.77067,83.412541 -0.41011,0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path214" />
+    <path
+       d="m 154.36056,83.513083 h -0.42333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path215" />
+    <path
+       d="m 153.93723,83.513083 -0.41275,-0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path216" />
+    <path
+       d="m 153.52448,83.412541 -0.37571,-0.198437"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path217" />
+    <path
+       d="m 153.14877,83.214104 -0.31485,-0.280459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path218" />
+    <path
+       d="m 152.83392,82.933645 -0.24078,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path219" />
+    <path
+       d="m 152.59314,82.584395 -0.15081,-0.394229"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path220" />
+    <path
+       d="m 152.44233,82.190166 -0.0503,-0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path221" />
+    <path
+       d="m 152.39206,81.769479 0.0503,-0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path222" />
+    <path
+       d="m 152.44233,81.348791 0.15081,-0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path223" />
+    <path
+       d="m 152.59314,80.951916 0.24078,-0.346604"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path224" />
+    <path
+       d="m 152.83392,80.605312 0.31485,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path225" />
+    <path
+       d="m 153.14877,80.324854 0.37571,-0.198438"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path226" />
+    <path
+       d="m 153.52448,80.126416 0.41275,-0.100541"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path227" />
+    <path
+       d="m 153.93723,80.025875 h 0.42333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path228" />
+    <path
+       d="m 154.36056,80.025875 0.41011,0.100541"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path229" />
+    <path
+       d="m 154.77067,80.126416 0.3757,0.198438"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path230" />
+    <path
+       d="m 155.14637,80.324854 0.31486,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path231" />
+    <path
+       d="m 155.46123,80.605312 0.24077,0.346604"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path232" />
+    <path
+       d="m 155.702,80.951916 0.15081,0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path233" />
+    <path
+       d="m 155.85281,81.348791 0.0503,0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path234" />
+    <path
+       d="m 160.16287,84.227458 -0.0503,0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path235" />
+    <path
+       d="m 160.1126,84.648145 -0.15081,0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path236" />
+    <path
+       d="m 159.96179,85.04502 -0.24077,0.346605"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path237" />
+    <path
+       d="m 159.72102,85.391625 -0.3175,0.283104"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path238" />
+    <path
+       d="m 159.40352,85.674729 -0.37306,0.195791"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path239" />
+    <path
+       d="m 159.03046,85.87052 -0.41275,0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path240" />
+    <path
+       d="m 158.61771,85.971062 h -0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path241" />
+    <path
+       d="m 158.19437,85.971062 -0.4101,-0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path242" />
+    <path
+       d="m 157.78427,85.87052 -0.37571,-0.195791"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path243" />
+    <path
+       d="m 157.40856,85.674729 -0.3175,-0.283104"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path244" />
+    <path
+       d="M 157.09106,85.391625 156.85029,85.04502"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path245" />
+    <path
+       d="m 156.85029,85.04502 -0.14817,-0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path246" />
+    <path
+       d="m 156.70212,84.648145 -0.0529,-0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path247" />
+    <path
+       d="m 156.64921,84.227458 0.0529,-0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path248" />
+    <path
+       d="m 156.70212,83.80677 0.14817,-0.394229"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path249" />
+    <path
+       d="m 156.85029,83.412541 0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path250" />
+    <path
+       d="m 157.09106,83.063291 0.3175,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path251" />
+    <path
+       d="m 157.40856,82.782833 0.37571,-0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path252" />
+    <path
+       d="m 157.78427,82.587041 0.4101,-0.103187"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path253" />
+    <path
+       d="m 158.19437,82.483854 h 0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path254" />
+    <path
+       d="m 158.61771,82.483854 0.41275,0.103187"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path255" />
+    <path
+       d="m 159.03046,82.587041 0.37306,0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path256" />
+    <path
+       d="m 159.40352,82.782833 0.3175,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path257" />
+    <path
+       d="m 159.72102,83.063291 0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path258" />
+    <path
+       d="m 159.96179,83.412541 0.15081,0.394229"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path259" />
+    <path
+       d="m 160.1126,83.80677 0.0503,0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path260" />
+    <path
+       d="m 160.16287,89.146062 -0.0503,0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path261" />
+    <path
+       d="m 160.1126,89.566749 -0.15081,0.39423"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path262" />
+    <path
+       d="m 159.96179,89.960979 -0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path263" />
+    <path
+       d="m 159.72102,90.310229 -0.3175,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path264" />
+    <path
+       d="m 159.40352,90.590687 -0.37306,0.198437"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path265" />
+    <path
+       d="m 159.03046,90.789124 -0.41275,0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path266" />
+    <path
+       d="m 158.61771,90.889666 h -0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path267" />
+    <path
+       d="m 158.19437,90.889666 -0.4101,-0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path268" />
+    <path
+       d="m 157.78427,90.789124 -0.37571,-0.198437"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path269" />
+    <path
+       d="m 157.40856,90.590687 -0.3175,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path270" />
+    <path
+       d="m 157.09106,90.310229 -0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path271" />
+    <path
+       d="m 156.85029,89.960979 -0.14817,-0.39423"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path272" />
+    <path
+       d="m 156.70212,89.566749 -0.0529,-0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path273" />
+    <path
+       d="m 156.64921,89.146062 0.0529,-0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path274" />
+    <path
+       d="M 156.70212,88.725375 156.85029,88.3285"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path275" />
+    <path
+       d="m 156.85029,88.3285 0.24077,-0.346605"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path276" />
+    <path
+       d="m 157.09106,87.981895 0.3175,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path277" />
+    <path
+       d="M 157.40856,87.701437 157.78427,87.503"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path278" />
+    <path
+       d="m 157.78427,87.503 0.4101,-0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path279" />
+    <path
+       d="m 158.19437,87.402458 h 0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path280" />
+    <path
+       d="M 158.61771,87.402458 159.03046,87.503"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path281" />
+    <path
+       d="m 159.03046,87.503 0.37306,0.198437"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path282" />
+    <path
+       d="m 159.40352,87.701437 0.3175,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path283" />
+    <path
+       d="m 159.72102,87.981895 0.24077,0.346605"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path284" />
+    <path
+       d="m 159.96179,88.3285 0.15081,0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path285" />
+    <path
+       d="m 160.1126,88.725375 0.0503,0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path286" />
+    <path
+       d="m 155.90308,86.688083 -0.0503,0.418042"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path287" />
+    <path
+       d="M 155.85281,87.106125 155.702,87.503"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path288" />
+    <path
+       d="m 155.702,87.503 -0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path289" />
+    <path
+       d="m 155.46123,87.85225 -0.31486,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path290" />
+    <path
+       d="m 155.14637,88.132708 -0.3757,0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path291" />
+    <path
+       d="m 154.77067,88.3285 -0.41011,0.103187"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path292" />
+    <path
+       d="m 154.36056,88.431687 h -0.42333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path293" />
+    <path
+       d="M 153.93723,88.431687 153.52448,88.3285"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path294" />
+    <path
+       d="m 153.52448,88.3285 -0.37571,-0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path295" />
+    <path
+       d="M 153.14877,88.132708 152.83392,87.85225"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path296" />
+    <path
+       d="M 152.83392,87.85225 152.59314,87.503"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path297" />
+    <path
+       d="m 152.59314,87.503 -0.15081,-0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path298" />
+    <path
+       d="m 152.44233,87.106125 -0.0503,-0.418042"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path299" />
+    <path
+       d="m 152.39206,86.688083 0.0503,-0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path300" />
+    <path
+       d="m 152.44233,86.267395 0.15081,-0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path301" />
+    <path
+       d="m 152.59314,85.87052 0.24078,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path302" />
+    <path
+       d="m 152.83392,85.52127 0.31485,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path303" />
+    <path
+       d="m 153.14877,85.240812 0.37571,-0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path304" />
+    <path
+       d="m 153.52448,85.04502 0.41275,-0.100541"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path305" />
+    <path
+       d="m 153.93723,84.944479 h 0.42333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path306" />
+    <path
+       d="m 154.36056,84.944479 0.41011,0.100541"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path307" />
+    <path
+       d="m 154.77067,85.04502 0.3757,0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path308" />
+    <path
+       d="m 155.14637,85.240812 0.31486,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path309" />
+    <path
+       d="m 155.46123,85.52127 0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path310" />
+    <path
+       d="m 155.702,85.87052 0.15081,0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path311" />
+    <path
+       d="m 155.85281,86.267395 0.0503,0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path312" />
+    <path
+       d="m 147.38614,81.769479 -0.0503,0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path313" />
+    <path
+       d="m 147.33587,82.190166 -0.15081,0.394229"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path314" />
+    <path
+       d="m 147.18506,82.584395 -0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path315" />
+    <path
+       d="m 146.94429,82.933645 -0.3175,0.280459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path316" />
+    <path
+       d="m 146.62679,83.214104 -0.37306,0.198437"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path317" />
+    <path
+       d="m 146.25373,83.412541 -0.41275,0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path318" />
+    <path
+       d="m 145.84098,83.513083 h -0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path319" />
+    <path
+       d="m 145.41764,83.513083 -0.4101,-0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path320" />
+    <path
+       d="m 145.00754,83.412541 -0.37571,-0.198437"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path321" />
+    <path
+       d="m 144.63183,83.214104 -0.3175,-0.280459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path322" />
+    <path
+       d="m 144.31433,82.933645 -0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path323" />
+    <path
+       d="m 144.07356,82.584395 -0.14817,-0.394229"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path324" />
+    <path
+       d="m 143.92539,82.190166 -0.0529,-0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path325" />
+    <path
+       d="m 143.87248,81.769479 0.0529,-0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path326" />
+    <path
+       d="m 143.92539,81.348791 0.14817,-0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path327" />
+    <path
+       d="m 144.07356,80.951916 0.24077,-0.346604"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path328" />
+    <path
+       d="m 144.31433,80.605312 0.3175,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path329" />
+    <path
+       d="m 144.63183,80.324854 0.37571,-0.198438"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path330" />
+    <path
+       d="m 145.00754,80.126416 0.4101,-0.100541"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path331" />
+    <path
+       d="m 145.41764,80.025875 h 0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path332" />
+    <path
+       d="m 145.84098,80.025875 0.41275,0.100541"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path333" />
+    <path
+       d="m 146.25373,80.126416 0.37306,0.198438"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path334" />
+    <path
+       d="m 146.62679,80.324854 0.3175,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path335" />
+    <path
+       d="m 146.94429,80.605312 0.24077,0.346604"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path336" />
+    <path
+       d="m 147.18506,80.951916 0.15081,0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path337" />
+    <path
+       d="m 147.33587,81.348791 0.0503,0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path338" />
+    <path
+       d="m 151.64594,89.146062 -0.0529,0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path339" />
+    <path
+       d="m 151.59302,89.566749 -0.14817,0.39423"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path340" />
+    <path
+       d="m 151.44485,89.960979 -0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path341" />
+    <path
+       d="m 151.20408,90.310229 -0.3175,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path342" />
+    <path
+       d="m 150.88658,90.590687 -0.37571,0.198437"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path343" />
+    <path
+       d="m 150.51087,90.789124 -0.4101,0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path344" />
+    <path
+       d="m 150.10077,90.889666 h -0.42333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path345" />
+    <path
+       d="m 149.67744,90.889666 -0.41275,-0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path346" />
+    <path
+       d="m 149.26469,90.789124 -0.37307,-0.198437"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path347" />
+    <path
+       d="m 148.89162,90.590687 -0.3175,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path348" />
+    <path
+       d="m 148.57412,90.310229 -0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path349" />
+    <path
+       d="m 148.33335,89.960979 -0.15081,-0.39423"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path350" />
+    <path
+       d="m 148.18254,89.566749 -0.0503,-0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path351" />
+    <path
+       d="m 148.13227,89.146062 0.0503,-0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path352" />
+    <path
+       d="M 148.18254,88.725375 148.33335,88.3285"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path353" />
+    <path
+       d="m 148.33335,88.3285 0.24077,-0.346605"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path354" />
+    <path
+       d="m 148.57412,87.981895 0.3175,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path355" />
+    <path
+       d="M 148.89162,87.701437 149.26469,87.503"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path356" />
+    <path
+       d="m 149.26469,87.503 0.41275,-0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path357" />
+    <path
+       d="m 149.67744,87.402458 h 0.42333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path358" />
+    <path
+       d="m 150.10077,87.402458 0.4101,0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path359" />
+    <path
+       d="m 150.51087,87.503 0.37571,0.198437"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path360" />
+    <path
+       d="m 150.88658,87.701437 0.3175,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path361" />
+    <path
+       d="m 151.20408,87.981895 0.24077,0.346605"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path362" />
+    <path
+       d="m 151.44485,88.3285 0.14817,0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path363" />
+    <path
+       d="m 151.59302,88.725375 0.0529,0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path364" />
+    <path
+       d="m 147.38614,86.688083 -0.0503,0.418042"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path365" />
+    <path
+       d="M 147.33587,87.106125 147.18506,87.503"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path366" />
+    <path
+       d="m 147.18506,87.503 -0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path367" />
+    <path
+       d="m 146.94429,87.85225 -0.3175,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path368" />
+    <path
+       d="M 146.62679,88.132708 146.25373,88.3285"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path369" />
+    <path
+       d="m 146.25373,88.3285 -0.41275,0.103187"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path370" />
+    <path
+       d="m 145.84098,88.431687 h -0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path371" />
+    <path
+       d="M 145.41764,88.431687 145.00754,88.3285"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path372" />
+    <path
+       d="m 145.00754,88.3285 -0.37571,-0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path373" />
+    <path
+       d="m 144.63183,88.132708 -0.3175,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path374" />
+    <path
+       d="M 144.31433,87.85225 144.07356,87.503"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path375" />
+    <path
+       d="m 144.07356,87.503 -0.14817,-0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path376" />
+    <path
+       d="m 143.92539,87.106125 -0.0529,-0.418042"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path377" />
+    <path
+       d="m 143.87248,86.688083 0.0529,-0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path378" />
+    <path
+       d="m 143.92539,86.267395 0.14817,-0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path379" />
+    <path
+       d="m 144.07356,85.87052 0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path380" />
+    <path
+       d="m 144.31433,85.52127 0.3175,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path381" />
+    <path
+       d="m 144.63183,85.240812 0.37571,-0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path382" />
+    <path
+       d="m 145.00754,85.04502 0.4101,-0.100541"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path383" />
+    <path
+       d="m 145.41764,84.944479 h 0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path384" />
+    <path
+       d="m 145.84098,84.944479 0.41275,0.100541"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path385" />
+    <path
+       d="m 146.25373,85.04502 0.37306,0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path386" />
+    <path
+       d="m 146.62679,85.240812 0.3175,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path387" />
+    <path
+       d="m 146.94429,85.52127 0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path388" />
+    <path
+       d="m 147.18506,85.87052 0.15081,0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path389" />
+    <path
+       d="m 147.33587,86.267395 0.0503,0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path390" />
+    <path
+       d="m 143.12635,89.146062 -0.0503,0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path391" />
+    <path
+       d="m 143.07608,89.566749 -0.15081,0.39423"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path392" />
+    <path
+       d="m 142.92527,89.960979 -0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path393" />
+    <path
+       d="m 142.6845,90.310229 -0.31486,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path394" />
+    <path
+       d="m 142.36964,90.590687 -0.3757,0.198437"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path395" />
+    <path
+       d="m 141.99394,90.789124 -0.41275,0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path396" />
+    <path
+       d="m 141.58119,90.889666 h -0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path397" />
+    <path
+       d="m 141.15785,90.889666 -0.4101,-0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path398" />
+    <path
+       d="m 140.74775,90.789124 -0.37571,-0.198437"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path399" />
+    <path
+       d="m 140.37204,90.590687 -0.31485,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path400" />
+    <path
+       d="m 140.05719,90.310229 -0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path401" />
+    <path
+       d="m 139.81642,89.960979 -0.15082,-0.39423"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path402" />
+    <path
+       d="m 139.6656,89.566749 -0.0503,-0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path403" />
+    <path
+       d="m 139.61533,89.146062 0.0503,-0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path404" />
+    <path
+       d="M 139.6656,88.725375 139.81642,88.3285"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path405" />
+    <path
+       d="m 139.81642,88.3285 0.24077,-0.346605"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path406" />
+    <path
+       d="m 140.05719,87.981895 0.31485,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path407" />
+    <path
+       d="M 140.37204,87.701437 140.74775,87.503"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path408" />
+    <path
+       d="m 140.74775,87.503 0.4101,-0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path409" />
+    <path
+       d="m 141.15785,87.402458 h 0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path410" />
+    <path
+       d="M 141.58119,87.402458 141.99394,87.503"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path411" />
+    <path
+       d="m 141.99394,87.503 0.3757,0.198437"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path412" />
+    <path
+       d="m 142.36964,87.701437 0.31486,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path413" />
+    <path
+       d="m 142.6845,87.981895 0.24077,0.346605"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path414" />
+    <path
+       d="m 142.92527,88.3285 0.15081,0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path415" />
+    <path
+       d="m 143.07608,88.725375 0.0503,0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path416" />
+    <path
+       d="m 151.64594,84.227458 -0.0529,0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path417" />
+    <path
+       d="m 151.59302,84.648145 -0.14817,0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path418" />
+    <path
+       d="m 151.44485,85.04502 -0.24077,0.346605"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path419" />
+    <path
+       d="m 151.20408,85.391625 -0.3175,0.283104"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path420" />
+    <path
+       d="m 150.88658,85.674729 -0.37571,0.195791"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path421" />
+    <path
+       d="m 150.51087,85.87052 -0.4101,0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path422" />
+    <path
+       d="m 150.10077,85.971062 h -0.42333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path423" />
+    <path
+       d="M 149.67744,85.971062 149.26469,85.87052"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path424" />
+    <path
+       d="m 149.26469,85.87052 -0.37307,-0.195791"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path425" />
+    <path
+       d="m 148.89162,85.674729 -0.3175,-0.283104"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path426" />
+    <path
+       d="M 148.57412,85.391625 148.33335,85.04502"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path427" />
+    <path
+       d="m 148.33335,85.04502 -0.15081,-0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path428" />
+    <path
+       d="m 148.18254,84.648145 -0.0503,-0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path429" />
+    <path
+       d="m 148.13227,84.227458 0.0503,-0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path430" />
+    <path
+       d="m 148.18254,83.80677 0.15081,-0.394229"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path431" />
+    <path
+       d="m 148.33335,83.412541 0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path432" />
+    <path
+       d="m 148.57412,83.063291 0.3175,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path433" />
+    <path
+       d="m 148.89162,82.782833 0.37307,-0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path434" />
+    <path
+       d="m 149.26469,82.587041 0.41275,-0.103187"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path435" />
+    <path
+       d="m 149.67744,82.483854 h 0.42333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path436" />
+    <path
+       d="m 150.10077,82.483854 0.4101,0.103187"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path437" />
+    <path
+       d="m 150.51087,82.587041 0.37571,0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path438" />
+    <path
+       d="m 150.88658,82.782833 0.3175,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path439" />
+    <path
+       d="m 151.20408,83.063291 0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path440" />
+    <path
+       d="m 151.44485,83.412541 0.14817,0.394229"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path441" />
+    <path
+       d="m 151.59302,83.80677 0.0529,0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path442" />
+    <path
+       d="m 151.64594,79.308854 -0.0529,0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path443" />
+    <path
+       d="m 151.59302,79.729541 -0.14817,0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path444" />
+    <path
+       d="m 151.44485,80.126416 -0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path445" />
+    <path
+       d="m 151.20408,80.475666 -0.3175,0.280459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path446" />
+    <path
+       d="m 150.88658,80.756125 -0.37571,0.195791"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path447" />
+    <path
+       d="m 150.51087,80.951916 -0.4101,0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path448" />
+    <path
+       d="m 150.10077,81.052458 h -0.42333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path449" />
+    <path
+       d="m 149.67744,81.052458 -0.41275,-0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path450" />
+    <path
+       d="m 149.26469,80.951916 -0.37307,-0.195791"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path451" />
+    <path
+       d="m 148.89162,80.756125 -0.3175,-0.280459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path452" />
+    <path
+       d="m 148.57412,80.475666 -0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path453" />
+    <path
+       d="m 148.33335,80.126416 -0.15081,-0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path454" />
+    <path
+       d="m 148.18254,79.729541 -0.0503,-0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path455" />
+    <path
+       d="m 148.13227,79.308854 0.0503,-0.418042"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path456" />
+    <path
+       d="m 148.18254,78.890812 0.15081,-0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path457" />
+    <path
+       d="m 148.33335,78.493937 0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path458" />
+    <path
+       d="m 148.57412,78.144687 0.3175,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path459" />
+    <path
+       d="m 148.89162,77.864229 0.37307,-0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path460" />
+    <path
+       d="m 149.26469,77.668437 0.41275,-0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path461" />
+    <path
+       d="m 149.67744,77.567895 h 0.42333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path462" />
+    <path
+       d="m 150.10077,77.567895 0.4101,0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path463" />
+    <path
+       d="m 150.51087,77.668437 0.37571,0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path464" />
+    <path
+       d="m 150.88658,77.864229 0.3175,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path465" />
+    <path
+       d="m 151.20408,78.144687 0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path466" />
+    <path
+       d="m 151.44485,78.493937 0.14817,0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path467" />
+    <path
+       d="m 151.59302,78.890812 0.0529,0.418042"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path468" />
+    <path
+       d="m 143.12635,84.227458 -0.0503,0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path469" />
+    <path
+       d="m 143.07608,84.648145 -0.15081,0.396875"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path470" />
+    <path
+       d="m 142.92527,85.04502 -0.24077,0.346605"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path471" />
+    <path
+       d="m 142.6845,85.391625 -0.31486,0.283104"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path472" />
+    <path
+       d="m 142.36964,85.674729 -0.3757,0.195791"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path473" />
+    <path
+       d="m 141.99394,85.87052 -0.41275,0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path474" />
+    <path
+       d="m 141.58119,85.971062 h -0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path475" />
+    <path
+       d="m 141.15785,85.971062 -0.4101,-0.100542"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path476" />
+    <path
+       d="m 140.74775,85.87052 -0.37571,-0.195791"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path477" />
+    <path
+       d="m 140.37204,85.674729 -0.31485,-0.283104"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path478" />
+    <path
+       d="M 140.05719,85.391625 139.81642,85.04502"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path479" />
+    <path
+       d="M 139.81642,85.04502 139.6656,84.648145"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path480" />
+    <path
+       d="m 139.6656,84.648145 -0.0503,-0.420687"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path481" />
+    <path
+       d="m 139.61533,84.227458 0.0503,-0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path482" />
+    <path
+       d="m 139.6656,83.80677 0.15082,-0.394229"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path483" />
+    <path
+       d="m 139.81642,83.412541 0.24077,-0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path484" />
+    <path
+       d="m 140.05719,83.063291 0.31485,-0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path485" />
+    <path
+       d="m 140.37204,82.782833 0.37571,-0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path486" />
+    <path
+       d="m 140.74775,82.587041 0.4101,-0.103187"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path487" />
+    <path
+       d="m 141.15785,82.483854 h 0.42334"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path488" />
+    <path
+       d="m 141.58119,82.483854 0.41275,0.103187"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path489" />
+    <path
+       d="m 141.99394,82.587041 0.3757,0.195792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path490" />
+    <path
+       d="m 142.36964,82.782833 0.31486,0.280458"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path491" />
+    <path
+       d="m 142.6845,83.063291 0.24077,0.34925"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path492" />
+    <path
+       d="m 142.92527,83.412541 0.15081,0.394229"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path493" />
+    <path
+       d="m 143.07608,83.80677 0.0503,0.420688"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path494" />
+    <path
+       d="m 154.67012,102.02598 h -9.56468"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path495" />
+    <path
+       d="M 145.10544,102.02598 Z"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path496" />
+    <path
+       d="m 145.10544,102.02598 -0.3228,-0.045"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path497" />
+    <path
+       d="m 144.78264,101.981 -0.29897,-0.13494"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path498" />
+    <path
+       d="m 144.48367,101.84606 -0.25136,-0.21166"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path499" />
+    <path
+       d="m 144.23231,101.6344 -0.17992,-0.27253"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path500" />
+    <path
+       d="m 144.05239,101.36187 -0.10054,-0.3122"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path501" />
+    <path
+       d="M 143.95185,101.04967 Z"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path502" />
+    <path
+       d="m 143.95185,101.04967 -0.16404,-0.7038"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path503" />
+    <path
+       d="M 143.78781,100.34587 143.5391,99.668541"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path504" />
+    <path
+       d="m 143.5391,99.668541 -0.33337,-0.642937"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path505" />
+    <path
+       d="m 143.20573,99.025604 -0.40746,-0.597959"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path506" />
+    <path
+       d="m 142.79827,98.427645 -0.4789,-0.542396"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path507" />
+    <path
+       d="m 142.31937,97.885249 -0.54239,-0.478895"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path508" />
+    <path
+       d="m 141.77698,97.406354 -0.59531,-0.407459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path509" />
+    <path
+       d="m 141.18167,96.998895 -0.64294,-0.330729"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path510" />
+    <path
+       d="m 140.53873,96.668166 -0.67998,-0.251354"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path511" />
+    <path
+       d="M 139.85875,96.416812 139.15496,96.25277"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path512" />
+    <path
+       d="M 139.15496,96.25277 Z"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path513" />
+    <path
+       d="m 139.15496,96.25277 -0.31221,-0.0979"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path514" />
+    <path
+       d="m 138.84275,96.154874 -0.27252,-0.182562"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path515" />
+    <path
+       d="m 138.57023,95.972312 -0.21167,-0.251354"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path516" />
+    <path
+       d="m 138.35856,95.720958 -0.13229,-0.298979"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path517" />
+    <path
+       d="m 138.22627,95.421979 -0.0476,-0.322792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path518" />
+    <path
+       d="M 138.17864,95.099187 V 83.192937 Z"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path519" />
+    <path
+       d="M 138.17864,83.192937 Z"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path520" />
+    <path
+       d="m 138.17864,83.192937 0.0476,-0.325437"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path521" />
+    <path
+       d="m 138.22627,82.8675 0.13229,-0.29898"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path522" />
+    <path
+       d="m 138.35856,82.56852 0.21167,-0.248708"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path523" />
+    <path
+       d="m 138.57023,82.319812 0.27252,-0.182562"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path524" />
+    <path
+       d="m 138.84275,82.13725 0.31221,-0.0979"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path525" />
+    <path
+       d="M 139.15496,82.039354 Z"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path526" />
+    <path
+       d="m 139.15496,82.039354 0.70379,-0.164042"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path527" />
+    <path
+       d="m 139.85875,81.875312 0.67998,-0.251354"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path528" />
+    <path
+       d="m 140.53873,81.623958 0.64294,-0.330729"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path529" />
+    <path
+       d="m 141.18167,81.293229 0.59531,-0.410104"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path530" />
+    <path
+       d="m 141.77698,80.883125 0.54239,-0.47625"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path531" />
+    <path
+       d="m 142.31937,80.406875 0.4789,-0.542396"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path532" />
+    <path
+       d="m 142.79827,79.864479 0.40746,-0.597959"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path533" />
+    <path
+       d="m 143.20573,79.26652 0.33337,-0.642937"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path534" />
+    <path
+       d="m 143.5391,78.623583 0.24871,-0.677333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path535" />
+    <path
+       d="m 143.78781,77.94625 0.16404,-0.703792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path536" />
+    <path
+       d="M 143.95185,77.242458 Z"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path537" />
+    <path
+       d="m 143.95185,77.242458 0.10054,-0.312208"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path538" />
+    <path
+       d="m 144.05239,76.93025 0.17992,-0.272521"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path539" />
+    <path
+       d="m 144.23231,76.657729 0.25136,-0.211667"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path540" />
+    <path
+       d="m 144.48367,76.446062 0.29897,-0.134937"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path541" />
+    <path
+       d="m 144.78264,76.311125 0.3228,-0.04498"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path542" />
+    <path
+       d="m 145.10544,76.266146 h 9.56468"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path543" />
+    <path
+       d="M 154.67012,76.266146 Z"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path544" />
+    <path
+       d="m 154.67012,76.266146 0.32544,0.04498"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path545" />
+    <path
+       d="m 154.99556,76.311125 0.29898,0.134937"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path546" />
+    <path
+       d="m 155.29454,76.446062 0.24871,0.211667"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path547" />
+    <path
+       d="m 155.54325,76.657729 0.18256,0.272521"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path548" />
+    <path
+       d="m 155.72581,76.93025 0.10054,0.312208"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path549" />
+    <path
+       d="M 155.82635,77.242458 Z"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path550" />
+    <path
+       d="m 155.82635,77.242458 0.16404,0.703792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path551" />
+    <path
+       d="m 155.99039,77.94625 0.24871,0.677333"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path552" />
+    <path
+       d="m 156.2391,78.623583 0.33073,0.642937"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path553" />
+    <path
+       d="m 156.56983,79.26652 0.41011,0.597959"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path554" />
+    <path
+       d="m 156.97994,79.864479 0.47889,0.542396"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path555" />
+    <path
+       d="m 157.45883,80.406875 0.5424,0.47625"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path556" />
+    <path
+       d="m 158.00123,80.883125 0.59531,0.410104"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path557" />
+    <path
+       d="m 158.59654,81.293229 0.64294,0.330729"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path558" />
+    <path
+       d="m 159.23948,81.623958 0.67733,0.251354"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path559" />
+    <path
+       d="m 159.91681,81.875312 0.70644,0.164042"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path560" />
+    <path
+       d="M 160.62325,82.039354 Z"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path561" />
+    <path
+       d="m 160.62325,82.039354 0.31221,0.0979"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path562" />
+    <path
+       d="m 160.93546,82.13725 0.27252,0.182562"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path563" />
+    <path
+       d="M 161.20798,82.319812 161.417,82.56852"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path564" />
+    <path
+       d="m 161.417,82.56852 0.13494,0.29898"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path565" />
+    <path
+       d="m 161.55194,82.8675 0.045,0.325437"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path566" />
+    <path
+       d="m 161.59692,83.192937 v 11.90625 z"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path567" />
+    <path
+       d="M 161.59692,95.099187 Z"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path568" />
+    <path
+       d="m 161.59692,95.099187 -0.045,0.322792"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path569" />
+    <path
+       d="M 161.55194,95.421979 161.417,95.720958"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path570" />
+    <path
+       d="m 161.417,95.720958 -0.20902,0.251354"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path571" />
+    <path
+       d="m 161.20798,95.972312 -0.27252,0.182562"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path572" />
+    <path
+       d="m 160.93546,96.154874 -0.31221,0.0979"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path573" />
+    <path
+       d="M 160.62325,96.25277 Z"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path574" />
+    <path
+       d="m 160.62325,96.25277 -0.70644,0.164042"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path575" />
+    <path
+       d="m 159.91681,96.416812 -0.67733,0.251354"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path576" />
+    <path
+       d="m 159.23948,96.668166 -0.64294,0.330729"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path577" />
+    <path
+       d="m 158.59654,96.998895 -0.59531,0.407459"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path578" />
+    <path
+       d="m 158.00123,97.406354 -0.5424,0.478895"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path579" />
+    <path
+       d="m 157.45883,97.885249 -0.47889,0.542396"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path580" />
+    <path
+       d="m 156.97994,98.427645 -0.41011,0.597959"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path581" />
+    <path
+       d="m 156.56983,99.025604 -0.33073,0.642937"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path582" />
+    <path
+       d="m 156.2391,99.668541 -0.24871,0.677329"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path583" />
+    <path
+       d="m 155.99039,100.34587 -0.16404,0.7038"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path584" />
+    <path
+       d="M 155.82635,101.04967 Z"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path585" />
+    <path
+       d="m 155.82635,101.04967 -0.10054,0.3122"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path586" />
+    <path
+       d="m 155.72581,101.36187 -0.18256,0.27253"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path587" />
+    <path
+       d="m 155.54325,101.6344 -0.24871,0.21166"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path588" />
+    <path
+       d="m 155.29454,101.84606 -0.29898,0.13494"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path589" />
+    <path
+       d="m 154.99556,101.981 -0.32544,0.045"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.132292"
+       id="path590" />
+  </g>
+</svg>
