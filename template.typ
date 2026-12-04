@@ -8,7 +8,7 @@
   // druk dwustronny: numer strony przy zewnętrznej krawędzi
   set page(
     paper: "a4",
-    margin: (inside: 2.8cm, outside: 2.8cm, y: 2.5cm),
+    margin: 2.5cm,
     footer: context align(
       if calc.even(here().page()) { left } else { right },
       counter(page).display(),
