@@ -61,9 +61,8 @@ Branża kosmiczna przez ostatnie lata bardzo dojrzała, i stała się dynamiczny
 Jednym z najważniejszych aspektów tych innowacji jest miniaturyzacja - wznoszenie ładunku w kosmos to ogromne koszta, a każdy kilogram mniej to zaoszczędzone tysiące dolarów.
 Pomógł tu fakt, że miniaturyzacja dotyczy niemal wszystkich technologii których używamy - przykładowo, dzięki branży mobilnej, która naciskała na energooszczędność procesorów w telefonach, z tych samych wydajniejszych i mniejszych procesorów mogą korzystać firmy kosmiczne.
 
-#figure(
-  caption: [Mimo gwałtownego spadku kosztów w ciągu ostatniej dekady, wzniesienie kilograma ładunku na niską orbite wciąż wynosi \~2000\$ @owid-space-exploration-satellites],
-  image("images/cost-space-launches-low-earth-orbit.svg"),
+#rys("images/cost-space-launches-low-earth-orbit.svg",
+   [Mimo gwałtownego spadku kosztów w ciągu ostatniej dekady, wzniesienie kilograma ładunku na niską orbite wciąż wynosi \~2000\$ @owid-space-exploration-satellites], width: 90%
 )
 
 //> Czy takie "wnioski w podpisie zdj" to git pomysł? Czy powinienem tu też dopisać sam opis zdjecia (że "grafika z world in data") ?
@@ -72,7 +71,7 @@ Postępy w miniaturyzacji otworzyły droge tzw. "Nano Satelitom", czyli satelit 
 
 #figure(caption: [Ilość wzniesionych "Nano Satelit" w ostatnich latach @nanosatsDatabase.], image(
   "images/Nanosats_years_2026-07-31.svg",
-  width: 90%,
+  width: 95%,
 ))
 
 Europejska Agencja Kosmiczna organizuje nawet zawody dla młodzieży w budowaniu "CanSat'ów", czyli pseudo-satelit wielkości puszki po napojach @cansatWiki. Zawodnicy w wieku około licealnym sami projektują i budują swoje satelity, które będą w stanie wykonać określoną przez nich misje (np. zebrać obrazy terenu), utrzymać komunikacje oraz bezpiecznie wylądować. Satelity zespołów, którym uda dostać się do ostatniego etapu, są zrzucane z wysokości \~200m. Realia tych zawodów są wcale nie tak odległe od tego, co staje się możliwe w dzisiejszej branży kosmicznej.
@@ -85,11 +84,6 @@ Europejska Agencja Kosmiczna organizuje nawet zawody dla młodzieży w budowaniu
 === Nano-satelity a nano-silniki
 
 Mimo wspomnianych postępów miniaturyzacji, napęd wciąż jest dość kosztownym objętościowo elementem, z którego projektanci nano satelit często rezygnują. Wśród ponad trzech tysięcy łącznie wzniesionych nano satelit, jedyne \~280 posiada napęd @nanosatsDatabase.
-
-// - zastrzeżenie: kryterium "propulsion module" w bazie niejawne - strona keyword "Propulsion" wlicza też żagle deorbitacyjne (NanoSail-D, LightSail) → 8% traktować raczej jako górną granicę @kuluPropulsionKeyword
-// - paradoks oferty: rynek rejestruje 336 systemów napędowych smallsat (2023), a ~92% floty nadal bez napędu @hsu2023compendium (s. 15)
-
-> Czy ten wykres musi tu być, czy uwierzą po prostu mojemu cytowaniu?
 
 #rys(
   "images/Nanosats_total_2026-07-31.svg",
@@ -107,7 +101,7 @@ Zespołowi eksperymentalnej nano satelity Beihangkongshi-1 udało się, za pomoc
 
 #rys(
   "images/41586_2021_4015_Fig4_HTML.webp",
-  [Wysokość orbity satelity w ciągu trzech miesięcy - manewry 1A i 1B pokazują powrót do oryginalnej wysokości @rafalskyi2021iodine.],
+  [Wysokość orbity satelity w ciągu trzech miesięcy - manewry 1A i 1B pokazują powrót do oryginalnej wysokości @rafalskyi2021iodine.], width: 90%
 )
 
 W innym przypadku, napęd bazujący na wodzie pozwolił satelicie Star Sphere 1 przedłużyć swoją misje o 2,5 lat. @nasaSoa2026 (s. 83)
@@ -124,41 +118,42 @@ Mimo ogromu przestrzeni na orbicie ziemi, unikanie kolizji może być konieczne 
 
 
 *Deorbitacja końca misji*
-- UWE-4 (1U, NanoFEEP): obniżenie orbity (2020) - pierwsza deorbitacja EP na 1U @kramer2020uwe4 @nasaSoa2026 (s. 86)
 
-> Czy obecnie jest problemem, że trzeba je projektować tak, żeby same sie deorbitowały? czy gdyby miały zdolność do świadomego deorbitowania, to mogłyby tam siedzieć dłużej?
-- regulacje wymagają *rezultatu* (zejścia z LEO w limicie czasu), nie narzucają środka - pasywna samodeorbitacja to tylko jeden z wariantów:
-  - FCC 22-74 (IX 2022): "space stations ending their mission in, or passing through, the LEO region below 2000 km altitude and planning disposal through uncontrolled atmospheric re-entry to complete disposal as soon as practicable following end of mission, and no later than five years after the end of mission" @fcc2022deorbit (¶18; 47 CFR § 25.283(e))
-  - kluczowa definicja: "end of mission" = "the time at which the individual spacecraft is no longer capable of conducting collision avoidance maneuvers" → satelita z napędem sam decyduje, kiedy startuje 5-letni zegar @fcc2022deorbit (¶18)
-  - obowiązuje też satelity non-US z dostępem do rynku USA; w życie 09.09.2024, wymóg od 29.09.2024 (wcześniej 2-letnie grandfathering) @fcc2025guide
-  - ESA (wewnętrzne wymogi, XI 2023): faza disposal w LEO skrócona "from 25 to a maximum of five years", P(sukcesu) > 90%, dodatkowe wymogi dla konstelacji @esoc2023requirements; Zero Debris Charter (2023) - niewiążący, cel na 2030 @esa2023charter
 
-> Dalsze notatkie o deorbitacji
+Wraz z rosnącą ilością satelit na orbicie pojawia się konieczność kontroli ich deorbitacji - w 2022 roku Amerykańska komisja FCC narzuciła zasade o obowiązkowej deorbitacji satelity do 5 lat po zakończeniu jej misji @fcc2022deorbit. Dla satelit bez napędu jest to wyzwanie - "Jak się zdeorbitować, kiedy nie ma nad tym kontroli?". *Muszą* więc tak modelować ich trajektorie, żeby same mimowolnie opadały niżej.
 
-- bez napędu zgodność z 5 latami = praca nisko → krótka misja:
-  - CubeSat 1-3U: start \<400 km → życie \<6 mies.; >550 km → >5 lat niezależnie od aktywności słonecznej @russell2026lifetime
-  - CubeSat 5 kg (i = 30°): 500 km → 7,4 lat; 550 km → 15,8; 600 km → 31,8; 650 km → 61,4 lat @brito2015decay (tab. 1-3); wniosek autorów: "the maximum altitude at which this satellite can be allocated is around 550 km" dla zgodności z europejskim kodem
-  - NASA SOTA: "at orbital altitudes beyond 500 km, there is no guarantee the spacecraft will deorbit within that timeframe and some may have trouble deorbiting in under 25 years" @nasaSota2023deorbit (s. 371-372)
-  - praktyka projektowa bez napędu: "spacecraft are launched in a lower orbit for a natural decay within a few years or equipped with deorbit systems" @nasaSota2023deorbit (s. 369-370)
-- z napędem: wyżej + dłużej + aktywne zejście na koniec:
-  - ExoTerra Courier (SEP, 12U): "provides up to 1 km/s of delta-v... spiraling to 800 km from a drop-off orbit of 400 km and then deorbiting" - operacja na 800 km (pasywnie niezgodna z 5 latami) + kontrolowana deorbitacja @nasaSoa2026 (s. 94)
-  - typowy cykl misji z EP: "orbit raising, orbit maintenance, and de-orbit" @nasaSoa2026 (s. 95-96)
-  - dla CubeSatów naukowych FCC przewiduje zwolnienia case-by-case (NASA SMD opiera deorbitację na naturalnym opadzie) @fcc2025guide
-- praktyka (ESA SER 2026): 88-99% satelitów \<1000 kg kończących misję od 2020 spełnia 25-letnią regułę - ale głównie *naturalnie* (niska orbita); przy progu 5 lat z niezgodnych naprawia zgodność tylko 5-35% @esa2026ser (Exec. Summary s. 5-6; Fig. 6.28)
+Kontrola nad deorbitacją umożliwiłaby więc planowanie dłuższych misji nanosatelit.
 
-*Formacje / rendezvous*
-- CanX-4 i CanX-5: autonomiczne utrzymywanie formacji od 1 km do 50 m separacji @nasaSoa2026 (s. 77)
-- CPOD (2×3U, VACCO R236fa): zbliżenie z 997 km do minimum 0,36 km @nasaSoa2026 (s. 78)
-- GOMX-4B (NanoProp 6U): demonstracja lotu formacyjnego (2018) @nasaSoa2026 (s. 77)
+
+// Notatki od Sztucznego o deorbitacji - fajne, ale ja nie potrzebuje aż tyle o tym gadać
+// - ESA (wewnętrzne wymogi, XI 2023): faza disposal w LEO skrócona "from 25 to a maximum of five years", P(sukcesu) > 90%, dodatkowe wymogi dla konstelacji @esoc2023requirements; Zero Debris Charter (2023) - niewiążący, cel na 2030 @esa2023charter
+// - UWE-4 (1U, NanoFEEP): obniżenie orbity (2020) - pierwsza deorbitacja EP na 1U @kramer2020uwe4 @nasaSoa2026 (s. 86)
+// - bez napędu zgodność z 5 latami = praca nisko → krótka misja:
+//   - CubeSat 1-3U: start \<400 km → życie \<6 mies.; >550 km → >5 lat niezależnie od aktywności słonecznej @russell2026lifetime
+//   - CubeSat 5 kg (i = 30°): 500 km → 7,4 lat; 550 km → 15,8; 600 km → 31,8; 650 km → 61,4 lat @brito2015decay (tab. 1-3); wniosek autorów: "the maximum altitude at which this satellite can be allocated is around 550 km" dla zgodności z europejskim kodem
+//   - NASA SOTA: "at orbital altitudes beyond 500 km, there is no guarantee the spacecraft will deorbit within that timeframe and some may have trouble deorbiting in under 25 years" @nasaSota2023deorbit (s. 371-372)
+//   - praktyka projektowa bez napędu: "spacecraft are launched in a lower orbit for a natural decay within a few years or equipped with deorbit systems" @nasaSota2023deorbit (s. 369-370)
+// - z napędem: wyżej + dłużej + aktywne zejście na koniec:
+//   - ExoTerra Courier (SEP, 12U): "provides up to 1 km/s of delta-v... spiraling to 800 km from a drop-off orbit of 400 km and then deorbiting" - operacja na 800 km (pasywnie niezgodna z 5 latami) + kontrolowana deorbitacja @nasaSoa2026 (s. 94)
+//   - typowy cykl misji z EP: "orbit raising, orbit maintenance, and de-orbit" @nasaSoa2026 (s. 95-96)
+//   - dla CubeSatów naukowych FCC przewiduje zwolnienia case-by-case (NASA SMD opiera deorbitację na naturalnym opadzie) @fcc2025guide
+// - praktyka (ESA SER 2026): 88-99% satelitów \<1000 kg kończących misję od 2020 spełnia 25-letnią regułę - ale głównie *naturalnie* (niska orbita); przy progu 5 lat z niezgodnych naprawia zgodność tylko 5-35% @esa2026ser (Exec. Summary s. 5-6; Fig. 6.28)
+
+// Punkt o formacjach - już mi sie troche nie chce, więc go odpuszczam na razie xd
+// *Formacje / rendezvous*
+// - CanX-4 i CanX-5: autonomiczne utrzymywanie formacji od 1 km do 50 m separacji @nasaSoa2026 (s. 77)
+// - CPOD (2×3U, VACCO R236fa): zbliżenie z 997 km do minimum 0,36 km @nasaSoa2026 (s. 78)
+// - GOMX-4B (NanoProp 6U): demonstracja lotu formacyjnego (2018) @nasaSoa2026 (s. 77)
 
 
 *Misje poza niską orbitą ziemi*
 
-- MarCO-A/B: 5 manewrów TCM w trasie do Marsa + przekaźnik telemetrii EDL InSight (XI 2018) @nasaSoa2026 (s. 78) @jpl2018marco
-- Lunar IceCube i LunaH-Map (6U, Artemis I): BIT-3 (jod stały) jako napęd główny transferu księżycowego @nasaSoa2026 (s. 89-90); LunaH-Map padł przez zablokowany zawór zbiornika - lekcja dla kwalifikacji @nasa2023lunahmap
+// Notatki od sztucznego:
+// - Lunar IceCube i LunaH-Map (6U, Artemis I): BIT-3 (jod stały) jako napęd główny transferu księżycowego @nasaSoa2026 (s. 89-90); LunaH-Map padł przez zablokowany zawór zbiornika - lekcja dla kwalifikacji @nasa2023lunahmap
 
-> zajebiste, można dać ich obrazki
+Znaczna większość misji nanosatelit jest na niskiej orbicie ziemskiej, ale zaczyna się dostrzegać ich potencjał na dalsze odległości - w 2018 roku satelita MarCO #footnote[Mars Cube One - nazwa wprost mówi, że jest to pierwszy _cubesat_ lecący na marsa.] wykonał z sukcesem pierwszą misje nanosatelity na marsie @jpl2018marco. Przy takich odległościach, napęd do korekcji trajektorii jest obowiązkowy.
 
+#rys("images/marco.jpg", [Satelita Mars Cube One.], width: 10cm)
 
 
 == Przegląd literatury
@@ -597,4 +592,4 @@ $ y = x*1.02 - 0.0236 $
 
 = Wnioski ogólne i podsumowanie
 
-#bibliography("bibliography.bib", style: "ieee", title: "Bibliografia", full: true)
+#bibliography("bibliography.bib", style: "ieee", title: "Bibliografia", full: false)
