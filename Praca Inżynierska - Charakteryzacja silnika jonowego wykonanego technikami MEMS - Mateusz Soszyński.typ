@@ -546,6 +546,31 @@ $ y = x*1.02 - 0.0236 $
 
 === Wygrzewanie silnika
 
+
+#let firstTime = -1.0
+#let (time, I_a) = lq.load-txt(
+  read("pomiary/i_a-u_a/u_ak_100V sccm_0.15 u_a_1000V stabilnosc przed wygrzaniem.csv"),
+  delimiter: "\t",
+  skip-rows: 60,
+  usecols: (0, 2),
+  converters: (
+    rest: float,
+    "6": v => v,
+  ),
+)
+#let lastRow = 1700
+#let (time, I_a) = (time.slice(0, lastRow), I_a.slice(0, lastRow))
+#let firstTime = time.at(0)
+#let (time, I_a) = (time.map(t => (t - firstTime) / 60), I_a.map(i => i * 1000 * 1000))
+
+#figure(caption: [Prąd anody podczas wygrzewania przy $U_a = 1000" V"_"const"$ i $U_"ak" = 100 " V"_"const"$], graph(
+  time,
+  I_a,
+  xlabel: "Czas [min]",
+  ylabel: [Prąd anody \[#(sym.mu)A\]],
+))
+
+
 === Charakterystyki prądowo-napięciowe
 
 
