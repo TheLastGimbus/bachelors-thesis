@@ -23,7 +23,7 @@
   2026,
 )
 
-#heading(numbering: none)[Wprowadzenie]
+#heading(numbering: none)[Wstęp]
 Streszczenie pracy.
 
 *Słowa kluczowe:* silnik jonowy, MEMS
@@ -41,20 +41,9 @@ Abstract of the thesis.
 
 
 
-= Wstęp
+= Wprowadzenie
 
-== Teoria
-
-// O czym chce napisać:
-// Chce generalnie, żeby ta teoria pokazała, że ten silnik jest potrzebny
-// Czemu jest potrzebny?
-// - Bo dotychczasowe silniki są duże
-// Czemu duże silniki są złe?
-// - Bo wszystko co duże w kosmosie jest złe -> DODAJ koszty wynoszenia w kosmos
-// - Bo new space ma małe payloady -> DODAJ rozmiary payloadów
-//
-
-=== Miniaturyzacja satelit
+== Miniaturyzacja satelit
 
 Branża kosmiczna przez ostatnie lata bardzo dojrzała, i stała się dynamicznym, bogatym w innowacje rynkiem. Przestała ona należeć do kilku największych organizacji rządowych świata, a rozmyła się na wiele nowych firm i start-up'ów, które szybko wprowadzają zmiany w tym, co leci na orbitę naszej planety. Powszechnie używa się terminu "New Space" na ten trend @newSpaceWiki.
 
@@ -83,7 +72,7 @@ Europejska Agencja Kosmiczna organizuje nawet zawody dla młodzieży w budowaniu
   width: 50%,
 ))
 
-=== Nano-satelity a nano-silniki
+== Nano-satelity a nano-silniki
 
 Mimo wspomnianych postępów miniaturyzacji, napęd wciąż jest dość kosztownym objętościowo elementem, z którego projektanci nano satelit często rezygnują. Wśród ponad trzech tysięcy łącznie wzniesionych nano satelit, jedyne \~280 posiada napęd @nanosatsDatabase.
 
@@ -103,7 +92,7 @@ Zespołowi eksperymentalnej nano satelity Beihangkongshi-1 udało się, za pomoc
 
 #rys(
   "images/41586_2021_4015_Fig4_HTML.webp",
-  [Wysokość orbity satelity w ciągu trzech miesięcy - manewry 1A i 1B pokazują powrót do oryginalnej wysokości @rafalskyi2021iodine.],
+  [a) Wysokość orbity satelity w ciągu trzech miesięcy - manewry 1A i 1B pokazują powrót do oryginalnej wysokości @rafalskyi2021iodine.],
   width: 90%,
 )
 
@@ -252,9 +241,11 @@ Znaczna większość misji nanosatelit jest na niskiej orbicie ziemskiej, ale za
 
 = Cel pracy
 
-Celem mojej pracy jest scharakteryzowanie prototypowego silnika jonowego zaprojektowanego przez mojego promotora, dr inż. Piotra Szyszkę.
+*dać moj silnik pod przegladem literatury*
 
-Silnik działa na zasadzie ekstrakcji jonów przez siatkę po zjonizowaniu gazu przez wyładowanie typu Penninga. Sama jego konstrukcja jest bardzo prosta - składa się na 3 równoległe płytki krzemowe, magnes, i kanalik doprowadzający gaz. Na zdjęciu poniżej widać również elektrody 4 i 5 - wychwytują one jony wyrzucone przez silnik, aby później dało się zmierzyć generowany przez niego ciąg.
+Celem mojej pracy jest scharakteryzowanie prototypowego silnika jonowego zaprojektowanego przez dr inż. Piotra Szyszkę.
+
+Silnik działa na zasadzie ekstrakcji jonów przez siatkę po zjonizowaniu gazu przez wyładowanie typu Penninga. Sama jego konstrukcja jest nieskomplikowana - składa się na 3 równoległe płytki krzemowe, magnes, i kanalik doprowadzający gaz. Na zdjęciu poniżej widać również elektrody 4 i 5 - wychwytują one jony wyrzucone przez silnik, aby później dało się zmierzyć generowany przez niego ciąg.
 
 #rys-oznaczony("images/3d-enc/pic-all-zoom.jpg", [Konstrukcja silnika.], radius: 7pt, width: 11cm, (
   (x: 75%, y: 60%, opis: "Katoda"),
@@ -275,7 +266,7 @@ Ponieważ projekt jest w bardzo wczesnej fazie, większość mojej pracy polega�
 
 = Charakteryzacja
 
-Przeprowadzenie charakteryzacji silnika wymagało od nas wpierw przygotowania stanowiska pomiarowego. Większość standardowych przyrządów była dostępna na miejscu, jednak żeby z nimi pracować, musieliśmy opracować autorskie rozwiązania:
+Przeprowadzenie charakteryzacji silnika wymagało od nas wpierw przygotowania stanowiska pomiarowego. Większość standardowych przyrządów była dostępna na miejscu, jednak żeby z nimi pracować, musiałem opracować autorskie rozwiązania:
 - obudowę silnika, drukowaną w 3D
 - oprogramowanie do zbierania pomiarów z mierników
 - automatyczną kontrole zaworu komory próżniowej
@@ -403,7 +394,7 @@ Wykorzystując program OpenCode @opencode zadawałem LLM'owi następujące zadan
 
 ==== Próżniomierz jako alternatywa dla przepływomierza
 
-Początkowo, do pomiaru przepływu gazu używaliśmy przepływomierza "Alicat Mass Flow Meter M". Okazało się jednak, że zakresy w których poprawnie pracuje są wyższe niż drobne ilości gazu na których chcemy testować silnik.
+Początkowo, do pomiaru przepływu gazu używaliśmy przepływomierza "Alicat Mass Flow Meter M". Okazało się jednak, że zakresy w których poprawnie pracuje są wyższe niż drobne ilości (doprecyzyjnić) gazu na których chcemy testować silnik.
 
 Założyliśmy, że skoro pompa próżniowa cały czas odprowadza tyle samo gazu, to po ustabilizowaniu się próżni, musi występować korelacja miedzy przepływem doprowadzanym do komory, a ciśnieniem. Zebrane pomiary potwierdziły tą teorie.
 
