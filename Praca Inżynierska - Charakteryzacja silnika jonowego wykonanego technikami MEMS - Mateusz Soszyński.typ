@@ -210,7 +210,7 @@ Znaczna większość misji nanosatelit jest na niskiej orbicie ziemskiej, ale za
 
 // Tu koniec punktów, reszta notatek jest stara
 
-==== Dalsze gówno notatki
+==== Dalsze notatki od Sztucznego
 
 // SZKIC - notatki, docelowo przerobić na pełną prozę.
 // Układ: potrzeba -> stan ogólny -> co lata -> kierunki -> wyzwania -> puenta.
@@ -561,13 +561,63 @@ $ y = x*1.02 - 0.0236 $
 #let lastRow = 1700
 #let (time, I_a) = (time.slice(0, lastRow), I_a.slice(0, lastRow))
 #let firstTime = time.at(0)
-#let (time, I_a) = (time.map(t => (t - firstTime) / 60), I_a.map(i => i * 1000 * 1000))
+#let (time, I_a) = (time.map(t => (t - firstTime) / 60), I_a.map(i => i * 1e6))
 
-#figure(caption: [Prąd anody podczas wygrzewania przy $U_a = 1000" V"_"const"$ i $U_"ak" = 100 " V"_"const"$], graph(
-  time,
-  I_a,
-  xlabel: "Czas [min]",
-  ylabel: [Prąd anody \[#(sym.mu)A\]],
+#figure(
+  caption: [
+    Prąd anody podczas wygrzewania przy stałych:
+
+    $U_a = 1000" V"$, $U_"ak" = 100 " V"$, przepływ~=~0.15~sccm
+  ],
+  graph(
+    time,
+    I_a,
+    xlabel: "Czas [min]",
+    ylabel: [Prąd anody \[#(sym.mu)A\]],
+  ),
+)
+
+
+#figure(caption: [Charakterystyka prądowo-napięciowa przed i po wygrzaniu.], grid(
+  columns: 2,
+  {
+    let (u-a, i-a) = lq.load-txt(
+      read("pomiary/i_a-u_a/u_ak_100V sccm_0.15 przed wygrzaniem.csv"),
+      delimiter: "\t",
+      skip-rows: 2,
+      usecols: (1, 2),
+      converters: (rest: float, "6": v => v),
+    )
+    let (u-a, i-a) = (u-a, i-a.map(i => i * 1e6))
+    graph(
+      u-a,
+      i-a,
+      height: 128pt,
+      xlim: (400, 1800),
+      // ylim: (0, 100),
+      xlabel: [$"U"_"a"$ [V]],
+      ylabel: [$"I"_"a"$ [µA]],
+    )
+  },
+  {
+    let (u-a, i-a) = lq.load-txt(
+      read("pomiary/i_a-u_a/u_ak_100V sccm_0.15 po wygrzaniu.csv"),
+      delimiter: "\t",
+      skip-rows: 2,
+      usecols: (1, 2),
+      converters: (rest: float, "6": v => v),
+    )
+    let (u-a, i-a) = (u-a, i-a.map(i => i * 1e6))
+    graph(
+      u-a,
+      i-a,
+      xlim: (400, 1800),
+      // ylim: (0, 100),
+      height: 128pt,
+      xlabel: [$"U"_"a"$ [V]],
+      ylabel: [$"I"_"a"$ [µA]],
+    )
+  },
 ))
 
 
