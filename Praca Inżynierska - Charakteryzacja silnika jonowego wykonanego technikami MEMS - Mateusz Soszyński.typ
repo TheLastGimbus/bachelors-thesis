@@ -150,6 +150,16 @@ Znaczna większość misji nanosatelit jest na niskiej orbicie ziemskiej, ale za
 
 == Przegląd literatury
 
+
+Szyszka: Są silniki:
+- chemiczne
+    - ich sie nie stosuje bo bardzo wolno z nich wylatuje gaz (2000 km/h to nic w skali kosmiznej)
+- jonowe
+    - Gridded ion thrust
+    - hal
+    - radion frequency ion thrust
+- electro spray
+
 // ABIE-X: On-orbit proof-of-concept experiment of air-breathing ion engine
 // Ziomki twierdzą że "Very low Earth orbit" jeszcze nie śmiga bo jest opór powietrza, a oni zrobią silnik co będzie na tym działał
 // https://www.sciencedirect.com/science/article/pii/S0094576526003620
@@ -244,6 +254,11 @@ Znaczna większość misji nanosatelit jest na niskiej orbicie ziemskiej, ale za
 *dać moj silnik pod przegladem literatury*
 
 Celem mojej pracy jest scharakteryzowanie prototypowego silnika jonowego zaprojektowanego przez dr inż. Piotra Szyszkę.
+
+STRUKTURA PUŁAPKI ELEKTRONOWEJ BAZUJĄCA NA KONSTRUKCJI PUŁAPKI PENNINGA
+
+Znajdź sobie:
+- jak działają pompy jonowe
 
 Silnik działa na zasadzie ekstrakcji jonów przez siatkę po zjonizowaniu gazu przez wyładowanie typu Penninga. Sama jego konstrukcja jest nieskomplikowana - składa się na 3 równoległe płytki krzemowe, magnes, i kanalik doprowadzający gaz. Na zdjęciu poniżej widać również elektrody 4 i 5 - wychwytują one jony wyrzucone przez silnik, aby później dało się zmierzyć generowany przez niego ciąg.
 
