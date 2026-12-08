@@ -14,6 +14,9 @@
 // - `lq.place` percentages: y is measured from the TOP of the data area.
 // - Fits are computed on the raw data (like Origin), not in log space. NaN points are
 //   skipped. Polynomials are solved on a rescaled x (see `polyfit`) for numerical stability.
+// - `derivative(ys, xs: none)` reproduces Origin's "1st derivative": the average of the
+//   neighbouring segment slopes at interior points, the nearest segment slope at the edges.
+//   Without `xs`, the element index of `ys` is used as the x coordinate.
 // - Numbers in the fit table and the axis tick labels are formatted by the `zero` package
 //   (same version as Lilaq 0.6.0 uses, so they share settings). For a decimal comma
 //   across the whole thesis: `#zero.set-num(decimal-separator: ",")`.
@@ -90,6 +93,28 @@
   let r2 = if ss-tot == 0 { 1 } else { 1 - ss-res / ss-tot }
 
   (coeffs: raw, f: f, r2: r2)
+}
+
+// Różniczka numeryczna dy/dx (taka jak "1st derivative" w Originie): nachylenie
+// w punkcie to średnia nachyleń sąsiednich odcinków, na brzegach – nachylenie
+// najbliższego odcinka. Wynik ma tyle samo elementów co `ys`.
+//   y – wartości, x – opcjonalne współrzędne x; gdy pominięte, używany jest
+//        indeks elementu (0, 1, 2, ...), czyli krok dx = 1.
+#let derivative(y, x: none) = {
+  let n = y.len()
+  assert(n >= 2, message: "derivative: potrzebne co najmniej dwa punkty")
+  let x = if x == none { range(n) } else {
+    assert(x.len() == n, message: "derivative: x i y muszą mieć tyle samo elementów")
+    x
+  }
+
+  let slopes = range(n - 1).map(i => {
+    let dx = x.at(i + 1) - x.at(i)
+    assert(dx != 0, message: "derivative: wartości x nie mogą się powtarzać")
+    (y.at(i + 1) - y.at(i)) / dx
+  })
+  let middle = range(1, n - 1).map(i => (slopes.at(i - 1) + slopes.at(i)) / 2)
+  (slopes.first(),) + middle + (slopes.last(),)
 }
 
 // Tabelka z wynikami dopasowania, jak w Originie (równanie, parametry, R²).

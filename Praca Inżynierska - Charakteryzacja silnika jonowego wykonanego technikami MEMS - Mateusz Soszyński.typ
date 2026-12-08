@@ -687,17 +687,20 @@ $ y = x*1.02 - 0.0236 $
 
 === Ciąg
 
-#let (u_d, i_d, d_i_d) = lq.load-txt(
+#let (u_d, i_d) = lq.load-txt(
   read("pomiary/ciag/azot2.5e-4.csv"),
   skip-rows: 3,
-  usecols: (0, 1, 3),
+  usecols: (0, 1),
+  // Converts to uA
+  converters: ("1": iMa => float(iMa) * 1e3),
 )
+#let d_i_d = derivative(i_d, x: u_d)
 // * 1e2 because hPa to Pa
 #let flow = calc.round(mgsToSccm(pressureToFlowMgs(2.5e-4 * 1e2), rho: gasDensities.n2), digits: 3)
 
 #figure(
   caption: [
-    Prąd detektora w zależności od napięcia na nim. Stałe:
+    Prąd detektora w zależności od naięcia na nim. Stałe:
 
     $U_a = 1000" V"$, $U_"ak" = -90 " V"$, przepływ~=~#flow sccm
   ],
@@ -706,7 +709,7 @@ $ y = x*1.02 - 0.0236 $
     i_d,
     mode: "points+line",
     xlabel: [Napięcie detektora \[V\]],
-    ylabel: [Prąd detektora \[A\]],
+    ylabel: [Prąd detektora \[#(sym.mu)A\]],
   ),
 )
 #figure(
@@ -720,7 +723,7 @@ $ y = x*1.02 - 0.0236 $
     d_i_d,
     mode: "points+line",
     xlabel: [Napięcie detektora \[V\]],
-    ylabel: [Prąd detektora \[A\]],
+    ylabel: [Różniczka prądu detektora \[$(#(sym.mu)A)/V$\]],
   ),
 )
 
