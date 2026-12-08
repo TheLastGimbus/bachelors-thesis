@@ -14,6 +14,19 @@
 // case-sensitve:
 #show regex("(" + fancy-words.join("|") + ")[\\w'’-]*"): emph
 
+#let gasDensities = (
+  n2: 1.145,
+  air: 1.184,
+  o2: 1.308,
+  ar: 1.633,
+  he: 0.164,
+  h2: 0.0824,
+  co2: 1.808,
+)
+#let mgsToSccm(mgs, rho: gasDensities.air) = (mgs * 60) / rho
+// p in Pa, returns mg/s
+#let pressureToFlowMgs(p) = -81.7547 * calc.pow(p, 3) + 12.65459 * calc.pow(p, 2) + 0.29089 * p + 0.00217
+
 
 #title-page(
   "Charakteryzacja silnika jonowego wykonanego technikami MEMS",
@@ -153,11 +166,11 @@ Znaczna większość misji nanosatelit jest na niskiej orbicie ziemskiej, ale za
 
 Szyszka: Są silniki:
 - chemiczne
-    - ich sie nie stosuje bo bardzo wolno z nich wylatuje gaz (2000 km/h to nic w skali kosmiznej)
+  - ich sie nie stosuje bo bardzo wolno z nich wylatuje gaz (2000 km/h to nic w skali kosmiznej)
 - jonowe
-    - Gridded ion thrust
-    - hal
-    - radion frequency ion thrust
+  - Gridded ion thrust
+  - hal
+  - radion frequency ion thrust
 - electro spray
 
 // ABIE-X: On-orbit proof-of-concept experiment of air-breathing ion engine
@@ -669,6 +682,48 @@ $ y = x*1.02 - 0.0236 $
     // )
   }),
 )
+
+#pagebreak()
+
+=== Ciąg
+
+#let (u_d, i_d, d_i_d) = lq.load-txt(
+  read("pomiary/ciag/azot2.5e-4.csv"),
+  skip-rows: 3,
+  usecols: (0, 1, 3),
+)
+// * 1e2 because hPa to Pa
+#let flow = calc.round(mgsToSccm(pressureToFlowMgs(2.5e-4 * 1e2), rho: gasDensities.n2), digits: 3)
+
+#figure(
+  caption: [
+    Prąd detektora w zależności od napięcia na nim. Stałe:
+
+    $U_a = 1000" V"$, $U_"ak" = -90 " V"$, przepływ~=~#flow sccm
+  ],
+  graph(
+    u_d,
+    i_d,
+    mode: "points+line",
+    xlabel: [Napięcie detektora \[V\]],
+    ylabel: [Prąd detektora \[A\]],
+  ),
+)
+#figure(
+  caption: [
+    Różniczka prądu detektora w zależności od napięcia na nim. Stałe:
+
+    $U_a = 1000" V"$, $U_"ak" = -90 " V"$, przepływ~=~#flow sccm
+  ],
+  graph(
+    u_d,
+    d_i_d,
+    mode: "points+line",
+    xlabel: [Napięcie detektora \[V\]],
+    ylabel: [Prąd detektora \[A\]],
+  ),
+)
+
 
 == Wnioski z pomiarów
 
