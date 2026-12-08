@@ -1,5 +1,6 @@
 #import "template.typ": *
 #import "graphs.typ": *
+#import "ciag.typ": *
 #import "@preview/lilaq:0.6.0" as lq
 
 #show: thesis
@@ -13,20 +14,6 @@
 // #show regex("(?i)(" + fancy-words.join("|") + ")[\\w'’-]*"): emph
 // case-sensitve:
 #show regex("(" + fancy-words.join("|") + ")[\\w'’-]*"): emph
-
-#let gasDensities = (
-  n2: 1.145,
-  air: 1.184,
-  o2: 1.308,
-  ar: 1.633,
-  he: 0.164,
-  h2: 0.0824,
-  co2: 1.808,
-)
-#let mgsToSccm(mgs, rho: gasDensities.air) = (mgs * 60) / rho
-// p in Pa, returns mg/s
-#let pressureToFlowMgs(p) = -81.7547 * calc.pow(p, 3) + 12.65459 * calc.pow(p, 2) + 0.29089 * p + 0.00217
-
 
 #title-page(
   "Charakteryzacja silnika jonowego wykonanego technikami MEMS",
@@ -687,46 +674,34 @@ $ y = x*1.02 - 0.0236 $
 
 === Ciąg
 
-#let (u_d, i_d) = lq.load-txt(
-  read("pomiary/ciag/azot2.5e-4.csv"),
-  skip-rows: 3,
-  usecols: (0, 1),
-  // Converts to uA
-  converters: ("1": iMa => float(iMa) * 1e3),
-)
-#let d_i_d = derivative(i_d, x: u_d)
-// * 1e2 because hPa to Pa
-#let flow = calc.round(mgsToSccm(pressureToFlowMgs(2.5e-4 * 1e2), rho: gasDensities.n2), digits: 3)
+#let a = ciag-analiza(pomiary-ciagu.first())
+#ciag-wykresy(a)
 
-#figure(
-  caption: [
-    Prąd detektora w zależności od naięcia na nim. Stałe:
+==== Obliczenie ciągu
 
-    $U_a = 1000" V"$, $U_"ak" = -90 " V"$, przepływ~=~#flow sccm
-  ],
-  graph(
-    u_d,
-    i_d,
-    mode: "points+line",
-    xlabel: [Napięcie detektora \[V\]],
-    ylabel: [Prąd detektora \[#(sym.mu)A\]],
-  ),
-)
-#figure(
-  caption: [
-    Różniczka prądu detektora w zależności od napięcia na nim. Stałe:
+Pomiary ciągu wykonano przed zamontowaniem siatki, więc jony z silnika trafiały bezpośrednio w sondę. Napięcie $U_d$ przyłożone do sondy hamuje jony dodatnie – dociera do niej tylko ta ich część, której energia wzdłuż osi silnika jest większa niż $e U_d$. Układ działa więc jak analizator z opóźnianiem: prąd sondy $I_d (U_d)$ jest skumulowanym rozkładem energii jonów, a jego pochodna $d I_d slash d U_d$ (rys. 31) – samym rozkładem energii.
 
-    $U_a = 1000" V"$, $U_"ak" = -90 " V"$, przepływ~=~#flow sccm
-  ],
-  graph(
-    u_d,
-    d_i_d,
-    mode: "points+line",
-    xlabel: [Napięcie detektora \[V\]],
-    ylabel: [Różniczka prądu detektora \[$(#(sym.mu)A)/V$\]],
-  ),
-)
+Jon o energii $e U$ ma prędkość $v = sqrt(2 e U slash m)$ i pęd $m v$. Strumień jonów w przedziale napięć $d U$ wynosi $(d I_d slash d U) d U slash e$, więc ciąg jest sumą pędów wyrzucanych w jednostce czasu:
 
+$ T = integral frac(d I_d, d U) sqrt(frac(2 m U, e)) d U approx sum_k Delta I_k sqrt(frac(2 m U_k, e)) $
+
+gdzie $Delta I_k$ to przyrost prądu na odcinku między dwoma kolejnymi punktami pomiarowymi, a $U_k$ – napięcie w środku tego odcinka. Ponieważ analizator mierzy energię składowej prędkości wzdłuż osi, wynik od razu jest ciągiem osiowym. Dla jonów o jednej energii wzór przechodzi w klasyczne $T = I sqrt(2 m U slash e)$.
+
+Pomiar wykonano w azocie, więc przyjęto, że jony to jednokrotnie zjonizowane cząsteczki #a.gaz.jon o masie $m = #fmt-pl(a.gaz.masa, digits: 3)$ u (@tab-masy-gazow). Do całkowania wzięto tylko pik w okolicy 300 V, czyli napięcia od 100 V w górę. Pik przy $U_d approx -90$ V wypada na napięciu anty-katody i pochodzi od wolnych cząstek, a nie od wiązki z silnika.
+
+#ciag-tabela-gazow(caption: [Masy cząsteczek i jonów wybranych gazów. Masy atomowe wg IUPAC @standardAtomicWeightWiki, masa powietrza wg @densityOfAirWiki. Masę jonu przyjęto równą masie cząsteczki (masa elektronu to $5.5 dot 10^(-4)$ u).]) <tab-masy-gazow>
+
+Zmiana prądu sondy w tym zakresie wynosi $Delta I approx #fmt-pl(a.di-wiazki * 1e6, digits: 0)$ µA, a obliczony ciąg $T approx #fmt-pl(a.ciag * 1e6)$ µN. Przyjęto, że sonda zbiera całą wiązkę jonów wyrzucanych z silnika, więc otrzymana wartość jest ciągiem całego silnika. Nie uwzględniono elektronów wtórnych wybijanych z powierzchni sondy, które mogą nieznacznie zawyżać zmierzony prąd jonowy.
+
+==== Sprawność
+
+Sprawność silnika określono jako stosunek ciągu do pobranej mocy elektrycznej, $eta = T slash P$ (w N/W; zwykle podaje się ją w µN/W, co jest równoważne mN/kW). Moc obliczono z zasilania anody, $P = U_a I_a$, gdzie $I_a$ to średni prąd anody w punktach użytych do całkowania. Pominięto moc pobieraną przez pozostałe elektrody (anty-katodę i sondę), której nie mierzono.
+
+Dla pomiaru z rys. 30–31 prąd anody wynosi #fmt-pl(a.i-a * 1e3, digits: 2) mA, więc $P approx #fmt-pl(a.moc, digits: 2)$ W, a sprawność $eta approx #fmt-pl(a.sprawnosc * 1e6, digits: 1)$ µN/W. Wyniki dla wszystkich zarejestrowanych pomiarów zestawiono w @tab-ciag-wyniki, a warunki, w jakich je wykonano – w @tab-ciag-pliki.
+
+#ciag-tabela-plikow() <tab-ciag-pliki>
+
+#ciag-tabela-wynikow() <tab-ciag-wyniki>
 
 == Wnioski z pomiarów
 
