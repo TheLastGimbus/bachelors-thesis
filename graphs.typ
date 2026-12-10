@@ -19,12 +19,24 @@
 //   Without `xs`, the element index of `ys` is used as the x coordinate.
 // - Numbers in the fit table and the axis tick labels are formatted by the `zero` package
 //   (same version as Lilaq 0.6.0 uses, so they share settings). For a decimal comma
-//   across the whole thesis: `#zero.set-num(decimal-separator: ",")`.
+//   across the whole thesis: `#zero.set-num(decimal-separator: ",")`. Zero's settings
+//   live in a GLOBAL state ("num-state"), so document-wide `set-num`/`set-round` (e.g.
+//   sci notation) leak into the tick labels - `graph(...)` neutralizes them for the
+//   duration of the diagram and restores the document settings right after it.
 // - Do not run typstyle on this file or `template.typ` without reviewing the diff first.
 // - The thesis text is in Polish; the labels inside the fit table are Polish too.
 
 #import "@preview/lilaq:0.6.0" as lq
 #import "@preview/zero:0.6.1"
+
+// Dokumentowe ustawienia zapisu liczb (paczka zero) - JEDYNE źródło prawdy, main document
+// używa ich przez `#zero.set-num(..doc-num)` / `#zero.set-round(..doc-round)`.
+// Muszą żyć tutaj, bo zero trzyma je w globalnym stanie "num-state", który współdzielą
+// ticki Lilaqa: `graph(...)` na czas diagramu podmienia stan na neutralny, a po nim
+// przywraca właśnie te wartości. Wersja zero = wersja wewnątrz Lilaqa 0.6.0 (jedna
+// wspólna instancja paczki!).
+#let doc-num = (product: math.dot, exponent: "sci")
+#let doc-round = (precision: 3)
 
 // Rozwiązuje układ równań A·x = b (eliminacja Gaussa z wyborem elementu głównego).
 #let solve-linear(A, b) = {
@@ -63,9 +75,12 @@
   let s = (calc.max(..xs) - calc.min(..xs)) / 2
   if s == 0 { s = 1 }
   let ts = xs.map(x => (x - mu) / s)
+  // calc.pow(0, 0) jest niedozwolone w Typście, a t = 0 zdarza się dla równych
+  // odstępów x; matematycznie x⁰ = 1 także dla x = 0.
+  let p = (t, e) => if e == 0 { 1.0 } else { calc.pow(t, e) }
 
-  let A = range(degree + 1).map(i => range(degree + 1).map(j => ts.map(t => calc.pow(t, i + j)).sum()))
-  let b = range(degree + 1).map(i => ts.zip(ys).map(((t, y)) => y * calc.pow(t, i)).sum())
+  let A = range(degree + 1).map(i => range(degree + 1).map(j => ts.map(t => p(t, i + j)).sum()))
+  let b = range(degree + 1).map(i => ts.zip(ys).map(((t, y)) => y * p(t, i)).sum())
   let c = solve-linear(A, b) // współczynniki względem t
 
   // przeliczenie wielomianu od t na x schematem Hornera: t = x / s - mu / s
@@ -84,7 +99,7 @@
   }
   raw = raw.slice(0, degree + 1)
 
-  let f-t = t => c.enumerate().map(((k, ck)) => ck * calc.pow(t, k)).sum()
+  let f-t = t => c. enumerate().map(((k, ck)) => ck * p(t, k)).sum()
   let f = x => f-t((x - mu) / s)
 
   let y-mean = ys.sum() / n
@@ -227,21 +242,35 @@
   // (domyślnie w Lilaqu do wewnątrz).
   show: lq.set-tick(inset: 0pt, outset: 4pt)
 
-  lq.diagram(
-    width: width,
-    height: height,
-    xlabel: xlabel,
-    ylabel: ylabel,
-    xscale: xscale,
-    yscale: yscale,
-    xlim: xlim,
-    ylim: ylim,
-    grid: grid,
-    legend: none,
-    // mirror = przeciwległy bok osi; `ticks: false` zostawia ramkę, ale bez ticków
-    xaxis: (mirror: (ticks: false), exponent: x-exponent),
-    yaxis: (mirror: (ticks: false), exponent: y-exponent),
-    data,
-    ..fit-children,
-  )
+  // Stan "num-state" paczki zero jest globalny (klucz stanu, nie instancja), więc
+  // dokumentowe `#set-num(exponent: "sci")` / `#set-round(precision: 3)` wyciekają na
+  // etykiety ticków Lilaqa (0.5 -> 5×10⁻¹, dopisywanie zer: 0.500). Dlatego na czas
+  // diagramu ustawiamy wartości neutralne dla osi, a zaraz po nim przywracamy
+  // dokumentowe (`doc-num`/`doc-round` u góry pliku). Wszystkie wartości są statyczne -
+  // czytanie stanu przez `context` daje tu cykle layoutu i warning o braku konwergencji.
+  [
+    #zero.set-num(
+      exponent: auto,
+      round: (mode: "places", precision: none, pad: true, direction: "nearest", ties: "away-from-zero"),
+    )
+    #lq.diagram(
+      width: width,
+      height: height,
+      xlabel: xlabel,
+      ylabel: ylabel,
+      xscale: xscale,
+      yscale: yscale,
+      xlim: xlim,
+      ylim: ylim,
+      grid: grid,
+      legend: none,
+      // mirror = przeciwległy bok osi; `ticks: false` zostawia ramkę, ale bez ticków
+      xaxis: (mirror: (ticks: false), exponent: x-exponent),
+      yaxis: (mirror: (ticks: false), exponent: y-exponent),
+      data,
+      ..fit-children,
+    )
+    #zero.set-num(..doc-num)
+    #zero.set-round(..doc-round)
+  ]
 }
