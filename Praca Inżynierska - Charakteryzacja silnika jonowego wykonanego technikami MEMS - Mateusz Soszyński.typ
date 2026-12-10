@@ -754,10 +754,8 @@ Zwiększając napięcie na sondzie zaobserwujemy coraz mniejszy przepływ prądu
 Przypominając wzór na ciąg: $T = m/t * v$ - potrzeba przemnożyć dwa poprzednie wzory. Gdyby wszystkie jony były jednakowe:
 
 $
-T = m/t * v = \
-= I/e * m * sqrt(2 e U / m) = \
-= I * sqrt(1/e^2) * sqrt(m^2) * sqrt(2e * U/m) = \
-= I * sqrt(2e * U/m * m^2 * 1/e^2) = \
+T = m/t * v quad = quad I/e * m * sqrt(2 e U / m) =\
+= I * sqrt(1/e^2) * sqrt(m^2) * sqrt(2e * U/m) quad = quad I * sqrt(2e * U/m * m^2 * 1/e^2) = \
 = I  sqrt(2 (m U)/e)
 $
 
