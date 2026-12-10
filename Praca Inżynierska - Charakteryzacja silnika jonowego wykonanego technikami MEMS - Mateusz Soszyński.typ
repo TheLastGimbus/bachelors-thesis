@@ -737,7 +737,7 @@ Gdzie:
 
 Wylatujące jony będą miały różne prędkości, i trzeba zmierzyć jaka ich ilość przypada na jaką prędkość. Dokonałem tego podziału poprzez ustawianie coraz wyższego napięcia na sondzie.
 
-Ta metoda wykorzystuje to fakt, że jon, który przejdzie przez napięcie $U$ musi mieć energię conajmniej $e * U$, a to można zrównać z wzorem na energie kinetyczną: $1/2 m v^2$ - jest zależna od masy (którą znamy), i prędkości, której szukamy:
+Ta metoda wykorzystuje fakt, że jon, który przejdzie przez napięcie $U$ musi mieć energię conajmniej $e * U$, a to można zrównać z wzorem na energie kinetyczną: $1/2 m v^2$ - jest zależna od masy (którą znamy), i prędkości, której szukamy:
 
 $ e U = 1/2 m v^2 quad => quad v = sqrt(2 e U / m) $
 
@@ -749,7 +749,7 @@ Gdzie:
 
 Zwiększając napięcie na sondzie zaobserwujemy coraz mniejszy przepływ prądu, a to będzie oznaczać, że "właśnie odcieliśmy jony, o prędkośći mniejszej niż $v$".
 
-=== Obliczanie ciągu
+=== Obliczenia ciągu
 
 Przypominając wzór na ciąg: $T = m/t * v$ - potrzeba przemnożyć dwa poprzednie wzory. Gdyby wszystkie jony były jednakowe:
 
@@ -764,20 +764,10 @@ Ponieważ trzeba policzyć indywidualnie ilość jonów o danej prędkości, uż
 $ T = integral (d I)/(d U) sqrt((2 m U)/e) d U approx sum_k Delta I_k sqrt(frac(2 m U_k, e))  $
 
 
+=== Pomiary
+
 #let a = ciag-analiza(pomiary-ciagu.first())
 #ciag-wykresy(a)
-
-==== Obliczenie ciągu
-
-Pomiary ciągu wykonano przed zamontowaniem siatki, więc jony z silnika trafiały bezpośrednio w sondę. Napięcie $U_d$ przyłożone do sondy hamuje jony dodatnie – dociera do niej tylko ta ich część, której energia wzdłuż osi silnika jest większa niż $e U_d$. Układ działa więc jak analizator z opóźnianiem: prąd sondy $I_d (U_d)$ jest skumulowanym rozkładem energii jonów, a jego pochodna $d I_d slash d U_d$ (rys. 31) – samym rozkładem energii.
-
-Jon o energii $e U$ ma prędkość $v = sqrt(2 e U slash m)$ i pęd $m v$. Strumień jonów w przedziale napięć $d U$ wynosi $(d I_d slash d U) d U slash e$, więc ciąg jest sumą pędów wyrzucanych w jednostce czasu:
-
-$ T = integral frac(d I_d, d U) sqrt(frac(2 m U, e)) d U approx sum_k Delta I_k sqrt(frac(2 m U_k, e)) $
-
-gdzie $Delta I_k$ to przyrost prądu na odcinku między dwoma kolejnymi punktami pomiarowymi, a $U_k$ – napięcie w środku tego odcinka. Ponieważ analizator mierzy energię składowej prędkości wzdłuż osi, wynik od razu jest ciągiem osiowym. Dla jonów o jednej energii wzór przechodzi w klasyczne $T = I sqrt(2 m U slash e)$.
-
-Pomiar wykonano w azocie, więc przyjęto, że jony to jednokrotnie zjonizowane cząsteczki #a.gaz.jon o masie $m = #fmt-pl(a.gaz.masa, digits: 3)$ u (@tab-masy-gazow). Do całkowania wzięto tylko pik w okolicy 300 V, czyli napięcia od 100 V w górę. Pik przy $U_d approx -90$ V wypada na napięciu anty-katody i pochodzi od wolnych cząstek, a nie od wiązki z silnika.
 
 #ciag-tabela-gazow(caption: [Masy cząsteczek i jonów wybranych gazów. Masy atomowe wg IUPAC @standardAtomicWeightWiki, masa powietrza wg @densityOfAirWiki. Masę jonu przyjęto równą masie cząsteczki (masa elektronu to $5.5 dot 10^(-4)$ u).]) <tab-masy-gazow>
 

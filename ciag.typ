@@ -159,6 +159,21 @@
     .join([, ])
 }
 
+#let newYlim(x, y, xlim) = {
+  let ySlice = y.slice(
+    x.enumerate().find(((i, x)) => x >= xlim.first()).first(),
+    if xlim.at(1) == auto {
+      none
+    } else {
+      x.enumerate().rev().find(((i, x)) => x <= xlim.at(1)).first()
+    },
+  )
+  let min = calc.min(..ySlice)
+  let max = calc.max(..ySlice)
+  let margin = (max - min) * 0.1
+  (min - margin, max + margin)
+}
+
 // Dwa wykresy: prąd detektora i jego różniczka (rys. 30-31 w pracy).
 #let ciag-wykresy(a) = {
   figure(
@@ -170,6 +185,8 @@
     graph(
       a.u,
       a.i-d-ua,
+      xlim: (0, 600),
+      ylim: newYlim(a.u, a.i-d-ua, (0, 600)),
       mode: "points+line",
       xlabel: [Napięcie detektora \[V\]],
       ylabel: [Prąd detektora \[#(sym.mu)A\]],
@@ -184,6 +201,8 @@
     graph(
       a.u,
       a.d-i-d,
+      xlim: (0, 600),
+      ylim: newYlim(a.u, a.d-i-d, (0, 600)),
       mode: "points+line",
       xlabel: [Napięcie detektora \[V\]],
       ylabel: [Różniczka prądu detektora \[$(#(sym.mu)A)/V$\]],
