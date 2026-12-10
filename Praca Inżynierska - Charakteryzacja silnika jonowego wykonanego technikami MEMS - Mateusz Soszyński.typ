@@ -558,9 +558,9 @@ $ y = x*1.02 - 0.0236 $
   ```])
 
 
-== Pomiary
+= Pomiary
 
-=== Wygrzewanie silnika
+== Wygrzewanie silnika
 
 
 #let firstTime = -1.0
@@ -637,7 +637,7 @@ $ y = x*1.02 - 0.0236 $
 ))
 
 
-=== Charakterystyki prądowo-napięciowe
+== Charakterystyki prądowo-napięciowe
 
 
 #grid(
@@ -682,7 +682,7 @@ $ y = x*1.02 - 0.0236 $
 
 #pagebreak()
 
-=== Ciąg
+== Ciąg
 
 #let atomicMassKg = 1.66053907e-27 // 1u to kg
 #let elementaryCharge = 1.602176634e-19
@@ -702,34 +702,38 @@ Jony to dodatnio naładowane atomy/molekuły (pozbawione jednego lub więcej ele
 
 Ciąg \[N\] to iloczyn masy wyrzucanej na sekunde \[kg/s\] i jej prędkości \[m/s\]. Będziemy zatem potrzebować obu tych składników.
 
-*Pomiar wyrzucanej masy*
+=== Obliczenia wyrzucanej masy
 
-Ponieważ znaczna większość jonów ma jeden brakujący elektron, niesie sobą ładunek $Q = 1 e = #num(elementaryCharge) "C"$. Prąd to z definicji "ilość ładunku w czasie" - dzieląc więc mierzony prąd przez ładunek jednego jonu, otrzymamy ich ilość w ciągu jednej sekundy:
+Ponieważ znaczna większość jonów ma jeden brakujący elektron, niesie sobą ładunek $Q = 1 e$ (#num(elementaryCharge) C). Prąd to z definicji "ilość ładunku w czasie" - dzieląc więc mierzony prąd przez ładunek jednego jonu, otrzymamy ich ilość w ciągu jednej sekundy:
 
-$ I = Q/t => I / Q = 1/t $
-
-Teraz wystarczy przemnożyć ich ilość razy masę - będzie się różnić dla różnych gazów. Przykładowo masa atomowa azotu to 14 unitów. 1 u #sym.approx #num(atomicMassKg) kg, a azot zazwyczaj występuje w postaci dwóch złączonych atomów ($"N"_2^+$), więc masa jednego jonu to:
-
-$ 2 * #num(atomicMassKg) kg = #num(2* atomicMassKg) kg $
-
-Sprowadzając do jednego wzoru:
-
-$ m/t = f(I) = I/Q_j * "n" * A_r * m_u = \
-= I/(#num(elementaryCharge) "C") * n * A_r * #num(atomicMassKg) kg = \
-= #num(atomicMassKg/elementaryCharge)
 $
+I = Q/t quad => quad I / Q = 1/t \
+
+$
+
+Teraz wystarczy przemnożyć ich ilość razy masę. Masa jednej cząsteczki to:
+
+$ m = n * A_r * m_u $
 Gdzie:
-- $m/t$ - masa jonów lądujących na sondzie w czasie $[kg/s]$,
-- $I$ - prąd zmierzony na sondzie \[A\],
-- $Q_j$ - ładunek elektryczny jednego jonu \[C\],
 - n - liczba atomów w jednej cząsteczce jonu,
 - $A_r$ - względna masa atomowa danego gazu,
-- $m_u$ - stała masy atomowej \[kg\].
-
-> Nie wiem czy to nie będzie do wywalenia bo we wzorze od Klaudii na ciąg sie upraszcza xD
+- $m_u$ - stała masy atomowej (#num(atomicMassKg) kg).
 
 
-*Pomiar prędkości jonów*
+Przykładowo masa atomowa azotu to 14 unitów, i zazwyczaj występuje on w postaci dwóch atomów ($"N"_2^+$):
+
+$ m_N_2^+ =  2 * 14 * #num(atomicMassKg) kg = #num(2 * 14 * atomicMassKg) kg $
+
+Łącząc te dwie otrzymujemy funkcje na ilość wyrzucanej masy w czasie:
+
+$ m/t = f(I) = I/e * m $
+Gdzie:
+- $I$ - prąd zmierzony na sondzie \[A\],
+- $e$ - ładunek elektryczny jednego jonu \[C\],
+- $m$ - masa jednej cząsteczki jonu.
+
+
+=== Obliczenia prędkości jonów
 
 Wylatujące jony będą miały różne prędkości, i trzeba zmierzyć jaka ich ilość przypada na jaką prędkość. Dokonałem tego podziału poprzez ustawianie coraz wyższego napięcia na sondzie.
 
@@ -738,14 +742,14 @@ Ta metoda wykorzystuje to fakt, że jon, który przejdzie przez napięcie $U$ mu
 $ e U = 1/2 m v^2 quad => quad v = sqrt(2 e U / m) $
 
 Gdzie:
-- $e$ - ładunek elementarny [C]
-- $U$ - napięcie [V]
-- $m$ - masa [kg]
+- $e$ - ładunek elementarny pojedynczego jonu [C]
+- $U$ - napięcie na sondzie [V]
+- $m$ - masa cząsteczki jonu [kg]
 - $v$ - prędkość jonu [m/s]
 
 Zwiększając napięcie na sondzie zaobserwujemy coraz mniejszy przepływ prądu, a to będzie oznaczać, że "właśnie odcieliśmy jony, o prędkośći mniejszej niż $v$".
 
-*Obliczanie ciągu*
+=== Obliczanie ciągu
 
 Przypominając wzór na ciąg: $T = m/t * v$ - potrzeba przemnożyć dwa poprzednie wzory. Gdyby wszystkie jony były jednakowe:
 
