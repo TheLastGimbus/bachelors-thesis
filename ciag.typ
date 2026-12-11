@@ -165,7 +165,7 @@
     if xlim.at(1) == auto {
       none
     } else {
-      x.enumerate().rev().find(((i, x)) => x <= xlim.at(1)).first()
+      x.enumerate().rev().find(((i, x)) => x <= xlim.at(1)).first() + 1
     },
   )
   let min = calc.min(..ySlice)
