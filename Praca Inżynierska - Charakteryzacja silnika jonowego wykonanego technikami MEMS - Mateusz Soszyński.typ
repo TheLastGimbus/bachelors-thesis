@@ -770,9 +770,10 @@ $ T = integral (d I)/(d U) sqrt((2 m U)/e) d U approx sum_k Delta I_k sqrt(frac(
 #ciag-wykresy(a)
 
 
-==== Sprawność
+=== Sprawność
 
-Sprawność silnika określono jako stosunek ciągu do pobranej mocy elektrycznej, $eta = T slash P$ (w N/W; zwykle podaje się ją w µN/W, co jest równoważne mN/kW). Moc obliczono z zasilania anody, $P = U_a I_a$, gdzie $I_a$ to średni prąd anody w punktach użytych do całkowania. Pominięto moc pobieraną przez pozostałe elektrody (anty-katodę i sondę), której nie mierzono.
+
+> Sprawność to stosunek ciągu do pobranej mocy elektrycznej, $eta = T \/ P$ (będzie w $uN \/ W$). Moc obliczono z zasilania anody, $P = U_a I_a$, gdzie $I_a$ to średni prąd anody w punktach użytych do całkowania. Pominięto moc pobieraną przez pozostałe elektrody (anty-katodę i sondę), której nie mierzono.
 
 
 == Wnioski z pomiarów

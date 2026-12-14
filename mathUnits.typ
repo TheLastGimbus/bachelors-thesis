@@ -20,6 +20,12 @@
 #let g = "g"
 #let kg = "kg"
 
+#let nN = "nN"
+#let uN = sym.mu + "N"
+#let mN = "mN"
+#let N = "N"
+#let kN = "kN"
+
 #let s = "s"
 #let us = sym.mu + "s"
 #let ns = "ns"
