@@ -10,6 +10,7 @@
 // Opis całości "dla laika": `notatki-ciag.typ`.
 
 #import "graphs.typ": derivative, graph
+#import "mathUnits.typ": *
 
 #let elementaryCharge = 1.602176634e-19 // C
 #let atomicMass = 1.66053907e-27 // kg, 1 u
@@ -153,7 +154,7 @@
   (
     [$U_a = #fmt-pl(m.u-a, digits: 0)" V"$],
     if m.u-ak != none { [$U_"ak" = #fmt-pl(m.u-ak, digits: 0)" V"$] },
-    [przepływ~=~#fmt-pl(a.przeplyw, digits: 3) sccm],
+    [$Q = #fmt-pl(a.przeplyw, digits: 3) "sccm"$],
   )
     .filter(x => x != none)
     .join([, ])
@@ -175,7 +176,7 @@
 }
 
 // Wykres prądu detektora w funkcji napięcia (rys. 31 w pracy).
-#let ciag-wykres-pradu(a) = figure(
+#let ciag-wykres-pradu(a, ..graphArgs) = figure(
   caption: [
     Prąd detektora w zależności od napięcia na nim. Stałe:
 
@@ -187,13 +188,14 @@
     xlim: (0, 600),
     ylim: newYlim(a.u, a.i-d-ua, (0, 600)),
     mode: "points+line",
-    xlabel: [Napięcie detektora \[V\]],
-    ylabel: [Prąd detektora \[#(sym.mu)A\]],
+    xlabel: [Napięcie detektora [V]],
+    ylabel: [Prąd detektora [#(sym.mu)A]],
+    ..graphArgs,
   ),
 )
 
 // Wykres różniczki prądu detektora (rys. 32 w pracy).
-#let ciag-wykres-rozniczki(a) = figure(
+#let ciag-wykres-rozniczki(a, ..graphArgs) = figure(
   caption: [
     Różniczka prądu detektora w zależności od napięcia na nim. Stałe:
 
@@ -205,8 +207,9 @@
     xlim: (0, 600),
     ylim: newYlim(a.u, a.d-i-d, (0, 600)),
     mode: "points+line",
-    xlabel: [Napięcie detektora \[V\]],
-    ylabel: [Różniczka prądu detektora \[$(#(sym.mu)A)/V$\]],
+    xlabel: [Napięcie detektora [V]],
+    ylabel: [Różniczka prądu detektora [$(#(sym.mu)A)/V$]],
+    ..graphArgs,
   ),
 )
 
@@ -216,14 +219,14 @@
 // Rysujemy punkty z U_d > 0 (dla ujemnych prędkość byłaby urojona); km/s jak
 // w tabeli w `notatki-ciag.typ`. W odróżnieniu od wkładów pojedynczych odcinków
 // (ΔI_k·√(2mU_k/e)) gęstość jest "wygładzona" różniczką, więc pik wygląda jak Gauss.
-#let ciag-wykres-gestosci(a) = {
+#let ciag-wykres-gestosci(a, ..graphArgs) = {
   let v = a.u.map(u => if u > 0 { calc.sqrt(2 * elementaryCharge * u / a.masa) } else { none })
   let idx = range(a.u.len()).filter(i => v.at(i) != none)
   let gestosc = idx.map(i => a.d-i-d.at(i) * 1e-6 * calc.pow(a.masa * v.at(i) / elementaryCharge, 2) * 1e12)
   let xLim = (25, 65)
   figure(
     caption: [
-      Gęstość wkładu w ciąg w zależności od prędkości jonów - całka pod krzywą równa jest wynikowemu ciągowi $T$. Stałe:
+      Gęstość wkładu w ciąg w zależności od prędkości jonów. Stałe:
 
       #ciag-stale(a)
     ],
@@ -233,8 +236,9 @@
       xlim: xLim,
       ylim: (0, newYlim(idx.map(i => v.at(i) / 1000), gestosc, xLim).at(1)),
       mode: "points+line",
-      xlabel: [Prędkość jonów \[km/s\]],
-      ylabel: [Gęstość ciągu \[nN/(km/s)\]],
+      xlabel: [Prędkość jonów [km/s]],
+      ylabel: [Gęstość ciągu [$nN/"(km/s)"$]],
+      ..graphArgs,
     ),
   )
 }

@@ -752,15 +752,19 @@ $ T = integral (d I)/(d U) sqrt((2 m U)/e) d U approx sum_k Delta I_k sqrt(frac(
 
 === Pomiary
 
-#let a = ciag-analiza(pomiary-ciagu.at(0))
+Pomiar ciągu wykonałem w warunkach, w których silnik pracował jak dotąd z największą mocą - napięcie anody 1000 V, anty-katody -90 V, oraz duży przepływ 0,842 sccm.
 
-#ciag-wykres-gestosci(a)
+#let a = ciag-analiza(pomiary-ciagu.find((p) => p.plik == "azot2.5e-4"))
 
+Na wykresie prądowo-napięciowym widać, jak prąd rośnie najbardziej w okolicach 300 V, i zaczyna się stabilizować po 500 V:
 
-=== Sprawność
+#ciag-wykres-pradu(a, width: 12cm, height: 6cm)
 
+Po przeliczeniu każdego z punków pomiarowych na prędkość jonów i otrzymywany z nich ciąg, widać jak całościowy ciąg silnika składa się z rozkładu gausa o środku \~48 km/s:
 
-> Sprawność to stosunek ciągu do pobranej mocy elektrycznej, $eta = T \/ P$ (będzie w $uN \/ W$). Moc obliczono z zasilania anody, $P = U_a I_a$, gdzie $I_a$ to średni prąd anody w punktach użytych do całkowania. Pominięto moc pobieraną przez pozostałe elektrody (anty-katodę i sondę), której nie mierzono.
+#ciag-wykres-gestosci(a, width: 12cm, height: 6cm)
+
+Korzystając z pełnego wzoru, ciąg silnika to #underline($T = #calc.round(a.ciag * 1e6, digits: 3) uN $). Moc silnika wynosiła w tym przypadku $P = #a.m.u-a "V" * #calc.round(a.i-a * 1e6, digits: 0) uAmp = #calc.round(a.moc * 1e3) "mW" $, a więc sprawność silnika to $eta = T/P = #calc.round((a.ciag * 1e6) / a.moc, digits: 3) uN/W$.
 
 
 == Wnioski z pomiarów
