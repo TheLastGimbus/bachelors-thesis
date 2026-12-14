@@ -758,7 +758,7 @@ Po przeliczeniu każdego z punków pomiarowych na prędkość jonów i otrzymywa
 
 #ciag-wykres-gestosci(a, width: 12cm, height: 6cm)
 
-Korzystając z pełnego wzoru, ciąg silnika to #underline($T = #calc.round(a.ciag * 1e6, digits: 3) uN $). Moc silnika wynosiła w tym przypadku $P = #a.m.u-a "V" * #calc.round(a.i-a * 1e6, digits: 0) uAmp = #calc.round(a.moc * 1e3) "mW" $, a więc sprawność silnika to $eta = T/P = #calc.round((a.ciag * 1e6) / a.moc, digits: 3) uN/W$.
+Korzystając z pełnego wzoru, ciąg silnika to #underline($T = #calc.round(a.ciag * 1e6, digits: 3) uN $). Moc silnika wynosiła w tym przypadku $P = #a.m.u-a "V" * #calc.round(a.i-a * 1e6, digits: 0) uAmp = #calc.round(a.moc * 1e3) "mW" $, a więc sprawność silnika to #underline($eta = T/P = #calc.round((a.ciag * 1e6) / a.moc, digits: 3) uN/W$).
 
 
 == Wnioski z pomiarów
