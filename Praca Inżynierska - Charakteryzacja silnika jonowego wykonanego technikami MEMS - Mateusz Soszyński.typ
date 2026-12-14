@@ -392,7 +392,7 @@ Zadanie implementacji komunikacji przyżądów jest zadaniem zasadniczo powtarza
 - napisać kod który odczyta komendy wysyłane po USB
 - dostosować odczyt do formatu wymaganego przez quadrupole
 
-Na dzień dzisiejszy, modele sztucznej inteligencji (precyzyjniej "LLM-y" #footnote["Large Language Model" - "Duży Model Językowy", czyli model uczenia maszynowego który posługuje się naturalnym językiem.]) radzą sobie świetnie z takimi zadaniami. Uruchomione w odpowiednim programie potrafią już nie tylko pisać kod, ale też uruchamiać komendy na komputerze, zestawiać własny kod z rzeczywistością i poprawiać go aż do uzyskania działającego efektu..
+Na dzień dzisiejszy, modele sztucznej inteligencji (precyzyjniej "LLM-y" #footnote["Large Language Model" - "Duży Model Językowy", czyli model uczenia maszynowego który posługuje się naturalnym językiem.]) radzą sobie świetnie z takimi zadaniami. Uruchomione w odpowiednim programie potrafią już nie tylko pisać kod, ale też uruchamiać komendy na komputerze, testować własny kod z rzeczywistością i poprawiać go aż do uzyskania zarządanego efektu.
 
 Wykorzystując program OpenCode @opencode zadawałem LLM'owi następujące zadanie:
 
