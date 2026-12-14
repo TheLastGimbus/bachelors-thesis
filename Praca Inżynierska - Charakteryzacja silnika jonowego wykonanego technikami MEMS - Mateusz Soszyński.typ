@@ -75,12 +75,6 @@ Postępy w miniaturyzacji otworzyły droge tzw. "Nano Satelitom", czyli satelit 
   width: 95%,
 ))
 
-Europejska Agencja Kosmiczna organizuje nawet zawody dla młodzieży w budowaniu "CanSat'ów", czyli pseudo-satelit wielkości puszki po napojach @cansatWiki. Zawodnicy w wieku około licealnym sami projektują i budują swoje satelity, które będą w stanie wykonać określoną przez nich misje (np. zebrać obrazy terenu), utrzymać komunikacje oraz bezpiecznie wylądować. Satelity zespołów, którym uda dostać się do ostatniego etapu, są zrzucane z wysokości \~200m. Realia tych zawodów są wcale nie tak odległe od tego, co staje się możliwe w dzisiejszej branży kosmicznej.
-
-#figure(caption: [Przykładowa pseudo-satelita CanSat na zawodach Europejskiej Agencji Kosmicznej @cansatPhotos], image(
-  "images/Day-2-Can-Sat-2026-H68A5262--scaled.jpg",
-  width: 50%,
-))
 
 == Nano-satelity a nano-silniki
 
