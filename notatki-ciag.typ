@@ -163,7 +163,7 @@ Wszystkie są w `ciag.typ` (poza `derivative` i `graph` – te są w `graphs.typ
     `ciag-analiza(m, u-min: 100)`, [*Główna funkcja*: ciąg, moc, sprawność, przepływ, pochodna – wszystko dla jednego pomiaru. `u-min` to dolna granica całkowania \[V\].], [słownik],
     `thrustSegments(u, i, masa, u-min)`, [Wkład każdego odcinka w ciąg (jak w tab. wyżej).], [tablica],
     `thrustFromRetarding(u, i, masa, u-min)`, [Sam ciąg w N z krzywej $I(U)$ ($u$ w V, $i$ w A, masa w kg).], [liczba (N)],
-    `ciag-wykresy(a)`, [Dwa wykresy: prąd detektora i jego różniczka, z podpisem.], [2 rysunki],
+    `ciag-wykresy(a)`, [Trzy wykresy: prąd detektora, jego różniczka i gęstość ciągu względem prędkości jonów (całka pod krzywą = $T$), z podpisem.], [3 rysunki],
     `ciag-tabela-plikow()`, [Tabela: pliki i warunki pomiaru.], [tabela],
     `ciag-tabela-wynikow()`, [Tabela: $I_a$, $P$, $Delta I$, $T$, $T slash P$.], [tabela],
     `ciag-tabela-gazow()`, [Tabela mas gazów.], [tabela],
