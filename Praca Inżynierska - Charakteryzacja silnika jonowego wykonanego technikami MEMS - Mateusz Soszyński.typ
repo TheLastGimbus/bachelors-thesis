@@ -639,45 +639,31 @@ $ y = x*1.02 - 0.0236 $
 
 == Charakterystyki prądowo-napięciowe
 
+#let sccm-list = ("0.12", "0.15", "0.17", "0.265")
+#let sccm-pl(sccm) = sccm.replace(".", ",")
+#let i-a-series(sccm) = {
+  let (u-a, i-a) = lq.load-txt(
+    read("pomiary/i_a-u_a/u_ak_100V/u_ak_100V sccm_" + sccm + ".csv"),
+    delimiter: "\t",
+    skip-rows: 2,
+    usecols: (1, 2),
+    // ostatnia kolumna (czas jako napis) nie jest liczbą – pomijamy jej konwersję
+    converters: (rest: float, "8": v => v),
+  )
+  // I_a jest zapisane w A – przeliczamy na µA dla czytelności osi
+  (x: u-a, y: i-a.map(v => v * 1e6), label: [#sccm-pl(sccm)~sccm])
+}
 
-#grid(
-  columns: 2,
-  ..(
-    // "0.115",
-    "0.12",
-    "0.13",
-    // "0.14",
-    "0.15",
-    "0.17",
-    "0.2",
-    // "0.24",
-    "0.265",
-  ).map(sccm => {
-    let (u-a, i-a) = lq.load-txt(
-      read("pomiary/i_a-u_a/u_ak_100V/u_ak_100V sccm_" + sccm + ".csv"),
-      delimiter: "\t",
-      skip-rows: 2,
-      usecols: (1, 2),
-      // ostatnia kolumna (czas jako napis) nie jest liczbą – pomijamy jej konwersję
-      converters: (rest: float, "8": v => v),
-    )
-    // I_a jest zapisane w A – przeliczamy na µA dla czytelności osi
-    let i-a = i-a.map(v => v * 1e6)
-
-    // figure(
-    graph(
-      u-a,
-      i-a,
-      width: 100%,
-      height: 128pt,
-      xlim: (400, 1800),
-      ylim: (0, 300),
-      xlabel: [$"U"_"a"$ [V]],
-      ylabel: [$"I"_"a"$ [µA]],
-    )
-    //   caption: [Charakterystyka prądowo-napięciowa silnika przy $U_"ak" = 100$ V i przepływie 0,265 sccm],
-    // )
-  }),
+#graph(
+  none,
+  sccm-list.map(i-a-series),
+  width: 100%,
+  height: 12cm,
+  xlim: (600, 1600),
+  ylim: (0, 300),
+  xlabel: [$"U"_"a"$ [V]],
+  ylabel: [$"I"_"a"$ [µA]],
+  legend-pos: top + right,
 )
 
 #pagebreak()

@@ -156,19 +156,47 @@
   )))
 }
 
+// Domyślne style KOLEJNYCH serii na jednym wykresie – jak domyślne szablony Origina:
+// kolory czarny, czerwony, niebieski, zielony, ... oraz symbole kwadrat, kółko,
+// trójkąt, romb, ... (nazwy znaczników Lilaqa, zob. src/model/mark.typ w paczce).
+#let series-colors = (
+  black,
+  red,
+  rgb("025eba"), // niebieski
+  rgb("008428"), // zielony
+  orange,
+  purple,
+  rgb("d0119a"), // magenta
+  rgb("00717a"), // morski (teal)
+)
+#let series-marks = ("s", "o", "^", "d", "+", "x", "v", "p6")
+
 // Wykres w stylu Origina: czarne kwadraty, ticki tylko po lewej i na dole (ramka bez
 // ticków z pozostałych stron), tabelka z dopasowaniem.
 //
-//   x, y         – tablice liczb (np. z lq.load-txt)
+//   x, y         – tablice liczb (np. z lq.load-txt); przy wielu seriach `x` może być
+//                  none, jeśli każda seria podaje własne x (pole x w słowniku serii).
+//                  Wiele serii na WSPÓLNYM wykresie: `y` to wtedy tablica tablic liczb
+//                  (wspólny `x`) albo tablica słowników opisujących poszczególne serie.
+//                  Słownik serii może mieć pola: x (własne wartości x, domyślnie
+//                  wspólne `x`), y, mode, color, mark, label (do legendy) – wszystko
+//                  poza `y` opcjonalne. Kolor i symbol są dobierane automatycznie
+//                  wg numeru serii (series-colors / series-marks), chyba że podane
+//                  jawnie.
 //   xscale/yscale – "linear" | "log" (nazwy skal Lilaqa)
 //   fit          – none | "linear" | "poly2" | "poly3"; dopasowanie w surowych
-//                  danych (jak w Originie), krzywa jest na całym zakresie x danych
-//   mode         – "points" | "points+line" | "line"
+//                  danych (jak w Originie), krzywa jest na całym zakresie x danych.
+//                  TYLKO dla pojedynczej serii – przy wielu seriach
+//                  fit musi być none
+//   mode         – "points" | "points+line" | "line" (domyślny dla wszystkich serii)
 //   xlim/ylim    – auto albo (min, max); każde z nich może samo być auto
 //   grid-major/grid-minor – linie siatki przy głównych / pośrednich tickach
 //   x-exponent/y-exponent – none | auto; Wyłącza/włącza skalowanie osi w postaci "×10^n"
 //                  domyślnie dzieli ticki przez 10^n przy wartościach ≥ 1000
 //   fit-pos      – gdzie wstawić tabelkę, np. top + left, bottom + right
+//   legend-pos   – none albo wyrównanie (np. top + right): legenda Lilaqa z etykietami
+//                  serii (`label` w słownikach); działa tylko gdy którąś serię opatrzono
+//                  etykietą
 #let graph(
   x,
   y,
@@ -185,22 +213,45 @@
   x-exponent: none,
   y-exponent: none,
   fit-pos: top + left,
+  legend-pos: none,
   width: 100%,
   height: 7cm,
 ) = {
+  // Jedna seria: elementy `y` to liczby. Wiele serii: pierwszy element `y` jest
+  // tablicą (osobne wartości y) albo słownikiem (pełny opis serii).
+  let is-series = s => type(s) == dictionary or type(s) == array
+  let multi = type(y) == array and y.len() > 0 and is-series(y.first())
+  let specs = if multi { y } else { ((y: y),) }
   assert(mode in ("points", "points+line", "line"), message: "mode: points | points+line | line")
   assert(fit in (none, "linear", "poly2", "poly3"), message: "fit: none | linear | poly2 | poly3")
+  if multi {
+    assert(fit == none, message: "graph: fit nie jest obsługiwany przy wielu seriach – dopasowanie działa tylko dla pojedynczej serii")
+  }
 
-  let data = lq.plot(
-    x,
-    y,
-    color: black,
-    mark: if mode == "line" { none } else { "s" },
-    mark-size: 4pt,
-    // stroke: none wyłącza linię łączącą punkty
-    stroke: if mode == "points" { none } else { 0.7pt + black },
-  )
+  let data = specs.enumerate().map(((i, spec)) => {
+    let d = if type(spec) == dictionary { spec } else { (y: spec) }
+    assert("y" in d, message: "graph: seria-słownik musi mieć pole y")
+    let sx = d.at("x", default: x)
+    assert(sx != none, message: "graph: seria bez własnego x wymaga wspólnego x (pierwszy argument)")
+    let mode = d.at("mode", default: mode)
+    assert(mode in ("points", "points+line", "line"), message: "mode: points | points+line | line")
 
+    let color = d.at("color", default: series-colors.at(calc.rem(i, series-colors.len())))
+    let mark = d.at("mark", default: series-marks.at(calc.rem(i, series-marks.len())))
+
+    lq.plot(
+      sx,
+      d.y,
+      color: color,
+      label: d.at("label", default: none),
+      mark: if mode == "line" { none } else { mark },
+      mark-size: 4pt,
+      // stroke: none wyłącza linię łączącą punkty
+      stroke: if mode == "points" { none } else { 0.7pt + color },
+    )
+  })
+
+  // Dopasowanie: jedno, dla pojedynczej serii (x, y).
   let fit-children = ()
   if fit != none {
     let degree = if fit == "linear" { 1 } else { int(fit.last()) }
@@ -226,6 +277,9 @@
       ),
     )
   }
+
+  let has-labels = specs.any(s => type(s) == dictionary and "label" in s)
+  let legend = if legend-pos != none and has-labels { (position: legend-pos) } else { none }
 
   // Siatka: stroke = główne ticki, stroke-sub = pośrednie; none wyłącza dany rodzaj.
   // Pośrednie ticki istnieją domyślnie na obu skalach, więc wystarczy dać im stroke.
@@ -263,11 +317,11 @@
       xlim: xlim,
       ylim: ylim,
       grid: grid,
-      legend: none,
+      legend: legend,
       // mirror = przeciwległy bok osi; `ticks: false` zostawia ramkę, ale bez ticków
       xaxis: (mirror: (ticks: false), exponent: x-exponent),
       yaxis: (mirror: (ticks: false), exponent: y-exponent),
-      data,
+      ..data,
       ..fit-children,
     )
     #zero.set-num(..doc-num)
