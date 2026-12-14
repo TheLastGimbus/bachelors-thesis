@@ -1,11 +1,22 @@
 #import "template.typ": *
 #import "graphs.typ": *
+#import "ciag.typ": *
+#import "mathUnits.typ": *
 #import "@preview/lilaq:0.6.0" as lq
+// UWAGA: ta sama wersja co w Lilaqu (0.6.0) - zero trzyma ustawienia w globalnym stanie
+// "num-state", więc obie paczki muszą używać jednej instancji. Więcej w graphs.typ.
+#import "@preview/zero:0.6.1": num
 
 #show: thesis
 
 // works best with screens captured on half of my home monitor, in 140% terminal size
 #let terminal-oc-font-size = 10pt
+
+// Domyślny zapis liczb w całej pracy: notacja naukowa, znak mnożenia ⋅, 3 miejsca
+// po przecinku. Definicje słowników są w graphs.typ (`doc-num`/`doc-round`), bo osie
+// wykresów współdzielą ten stan - `graph(...)` przywraca je po każdym diagramie.
+#zero.set-num(..doc-num)
+#zero.set-round(..doc-round)
 
 // niech będzie pochyły bo to taka śmieszna nazwa własna
 #let fancy-words = ("quadrupol", "LLM")
@@ -13,20 +24,6 @@
 // #show regex("(?i)(" + fancy-words.join("|") + ")[\\w'’-]*"): emph
 // case-sensitve:
 #show regex("(" + fancy-words.join("|") + ")[\\w'’-]*"): emph
-
-#let gasDensities = (
-  n2: 1.145,
-  air: 1.184,
-  o2: 1.308,
-  ar: 1.633,
-  he: 0.164,
-  h2: 0.0824,
-  co2: 1.808,
-)
-#let mgsToSccm(mgs, rho: gasDensities.air) = (mgs * 60) / rho
-// p in Pa, returns mg/s
-#let pressureToFlowMgs(p) = -81.7547 * calc.pow(p, 3) + 12.65459 * calc.pow(p, 2) + 0.29089 * p + 0.00217
-
 
 #title-page(
   "Charakteryzacja silnika jonowego wykonanego technikami MEMS",
@@ -275,13 +272,13 @@ Znajdź sobie:
 
 Silnik działa na zasadzie ekstrakcji jonów przez siatkę po zjonizowaniu gazu przez wyładowanie typu Penninga. Sama jego konstrukcja jest nieskomplikowana - składa się na 3 równoległe płytki krzemowe, magnes, i kanalik doprowadzający gaz. Na zdjęciu poniżej widać również elektrody 4 i 5 - wychwytują one jony wyrzucone przez silnik, aby później dało się zmierzyć generowany przez niego ciąg.
 
-#rys-oznaczony("images/3d-enc/pic-all-zoom.jpg", [Konstrukcja silnika.], radius: 7pt, width: 11cm, (
-  (x: 75%, y: 60%, opis: "Katoda"),
-  (x: 55%, y: 55%, opis: "Anoda"),
-  (x: 33%, y: 50%, opis: "Anty-katoda"),
-  (x: 80%, y: 33%, opis: "Siatka filtrująca jony"),
-  (x: 75%, y: 27%, opis: "Sonda wychwytująca jony"),
-  (x: 55%, y: 75%, opis: "Miejsce na magnes"),
+#rys-oznaczony("images/3d-enc/pic-all-zoom.jpg", [Konstrukcja silnika:], radius: 7pt, width: 11cm, (
+  (x: 75%, y: 60%, opis: "katoda"),
+  (x: 55%, y: 55%, opis: "anoda"),
+  (x: 33%, y: 50%, opis: "anty-katoda"),
+  (x: 80%, y: 33%, opis: "siatka filtrująca jony"),
+  (x: 75%, y: 27%, opis: "sonda wychwytująca jony"),
+  (x: 55%, y: 75%, opis: "miejsce na magnes."),
 )),
 
 #figure(caption: [Obrys elektrod silnika - kolejno katoda, anoda, i anty-katoda.], grid(
@@ -561,9 +558,9 @@ $ y = x*1.02 - 0.0236 $
   ```])
 
 
-== Pomiary
+= Pomiary
 
-=== Wygrzewanie silnika
+== Wygrzewanie silnika
 
 
 #let firstTime = -1.0
@@ -640,7 +637,7 @@ $ y = x*1.02 - 0.0236 $
 ))
 
 
-=== Charakterystyki prądowo-napięciowe
+== Charakterystyki prądowo-napięciowe
 
 
 #grid(
@@ -685,47 +682,98 @@ $ y = x*1.02 - 0.0236 $
 
 #pagebreak()
 
-=== Ciąg
+== Ciąg
 
-#let (u_d, i_d) = lq.load-txt(
-  read("pomiary/ciag/azot2.5e-4.csv"),
-  skip-rows: 3,
-  usecols: (0, 1),
-  // Converts to uA
-  converters: ("1": iMa => float(iMa) * 1e3),
-)
-#let d_i_d = derivative(i_d, x: u_d)
-// * 1e2 because hPa to Pa
-#let flow = calc.round(mgsToSccm(pressureToFlowMgs(2.5e-4 * 1e2), rho: gasDensities.n2), digits: 3)
+#let atomicMassKg = 1.66053907e-27 // 1u to kg
+#let elementaryCharge = 1.602176634e-19
 
-#figure(
-  caption: [
-    Prąd detektora w zależności od naięcia na nim. Stałe:
+Ponieważ silnik generuje ciąg rzędów #(sym.mu)N, mierzenie go standardowymi metodami (np. tensometrami) byłoby bardzo problematyczne. Zdecydowałem więc mierzyć go pośrednio - wyłapując jony wylatujące z silnika i obliczając ich energie.
 
-    $U_a = 1000" V"$, $U_"ak" = -90 " V"$, przepływ~=~#flow sccm
-  ],
-  graph(
-    u_d,
-    i_d,
-    mode: "points+line",
-    xlabel: [Napięcie detektora \[V\]],
-    ylabel: [Prąd detektora \[#(sym.mu)A\]],
-  ),
-)
-#figure(
-  caption: [
-    Różniczka prądu detektora w zależności od napięcia na nim. Stałe:
+Jony to dodatnio naładowane atomy/molekuły (pozbawione jednego lub więcej elektronów) - są zatem nieobojętne elektrycznie, i to właśnie wykorzystałem. Naprzeciwko silnika jest umieszczona sonda~(5), na której zbierane jony będą generować prąd. Do tego przed sondą znajduje się siatka~(4) podłączona do masy, która wyłapuje elektrony wyrzucone z jonów. Nie generują prawie żadnego ciągu, a wpływałyby mocno na pomiar.
 
-    $U_a = 1000" V"$, $U_"ak" = -90 " V"$, przepływ~=~#flow sccm
-  ],
-  graph(
-    u_d,
-    d_i_d,
-    mode: "points+line",
-    xlabel: [Napięcie detektora \[V\]],
-    ylabel: [Różniczka prądu detektora \[$(#(sym.mu)A)/V$\]],
-  ),
-)
+#rys-oznaczony("images/3d-enc/pic-all-zoom.jpg", [Konstrukcja silnika:], radius: 7pt, width: 11cm, (
+  (x: 75%, y: 60%, opis: "katoda"),
+  (x: 55%, y: 55%, opis: "anoda"),
+  (x: 33%, y: 50%, opis: "anty-katoda"),
+  (x: 80%, y: 33%, opis: "siatka filtrująca jony"),
+  (x: 75%, y: 27%, opis: "sonda wychwytująca jony"),
+  (x: 55%, y: 75%, opis: "miejsce na magnes."),
+)),
+
+Ciąg \[N\] to iloczyn masy wyrzucanej na sekunde \[kg/s\] i jej prędkości \[m/s\]. Będziemy zatem potrzebować obu tych składników.
+
+=== Obliczenia wyrzucanej masy
+
+Ponieważ znaczna większość jonów ma jeden brakujący elektron, niesie sobą ładunek $Q = 1 e$ (#num(elementaryCharge) C). Prąd to z definicji "ilość ładunku w czasie" - dzieląc więc mierzony prąd przez ładunek jednego jonu, otrzymamy ich ilość w ciągu jednej sekundy:
+
+$
+I = Q/t quad => quad I / Q = 1/t \
+
+$
+
+Teraz wystarczy przemnożyć ich ilość razy masę. Masa jednej cząsteczki to:
+
+$ m = n * A_r * m_u $
+Gdzie:
+- n - liczba atomów w jednej cząsteczce jonu,
+- $A_r$ - względna masa atomowa danego gazu,
+- $m_u$ - stała masy atomowej (#num(atomicMassKg) kg).
+
+
+Przykładowo masa atomowa azotu to 14 unitów, i zazwyczaj występuje on w postaci dwóch atomów ($"N"_2^+$):
+
+$ m_N_2^+ =  2 * 14 * #num(atomicMassKg) kg = #num(2 * 14 * atomicMassKg) kg $
+
+Łącząc te dwie otrzymujemy funkcje na ilość wyrzucanej masy w czasie:
+
+$ m/t = f(I) = I/e * m $
+Gdzie:
+- $I$ - prąd zmierzony na sondzie \[A\],
+- $e$ - ładunek elektryczny jednego jonu \[C\],
+- $m$ - masa jednej cząsteczki jonu.
+
+
+=== Obliczenia prędkości jonów
+
+Wylatujące jony będą miały różne prędkości, i trzeba zmierzyć jaka ich ilość przypada na jaką prędkość. Dokonałem tego podziału poprzez ustawianie coraz wyższego napięcia na sondzie.
+
+Ta metoda wykorzystuje fakt, że jon, który przejdzie przez napięcie $U$ musi mieć energię conajmniej $e * U$, a to można zrównać z wzorem na energie kinetyczną: $1/2 m v^2$ - jest zależna od masy (którą znamy), i prędkości, której szukamy:
+
+$ e U = 1/2 m v^2 quad => quad v = sqrt(2 e U / m) $
+
+Gdzie:
+- $e$ - ładunek elementarny pojedynczego jonu [C]
+- $U$ - napięcie na sondzie [V]
+- $m$ - masa cząsteczki jonu [kg]
+- $v$ - prędkość jonu [m/s]
+
+Zwiększając napięcie na sondzie zaobserwujemy coraz mniejszy przepływ prądu, a to będzie oznaczać, że "właśnie odcieliśmy jony, o prędkośći mniejszej niż $v$".
+
+=== Obliczenia ciągu
+
+Przypominając wzór na ciąg: $T = m/t * v$ - potrzeba przemnożyć dwa poprzednie wzory. Gdyby wszystkie jony były jednakowe:
+
+$
+T = m/t * v quad = quad I/e * m * sqrt(2 e U / m) =\
+= I * sqrt(1/e^2) * sqrt(m^2) * sqrt(2e * U/m) quad = quad I * sqrt(2e * U/m * m^2 * 1/e^2) = \
+= I  sqrt(2 (m U)/e)
+$
+
+Ponieważ trzeba policzyć indywidualnie ilość jonów o danej prędkości, użyjemy tego wzoru jako całki z pomiarów prądowo-napięciowych:
+
+$ T = integral (d I)/(d U) sqrt((2 m U)/e) d U approx sum_k Delta I_k sqrt(frac(2 m U_k, e))  $
+
+
+=== Pomiary
+
+#let a = ciag-analiza(pomiary-ciagu.at(0))
+#ciag-wykresy(a)
+
+
+=== Sprawność
+
+
+> Sprawność to stosunek ciągu do pobranej mocy elektrycznej, $eta = T \/ P$ (będzie w $uN \/ W$). Moc obliczono z zasilania anody, $P = U_a I_a$, gdzie $I_a$ to średni prąd anody w punktach użytych do całkowania. Pominięto moc pobieraną przez pozostałe elektrody (anty-katodę i sondę), której nie mierzono.
 
 
 == Wnioski z pomiarów
