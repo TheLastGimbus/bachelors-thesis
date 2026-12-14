@@ -766,22 +766,14 @@ $ T = integral (d I)/(d U) sqrt((2 m U)/e) d U approx sum_k Delta I_k sqrt(frac(
 
 === Pomiary
 
-#let a = ciag-analiza(pomiary-ciagu.first())
+#let a = ciag-analiza(pomiary-ciagu.at(0))
 #ciag-wykresy(a)
 
-#ciag-tabela-gazow(caption: [Masy cząsteczek i jonów wybranych gazów. Masy atomowe wg IUPAC @standardAtomicWeightWiki, masa powietrza wg @densityOfAirWiki. Masę jonu przyjęto równą masie cząsteczki (masa elektronu to $5.5 dot 10^(-4)$ u).]) <tab-masy-gazow>
-
-Zmiana prądu sondy w tym zakresie wynosi $Delta I approx #fmt-pl(a.di-wiazki * 1e6, digits: 0)$ µA, a obliczony ciąg $T approx #fmt-pl(a.ciag * 1e6)$ µN. Przyjęto, że sonda zbiera całą wiązkę jonów wyrzucanych z silnika, więc otrzymana wartość jest ciągiem całego silnika. Nie uwzględniono elektronów wtórnych wybijanych z powierzchni sondy, które mogą nieznacznie zawyżać zmierzony prąd jonowy.
 
 ==== Sprawność
 
 Sprawność silnika określono jako stosunek ciągu do pobranej mocy elektrycznej, $eta = T slash P$ (w N/W; zwykle podaje się ją w µN/W, co jest równoważne mN/kW). Moc obliczono z zasilania anody, $P = U_a I_a$, gdzie $I_a$ to średni prąd anody w punktach użytych do całkowania. Pominięto moc pobieraną przez pozostałe elektrody (anty-katodę i sondę), której nie mierzono.
 
-Dla pomiaru z rys. 30–31 prąd anody wynosi #fmt-pl(a.i-a * 1e3, digits: 2) mA, więc $P approx #fmt-pl(a.moc, digits: 2)$ W, a sprawność $eta approx #fmt-pl(a.sprawnosc * 1e6, digits: 1)$ µN/W. Wyniki dla wszystkich zarejestrowanych pomiarów zestawiono w @tab-ciag-wyniki, a warunki, w jakich je wykonano – w @tab-ciag-pliki.
-
-#ciag-tabela-plikow() <tab-ciag-pliki>
-
-#ciag-tabela-wynikow() <tab-ciag-wyniki>
 
 == Wnioski z pomiarów
 
