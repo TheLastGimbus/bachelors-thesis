@@ -174,47 +174,49 @@
   (min - margin, max + margin)
 }
 
-// Trzy wykresy: prąd detektora, jego różniczka oraz wkład kolejnych odcinków w ciąg
-// w funkcji prędkości jonów (rys. 31-33 w pracy).
-#let ciag-wykresy(a) = {
-  figure(
-    caption: [
-      Prąd detektora w zależności od napięcia na nim. Stałe:
+// Wykres prądu detektora w funkcji napięcia (rys. 31 w pracy).
+#let ciag-wykres-pradu(a) = figure(
+  caption: [
+    Prąd detektora w zależności od napięcia na nim. Stałe:
 
-      #ciag-stale(a)
-    ],
-    graph(
-      a.u,
-      a.i-d-ua,
-      xlim: (0, 600),
-      ylim: newYlim(a.u, a.i-d-ua, (0, 600)),
-      mode: "points+line",
-      xlabel: [Napięcie detektora \[V\]],
-      ylabel: [Prąd detektora \[#(sym.mu)A\]],
-    ),
-  )
-  figure(
-    caption: [
-      Różniczka prądu detektora w zależności od napięcia na nim. Stałe:
+    #ciag-stale(a)
+  ],
+  graph(
+    a.u,
+    a.i-d-ua,
+    xlim: (0, 600),
+    ylim: newYlim(a.u, a.i-d-ua, (0, 600)),
+    mode: "points+line",
+    xlabel: [Napięcie detektora \[V\]],
+    ylabel: [Prąd detektora \[#(sym.mu)A\]],
+  ),
+)
 
-      #ciag-stale(a)
-    ],
-    graph(
-      a.u,
-      a.d-i-d,
-      xlim: (0, 600),
-      ylim: newYlim(a.u, a.d-i-d, (0, 600)),
-      mode: "points+line",
-      xlabel: [Napięcie detektora \[V\]],
-      ylabel: [Różniczka prądu detektora \[$(#(sym.mu)A)/V$\]],
-    ),
-  )
-  // Trzeci wykres: rozkład ciągu względem prędkości jonów. Gęstość dT/dv =
-  // (dI/dU)·(m·v/e)², bo po podstawieniu U = m·v²/2e wzór (9) przyjmuje postać
-  // T = ∫ dT/dv dv (całka trapezowa po tych punktach = ciąg z tabeli wyników).
-  // Rysujemy punkty z U_d > 0 (dla ujemnych prędkość byłaby urojona); km/s jak
-  // w tabeli w `notatki-ciag.typ`. W odróżnieniu od wkładów pojedynczych odcinków
-  // (ΔI_k·√(2mU_k/e)) gęstość jest "wygładzona" różniczką, więc pik wygląda jak Gauss.
+// Wykres różniczki prądu detektora (rys. 32 w pracy).
+#let ciag-wykres-rozniczki(a) = figure(
+  caption: [
+    Różniczka prądu detektora w zależności od napięcia na nim. Stałe:
+
+    #ciag-stale(a)
+  ],
+  graph(
+    a.u,
+    a.d-i-d,
+    xlim: (0, 600),
+    ylim: newYlim(a.u, a.d-i-d, (0, 600)),
+    mode: "points+line",
+    xlabel: [Napięcie detektora \[V\]],
+    ylabel: [Różniczka prądu detektora \[$(#(sym.mu)A)/V$\]],
+  ),
+)
+
+// Wykres gęstości ciągu względem prędkości jonów (rys. 33 w pracy). Gęstość dT/dv =
+// (dI/dU)·(m·v/e)², bo po podstawieniu U = m·v²/2e wzór (9) przyjmuje postać
+// T = ∫ dT/dv dv (całka trapezowa po tych punktach = ciąg z tabeli wyników).
+// Rysujemy punkty z U_d > 0 (dla ujemnych prędkość byłaby urojona); km/s jak
+// w tabeli w `notatki-ciag.typ`. W odróżnieniu od wkładów pojedynczych odcinków
+// (ΔI_k·√(2mU_k/e)) gęstość jest "wygładzona" różniczką, więc pik wygląda jak Gauss.
+#let ciag-wykres-gestosci(a) = {
   let v = a.u.map(u => if u > 0 { calc.sqrt(2 * elementaryCharge * u / a.masa) } else { none })
   let idx = range(a.u.len()).filter(i => v.at(i) != none)
   let gestosc = idx.map(i => a.d-i-d.at(i) * 1e-6 * calc.pow(a.masa * v.at(i) / elementaryCharge, 2) * 1e12)
@@ -235,6 +237,13 @@
       ylabel: [Gęstość ciągu \[nN/(km/s)\]],
     ),
   )
+}
+
+// Trzy wykresy pomiaru: prąd detektora, jego różniczka i gęstość ciągu.
+#let ciag-wykresy(a) = {
+  ciag-wykres-pradu(a)
+  ciag-wykres-rozniczki(a)
+  ciag-wykres-gestosci(a)
 }
 
 // ---- tabele ----

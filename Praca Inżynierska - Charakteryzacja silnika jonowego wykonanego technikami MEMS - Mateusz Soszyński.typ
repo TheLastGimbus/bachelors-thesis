@@ -767,7 +767,8 @@ $ T = integral (d I)/(d U) sqrt((2 m U)/e) d U approx sum_k Delta I_k sqrt(frac(
 === Pomiary
 
 #let a = ciag-analiza(pomiary-ciagu.at(0))
-#ciag-wykresy(a)
+
+#ciag-wykres-gestosci(a)
 
 
 === Sprawność
