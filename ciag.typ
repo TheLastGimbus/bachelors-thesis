@@ -218,6 +218,7 @@
   let v = a.u.map(u => if u > 0 { calc.sqrt(2 * elementaryCharge * u / a.masa) } else { none })
   let idx = range(a.u.len()).filter(i => v.at(i) != none)
   let gestosc = idx.map(i => a.d-i-d.at(i) * 1e-6 * calc.pow(a.masa * v.at(i) / elementaryCharge, 2) * 1e12)
+  let xLim = (25, 65)
   figure(
     caption: [
       Gęstość wkładu w ciąg w zależności od prędkości jonów - całka pod krzywą równa jest wynikowemu ciągowi $T$. Stałe:
@@ -227,8 +228,8 @@
     graph(
       idx.map(i => v.at(i) / 1000),
       gestosc,
-      xlim: (0, auto),
-      ylim: (0, newYlim(idx.map(i => v.at(i)), gestosc, (0, auto)).at(1)),
+      xlim: xLim,
+      ylim: (0, newYlim(idx.map(i => v.at(i) / 1000), gestosc, xLim).at(1)),
       mode: "points+line",
       xlabel: [Prędkość jonów \[km/s\]],
       ylabel: [Gęstość ciągu \[nN/(km/s)\]],
