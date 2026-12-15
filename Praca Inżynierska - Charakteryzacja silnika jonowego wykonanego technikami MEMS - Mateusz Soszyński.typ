@@ -554,6 +554,49 @@ $ y = x*1.02 - 0.0236 $
 
 = Pomiary
 
+== Charakterystyki prądowo-napięciowe
+
+Charakterystyka prądowo-napięciowa to podstawowy pomiar który pozwoli np. znaleźć napięcie anody przy którym płynie największy prąd - a więc jest generowana największa ilość jonów.
+
+#let sccm-list = ("0.12", "0.15", "0.17", "0.265")
+#let sccm-pl(sccm) = sccm.replace(".", ",")
+#let i-a-series(sccm) = {
+  let (u-a, i-a) = lq.load-txt(
+    read("pomiary/i_a-u_a/u_ak_100V/u_ak_100V sccm_" + sccm + ".csv"),
+    delimiter: "\t",
+    skip-rows: 2,
+    usecols: (1, 2),
+    // ostatnia kolumna (czas jako napis) nie jest liczbą – pomijamy jej konwersję
+    converters: (rest: float, "8": v => v),
+  )
+  // I_a jest zapisane w A – przeliczamy na µA dla czytelności osi
+  (x: u-a, y: i-a.map(v => v * 1e6), label: [#sccm-pl(sccm)~sccm])
+}
+
+#figure(
+  caption: [
+    Charakterystyki prądowo-napięciowe anody dla różnych przepływów. Stałe:
+
+    $U_"ak" = 100 volt$.
+  ],
+  graph(
+    none,
+    sccm-list.map(i-a-series),
+    width: 10cm,
+    height: 8cm,
+    xlim: (600, 1600),
+    ylim: (0, 350),
+    xlabel: [$U_"a"$ [V]],
+    ylabel: [$I_"a"$ [µA]],
+    legend-pos: top + right,
+  ),
+)
+
+Charakterystykę przeprowadziłem dla różnych przepływów gazu, żeby zobaczyć też jakie ma on znaczenie. Widać, że dla $Q = 0.12 sccm$ silnik nie generuje jonów w żadnym stopniu - dopiero przy $Q approx 0.15 sccm$ charakterystyka nabiera kształtu. W kolejnych seriach prąd maksymalny rośnie wraz z zwiększym przepływem.
+
+Optymalne napięcie dla anody przypada na 1000 V, i właśnie z takim parametrem była przeprowadzana reszta pomiarów.
+
+
 == Wygrzewanie silnika
 
 Poczas przeprowadzania pomiarów zauważyłem, że pierwsze zawsze wychodziły bardzo niespójne, za to po paru próbach później wyglądały znacznie lepiej. Sprawdziłem więc jak silnik zachowuje się od pierwszego uruchomienia danego dnia, pozostawiony na dłużej, ze stałym zasilaniem:
@@ -639,50 +682,6 @@ Jak widać nie wygrzany silnik dodawał aż 140 #uAmp do prądu anody. Źródłe
   ),
 )
 
-
-== Charakterystyki prądowo-napięciowe
-
-Charakterystyka prądowo-napięciowa to podstawowy pomiar który pozwoli np. znaleźć napięcie anody przy którym płynie największy prąd - a więc jest generowana największa ilość jonów.
-
-#let sccm-list = ("0.12", "0.15", "0.17", "0.265")
-#let sccm-pl(sccm) = sccm.replace(".", ",")
-#let i-a-series(sccm) = {
-  let (u-a, i-a) = lq.load-txt(
-    read("pomiary/i_a-u_a/u_ak_100V/u_ak_100V sccm_" + sccm + ".csv"),
-    delimiter: "\t",
-    skip-rows: 2,
-    usecols: (1, 2),
-    // ostatnia kolumna (czas jako napis) nie jest liczbą – pomijamy jej konwersję
-    converters: (rest: float, "8": v => v),
-  )
-  // I_a jest zapisane w A – przeliczamy na µA dla czytelności osi
-  (x: u-a, y: i-a.map(v => v * 1e6), label: [#sccm-pl(sccm)~sccm])
-}
-
-#figure(
-  caption: [
-    Charakterystyki prądowo-napięciowe anody dla różnych przepływów. Stałe:
-
-    $U_"ak" = 100 volt$.
-  ],
-  graph(
-    none,
-    sccm-list.map(i-a-series),
-    width: 10cm,
-    height: 8cm,
-    xlim: (600, 1600),
-    ylim: (0, 350),
-    xlabel: [$U_"a"$ [V]],
-    ylabel: [$I_"a"$ [µA]],
-    legend-pos: top + right,
-  ),
-)
-
-Charakterystykę przeprowadziłem dla różnych przepływów gazu, żeby zobaczyć też jakie ma on znaczenie. Widać, że dla $Q = 0.12 sccm$ silnik nie generuje jonów w żadnym stopniu - dopiero przy $Q approx 0.15 sccm$ charakterystyka nabiera kształtu. W kolejnych seriach prąd maksymalny rośnie wraz z zwiększym przepływem.
-
-Optymalne napięcie dla anody przypada na 1000 V, i właśnie z takim parametrem była przeprowadzana reszta pomiarów.
-
-#pagebreak()
 
 == Ciąg
 
