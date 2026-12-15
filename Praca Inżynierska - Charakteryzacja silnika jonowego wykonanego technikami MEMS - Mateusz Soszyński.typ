@@ -253,11 +253,7 @@ Szyszka: Są silniki:
 - puenta: FEEP i GIT na jodzie przeszły z pokazów do operacyjnej fazy; silniki jonowe w technologii MEMS z siatkami dopiero wchodzą - stąd potrzeba charakterystyki prototypu (ta praca)
 
 
-= Cel pracy
-
-*dać moj silnik pod przegladem literatury*
-
-Celem mojej pracy jest scharakteryzowanie prototypowego silnika jonowego zaprojektowanego przez dr inż. Piotra Szyszkę.
+=== Badane rozwiązanie ?
 
 STRUKTURA PUŁAPKI ELEKTRONOWEJ BAZUJĄCA NA KONSTRUKCJI PUŁAPKI PENNINGA
 
@@ -280,6 +276,10 @@ Silnik działa na zasadzie ekstrakcji jonów przez siatkę po zjonizowaniu gazu 
   columns: 3,
   image("images/katoda.svg"), image("images/anoda.svg"), image("images/anty-katoda.svg"),
 ))
+
+= Cel pracy
+
+Celem mojej pracy jest scharakteryzowanie prototypowego silnika jonowego zaprojektowanego przez dr inż. Piotra Szyszkę.
 
 Ponieważ projekt jest w bardzo wczesnej fazie, większość mojej pracy polegała na zaprojektowaniu całego stanowiska pomiarowego, a sama charakteryzacja zajęła mniejszą część pracy.
 
