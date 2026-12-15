@@ -556,6 +556,7 @@ $ y = x*1.02 - 0.0236 $
 
 == Wygrzewanie silnika
 
+Poczas przeprowadzania pomiarów zauważyłem, że pierwsze zawsze wychodziły bardzo niespójne, za to po paru próbach później wyglądały znacznie lepiej. Sprawdziłem więc jak silnik zachowuje się od pierwszego uruchomienia danego dnia, pozostawiony na dłużej, ze stałym zasilaniem:
 
 #let firstTime = -1.0
 #let (time, I_a) = lq.load-txt(
@@ -577,16 +578,19 @@ $ y = x*1.02 - 0.0236 $
   caption: [
     Prąd anody podczas wygrzewania przy stałych:
 
-    $U_a = 1000" V"$, $U_"ak" = 100 " V"$, przepływ~=~0.15~sccm
+    $U_a = 1000" V"$, $U_"ak" = 100 "V"$, przepływ = 0.15 sccm.
   ],
   graph(
     time,
     I_a,
     xlabel: "Czas [min]",
     ylabel: [Prąd anody \[#(sym.mu)A\]],
+    width: 12cm,
+    height: 5cm,
   ),
 )
 
+Jak widać nie wygrzany silnik dodawał aż 140 #uAmp do prądu anody. Źródłem tego jest najpewniej wilgoć i wszelakie cząsteczki które osiadły na powierzchni silnika podczas nieobecności w laboratorium.
 
 #figure(caption: [Charakterystyka prądowo-napięciowa przed i po wygrzaniu.], grid(
   columns: 2,
