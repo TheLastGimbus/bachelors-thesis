@@ -413,7 +413,7 @@ Wykorzystując program OpenCode @opencode zadawałem LLM'owi następujące zadan
 
 ==== Próżniomierz jako alternatywa dla przepływomierza
 
-Początkowo, do pomiaru przepływu gazu używaliśmy przepływomierza "Alicat Mass Flow Meter M". Okazało się jednak, że zakresy w których poprawnie pracuje są wyższe niż drobne ilości (doprecyzyjnić) gazu na których chcemy testować silnik.
+Początkowo, do pomiaru przepływu gazu używaliśmy przepływomierza "Alicat Mass Flow Meter M". Okazało się jednak, że zakresy w których poprawnie pracuje (>0,5 sccm) nie wystarczają dla przepływów na których chcemy testować silnik ($0.1 ~ 1.0 sccm$).
 
 Założyliśmy, że skoro pompa próżniowa cały czas odprowadza tyle samo gazu, to po ustabilizowaniu się próżni, musi występować korelacja miedzy przepływem doprowadzanym do komory, a ciśnieniem. Zebrane pomiary potwierdziły tą teorie.
 
@@ -446,6 +446,7 @@ Stosunkowo dobrze pasująca okazała się funkcja sześcienna. Tak więc, odczyt
 
 $ y["mg/s"] = f(x["Pa"]) = -81.755 * x^3 + 12.655 * x^2 + 0.29 * x + 2.17 * 10^(-3) $
 
+a następnie przeliczając mg/s na sccm.
 
 === Automatyczna kontrola zaworu
 
