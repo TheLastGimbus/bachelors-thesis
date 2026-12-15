@@ -154,15 +154,19 @@ Znaczna większość misji nanosatelit jest na niskiej orbicie ziemskiej, ale za
 
 == Przegląd literatury
 
-
-Szyszka: Są silniki:
-- chemiczne
+=== Silniki chemiczne
   - ich sie nie stosuje bo bardzo wolno z nich wylatuje gaz (2000 km/h to nic w skali kosmiznej)
-- jonowe
-  - Gridded ion thrust
-  - hal
-  - radion frequency ion thrust
-- electro spray
+
+=== Silniki electro-spray
+
+=== Silniki Jonowe
+
+*Hal*
+
+*Radio-frequency*
+
+*GIT - Gridded ion thrusters*
+
 
 // ABIE-X: On-orbit proof-of-concept experiment of air-breathing ion engine
 // Ziomki twierdzą że "Very low Earth orbit" jeszcze nie śmiga bo jest opór powietrza, a oni zrobią silnik co będzie na tym działał
