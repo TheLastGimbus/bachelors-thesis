@@ -642,6 +642,8 @@ Jak widać nie wygrzany silnik dodawał aż 140 #uAmp do prądu anody. Źródłe
 
 == Charakterystyki prądowo-napięciowe
 
+Charakterystyka prądowo-napięciowa to podstawowy pomiar który pozwoli np. znaleźć napięcie anody przy którym płynie największy prąd - a więc jest generowana największa ilość jonów.
+
 #let sccm-list = ("0.12", "0.15", "0.17", "0.265")
 #let sccm-pl(sccm) = sccm.replace(".", ",")
 #let i-a-series(sccm) = {
@@ -675,6 +677,10 @@ Jak widać nie wygrzany silnik dodawał aż 140 #uAmp do prądu anody. Źródłe
     legend-pos: top + right,
   ),
 )
+
+Charakterystykę przeprowadziłem dla różnych przepływów gazu, żeby zobaczyć też jakie ma on znaczenie. Widać, że dla $Q = 0.12 sccm$ silnik nie generuje jonów w żadnym stopniu - dopiero przy $Q approx 0.15 sccm$ charakterystyka nabiera kształtu. W kolejnych seriach prąd maksymalny rośnie wraz z zwiększym przepływem.
+
+Optymalne napięcie dla anody przypada na 1000 V, i właśnie z takim parametrem była przeprowadzana reszta pomiarów.
 
 #pagebreak()
 
