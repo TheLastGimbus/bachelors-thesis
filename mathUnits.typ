@@ -52,3 +52,5 @@
 #let amp = "A"
 
 #let dB = "dB"
+
+#let sccm = "sccm"

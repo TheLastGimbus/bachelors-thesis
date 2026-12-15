@@ -578,7 +578,7 @@ Poczas przeprowadzania pomiarów zauważyłem, że pierwsze zawsze wychodziły b
   caption: [
     Prąd anody podczas wygrzewania przy stałych:
 
-    $U_a = 1000" V"$, $U_"ak" = 100 "V"$, przepływ = 0.15 sccm.
+    $U_"a" = 1000" V"$, $U_"ak" = 100 "V", Q = 0.15 sccm$.
   ],
   graph(
     time,
@@ -592,47 +592,52 @@ Poczas przeprowadzania pomiarów zauważyłem, że pierwsze zawsze wychodziły b
 
 Jak widać nie wygrzany silnik dodawał aż 140 #uAmp do prądu anody. Źródłem tego jest najpewniej wilgoć i wszelakie cząsteczki które osiadły na powierzchni silnika podczas nieobecności w laboratorium.
 
-#figure(caption: [Charakterystyka prądowo-napięciowa przed i po wygrzaniu.], grid(
-  columns: 2,
-  {
-    let (u-a, i-a) = lq.load-txt(
-      read("pomiary/i_a-u_a/u_ak_100V sccm_0.15 przed wygrzaniem.csv"),
-      delimiter: "\t",
-      skip-rows: 2,
-      usecols: (1, 2),
-      converters: (rest: float, "6": v => v),
-    )
-    let (u-a, i-a) = (u-a, i-a.map(i => i * 1e6))
-    graph(
-      u-a,
-      i-a,
-      height: 128pt,
-      xlim: (400, 1800),
-      // ylim: (0, 100),
-      xlabel: [$"U"_"a"$ [V]],
-      ylabel: [$"I"_"a"$ [µA]],
-    )
-  },
-  {
-    let (u-a, i-a) = lq.load-txt(
-      read("pomiary/i_a-u_a/u_ak_100V sccm_0.15 po wygrzaniu.csv"),
-      delimiter: "\t",
-      skip-rows: 2,
-      usecols: (1, 2),
-      converters: (rest: float, "6": v => v),
-    )
-    let (u-a, i-a) = (u-a, i-a.map(i => i * 1e6))
-    graph(
-      u-a,
-      i-a,
-      xlim: (400, 1800),
-      // ylim: (0, 100),
-      height: 128pt,
-      xlabel: [$"U"_"a"$ [V]],
-      ylabel: [$"I"_"a"$ [µA]],
-    )
-  },
-))
+#figure(
+  caption: [
+    Charakterystyka prądowo-napięciowa przed i po wygrzaniu. Stałe:
+
+    $U_"ak" = 100 volt, Q = 0.15 sccm$.
+  ],
+  grid(
+    columns: 2,
+    {
+      let (u-a, i-a) = lq.load-txt(
+        read("pomiary/i_a-u_a/u_ak_100V sccm_0.15 przed wygrzaniem.csv"),
+        delimiter: "\t",
+        skip-rows: 2,
+        usecols: (1, 2),
+        converters: (rest: float, "6": v => v),
+      )
+      let (u-a, i-a) = (u-a, i-a.map(i => i * 1e6))
+      graph(
+        u-a,
+        i-a,
+        height: 128pt,
+        xlim: (600, 1600),
+        xlabel: [$U_"a"$ [V]],
+        ylabel: [$I_"a"$ [µA]],
+      )
+    },
+    {
+      let (u-a, i-a) = lq.load-txt(
+        read("pomiary/i_a-u_a/u_ak_100V sccm_0.15 po wygrzaniu.csv"),
+        delimiter: "\t",
+        skip-rows: 2,
+        usecols: (1, 2),
+        converters: (rest: float, "6": v => v),
+      )
+      let (u-a, i-a) = (u-a, i-a.map(i => i * 1e6))
+      graph(
+        u-a,
+        i-a,
+        xlim: (600, 1600),
+        height: 128pt,
+        xlabel: [$U_"a"$ [V]],
+        ylabel: [$I_"a"$ [µA]],
+      )
+    },
+  ),
+)
 
 
 == Charakterystyki prądowo-napięciowe
@@ -652,16 +657,23 @@ Jak widać nie wygrzany silnik dodawał aż 140 #uAmp do prądu anody. Źródłe
   (x: u-a, y: i-a.map(v => v * 1e6), label: [#sccm-pl(sccm)~sccm])
 }
 
-#graph(
-  none,
-  sccm-list.map(i-a-series),
-  width: 100%,
-  height: 12cm,
-  xlim: (600, 1600),
-  ylim: (0, 300),
-  xlabel: [$"U"_"a"$ [V]],
-  ylabel: [$"I"_"a"$ [µA]],
-  legend-pos: top + right,
+#figure(
+  caption: [
+    Charakterystyki prądowo-napięciowe anody dla różnych przepływów. Stałe:
+
+    $U_"ak" = 100 volt$.
+  ],
+  graph(
+    none,
+    sccm-list.map(i-a-series),
+    width: 10cm,
+    height: 8cm,
+    xlim: (600, 1600),
+    ylim: (0, 350),
+    xlabel: [$U_"a"$ [V]],
+    ylabel: [$I_"a"$ [µA]],
+    legend-pos: top + right,
+  ),
 )
 
 #pagebreak()
@@ -691,8 +703,7 @@ Ciąg \[N\] to iloczyn masy wyrzucanej na sekunde \[kg/s\] i jej prędkości \[m
 Ponieważ znaczna większość jonów ma jeden brakujący elektron, niesie sobą ładunek $Q = 1 e$ (#num(elementaryCharge) C). Prąd to z definicji "ilość ładunku w czasie" - dzieląc więc mierzony prąd przez ładunek jednego jonu, otrzymamy ich ilość w ciągu jednej sekundy:
 
 $
-I = Q/t quad => quad I / Q = 1/t \
-
+  I = Q/t quad => quad I / Q = 1/t \
 $
 
 Teraz wystarczy przemnożyć ich ilość razy masę. Masa jednej cząsteczki to:
@@ -706,7 +717,7 @@ Gdzie:
 
 Przykładowo masa atomowa azotu to 14 unitów, i zazwyczaj występuje on w postaci dwóch atomów ($"N"_2^+$):
 
-$ m_N_2^+ =  2 * 14 * #num(atomicMassKg) kg = #num(2 * 14 * atomicMassKg) kg $
+$ m_N_2^+ = 2 * 14 * #num(atomicMassKg) kg = #num(2 * 14 * atomicMassKg) kg $
 
 Łącząc te dwie otrzymujemy funkcje na ilość wyrzucanej masy w czasie:
 
@@ -738,21 +749,21 @@ Zwiększając napięcie na sondzie zaobserwujemy coraz mniejszy przepływ prądu
 Przypominając wzór na ciąg: $T = m/t * v$ - potrzeba przemnożyć dwa poprzednie wzory. Gdyby wszystkie jony były jednakowe:
 
 $
-T = m/t * v quad = quad I/e * m * sqrt(2 e U / m) =\
-= I * sqrt(1/e^2) * sqrt(m^2) * sqrt(2e * U/m) quad = quad I * sqrt(2e * U/m * m^2 * 1/e^2) = \
-= I  sqrt(2 (m U)/e)
+  T = m/t * v quad = quad I/e * m * sqrt(2 e U / m) =\
+  = I * sqrt(1/e^2) * sqrt(m^2) * sqrt(2e * U/m) quad = quad I * sqrt(2e * U/m * m^2 * 1/e^2) = \
+  = I sqrt(2 (m U)/e)
 $
 
 Ponieważ trzeba policzyć indywidualnie ilość jonów o danej prędkości, użyjemy tego wzoru jako całki z pomiarów prądowo-napięciowych:
 
-$ T = integral (d I)/(d U) sqrt((2 m U)/e) d U approx sum_k Delta I_k sqrt(frac(2 m U_k, e))  $
+$ T = integral (d I)/(d U) sqrt((2 m U)/e) d U approx sum_k Delta I_k sqrt(frac(2 m U_k, e)) $
 
 
 === Pomiary
 
 Pomiar ciągu wykonałem w warunkach, w których silnik pracował jak dotąd z największą mocą - napięcie anody 1000 V, anty-katody -90 V, oraz duży przepływ 0,842 sccm.
 
-#let a = ciag-analiza(pomiary-ciagu.find((p) => p.plik == "azot2.5e-4"))
+#let a = ciag-analiza(pomiary-ciagu.find(p => p.plik == "azot2.5e-4"))
 
 Na wykresie prądowo-napięciowym widać, jak prąd rośnie najbardziej w okolicach 300 V, i zaczyna się stabilizować po 500 V:
 
@@ -762,7 +773,7 @@ Po przeliczeniu każdego z punków pomiarowych na prędkość jonów i otrzymywa
 
 #ciag-wykres-gestosci(a, width: 12cm, height: 6cm)
 
-Korzystając z pełnego wzoru, ciąg silnika to #underline($T = #calc.round(a.ciag * 1e6, digits: 3) uN $). Moc silnika wynosiła w tym przypadku $P = #a.m.u-a "V" * #calc.round(a.i-a * 1e6, digits: 0) uAmp = #calc.round(a.moc * 1e3) "mW" $, a więc sprawność silnika to #underline($eta = T/P = #calc.round((a.ciag * 1e6) / a.moc, digits: 3) uN/W$).
+Korzystając z pełnego wzoru, ciąg silnika to #underline($T = #calc.round(a.ciag * 1e6, digits: 3) uN$). Moc silnika wynosiła w tym przypadku $P = #a.m.u-a "V" * #calc.round(a.i-a * 1e6, digits: 0) uAmp = #calc.round(a.moc * 1e3) "mW"$, a więc sprawność silnika to #underline($eta = T/P = #calc.round((a.ciag * 1e6) / a.moc, digits: 3) uN/W$).
 
 
 == Wnioski z pomiarów
