@@ -323,8 +323,8 @@ Jako pierwszy etap projektowania obudowy, zamodelowałem tą właśnie płytkę,
 
 #grid(
   columns: (40%, 60%),
-  rys("images/3d-enc/pic-pcb.jpg", [Złącze komory próżniowej.], height: 7cm),
-  rys("images/3d-enc/pcb-angle.png", [Model płytki PCB.], height: 7cm),
+  rys("images/3d-enc/pic-pcb.jpg", [Złącze komory próżniowej.], height: 6cm),
+  rys("images/3d-enc/pcb-angle.png", [Model płytki PCB.], height: 6cm),
 )
 
 Pierwszy element jest złączem do otworu na gaz, oraz otacza listwę damskich goldpinów, dzięki czemu całość jest stabilna mechanicznie.
@@ -332,10 +332,9 @@ Pierwszy element jest złączem do otworu na gaz, oraz otacza listwę damskich g
 #figure(caption: "Pierwszy element obudowy - połączenie z płytką PCB.", grid(
   // columns: 3,
   columns: 2,
-  image("images/3d-enc/goldpin_hs-angle.png"),
+  image("images/3d-enc/goldpin_hs-angle.png", height: 6cm),
   // image("images/3d-enc/goldpin_hs-angle-section.png"),
-
-  image("images/3d-enc/goldpin_hs-side-section.png"),
+  image("images/3d-enc/goldpin_hs-side-section.png", height: 6cm),
 ))
 
 Drugi element zapewnia właściwą strukturę śilnika:
@@ -343,11 +342,12 @@ Drugi element zapewnia właściwą strukturę śilnika:
 - kanał przekierowujący gaz między anode a anty-katode
 - miejsce na magnes
 
-#figure(caption: [Obudowa silnika w różnych perspektywach i przekroju.], {
+#figure(caption: [Obudowa silnika od tylnej strony i w przekroju.], {
   grid(
     columns: 2,
-    image("images/3d-enc/si_hs-angle-back.png"), image("images/3d-enc/si_hs-angle.png"),
-    image("images/3d-enc/si_hs-side.png"),
+    image("images/3d-enc/si_hs-angle-back.png"),
+    // image("images/3d-enc/si_hs-angle.png"),
+    // image("images/3d-enc/si_hs-side.png"),
     // image("images/3d-enc/si_hs-side-section.png"),
     image("images/3d-enc/si_hs-angle-section.png"),
   )
@@ -355,11 +355,11 @@ Drugi element zapewnia właściwą strukturę śilnika:
 
 Ostatnim elementem obudowy jest zatyczka, którą nakłada się na otwartą część obudowy - zapobiega wydostawaniu się gazu bokiem.
 
-#rys("images/3d-enc/all-angle.png", "Wszystkie elementy obudowy razem.", height: 9cm),
+#rys("images/3d-enc/all-angle.png", "Wszystkie elementy obudowy razem.", width: 9cm),
 
-Zaprojektowaną obudowę wydrukowałem na drukarce żywicznej Asiga. Posiada ona bardzo dużą precyzję, dzięki czemu elementy elementy idealnie do siebie pasowały - jest to szczególnie ważne w miejscach łączeń, przez które będzie przepływał gaz.
+Zaprojektowaną obudowę wydrukowałem na drukarce żywicznej Asiga. Posiada ona bardzo dużą precyzję, dzięki czemu wszystkie elementy idealnie do siebie pasowały - jest to szczególnie ważne w miejscach łączeń, przez które będzie przepływał gaz.
 
-> myśałem żeby pisać o tym, że gaz sie nie wydostaje z porów (jak w FDM), ale troche mi sie nie chciało?
+Drugim powodem wykorzystania drukarki żywicznej jest fakt, że w wydruku nie będzie gromadzić i wydostawać się powietrze i wilogoć - tak dzieje się z wydrukami FDM przez ich porowate warstwy.
 
 #figure(
   grid(
@@ -460,17 +460,7 @@ Zaprojektowałem więc "nakładkę" na pokrętło z silnikiem krokowym, sterowan
 
 Analogicznie jak w przypadku obudowy silnika, w pierwszej kolejności zamodelowałem sam zawór, a następnie reszte części dookoła niego.
 
-#grid(
-  columns: 2,
-  rys("images/kretacz/krecidlo.png", [Model zaworu.]),
-  rys("images/kretacz/nad-krecidlo.png", [Nakładka na pokrętło z łącznikiem do silnika krokowego.]),
-
-  rys(
-    "images/kretacz/trzymak-dol.png",
-    [Dolna część uchwytu łączącego silnik krokowy z zaworem. Górna jest odbiciem lustrzanym.],
-  ),
-  rys("images/kretacz/all.png", [Całość nakładki.]),
-)
+#rys("images/kretacz/all.png", [Model nakładki utrzymującej silnik krokowy na zaworze.], width: 10cm),
 
 > tu tak samo z dupy zdanie jak z obudową. może też w jakimś ogólnikowym rozdziale o "używanych narzędziach" będzie to?
 
