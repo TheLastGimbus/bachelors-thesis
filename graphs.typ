@@ -238,6 +238,7 @@
 
     let color = d.at("color", default: series-colors.at(calc.rem(i, series-colors.len())))
     let mark = d.at("mark", default: series-marks.at(calc.rem(i, series-marks.len())))
+    let mark-size = d.at("mark-size", default: 4pt)
 
     lq.plot(
       sx,
@@ -245,7 +246,7 @@
       color: color,
       label: d.at("label", default: none),
       mark: if mode == "line" { none } else { mark },
-      mark-size: 4pt,
+      mark-size: mark-size,
       // stroke: none wyłącza linię łączącą punkty
       stroke: if mode == "points" { none } else { 0.7pt + color },
     )

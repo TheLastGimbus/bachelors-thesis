@@ -829,12 +829,13 @@ Korzystając z pełnego wzoru, ciąg silnika to #underline($T = #calc.round(a.ci
 Ostatnim pytaniem jest, gdzie na tle innych napędów plasują się zmierzone parametry. @wykres-rodziny pokazuje ciąg w funkcji mocy elektrycznej dla dobrze udokumentowanych przedstawicieli czterech głównych rodzin napędów elektrycznych (GIT z jonizacją wyładowaniem DC, silniki Halla, elektrospraye i FEEP-y oraz GIT-y z jonizacją RF); punkty danych wraz ze źródłami zestawia @tab-rodziny. Obie osie są logarytmiczne, a każda rodzina tworzy charakterystyczne pasmo rozciągnięte wzdłuż przekątnej: silniki Halla i duże GIT-y zajmują rejon od setek watów do kilowatów i od kilkunastu do kilkuset mN, elektrospraye i FEEP-y schodzą do mikro-Newtonów przy pojedynczych watach, a silniki jonowe RF wypełniają pasmo od kilkudziesięciu do kilkuset watów.
 
 // Punkty danych: (x: moc [W], y: ciąg [mN]) - źródła w tabeli @tab-rodziny.
+#let bigMark = 6pt
 #let rodziny = (
-  (label: [GIT (DC)], x: (421, 4300), y: (17.2, 166)),
-  (label: [Silniki Halla], x: (350, 700, 1350, 5000), y: (20, 40, 80, 300)),
-  (label: [Elektrospray/FEEP], x: (1, 1.5), y: (0.008, 0.074)),
-  (label: [GIT RF], x: (55, 459), y: (0.8, 15)),
-  (label: [Niniejsza praca], x: (0.851,), y: (0.001286,)),
+  (label: [GIT (DC)], x: (421, 4300), y: (17.2, 166), mark-size: bigMark),
+  (label: [Silniki Halla], x: (350, 700, 1350, 5000), y: (20, 40, 80, 300), mark-size: bigMark),
+  (label: [Elektrospray/FEEP], x: (1, 1.5), y: (0.008, 0.074), mark-size: bigMark),
+  (label: [GIT RF], x: (55, 459), y: (0.8, 15), mark-size: bigMark),
+  (label: [Niniejsza praca], x: (0.851,), y: (0.001286,), mark: "s4", mark-size: 10pt),
 )
 
 #figure(
