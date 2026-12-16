@@ -152,10 +152,17 @@ Znaczna większość misji nanosatelit jest na niskiej orbicie ziemskiej, ale za
 #rys("images/marco.jpg", [Satelita Mars Cube One.], width: 10cm)
 
 
-== Przegląd literatury
+== Technologie silników
 
-=== Silniki chemiczne
-  - ich sie nie stosuje bo bardzo wolno z nich wylatuje gaz (2000 km/h to nic w skali kosmiznej)
+Silniki stosownane w nano-satelitach można podzielić na dwie główne kategorie: chemiczne i elektryczne.
+
+=== Chemiczne
+
+Silniki chemiczne to w przyadku nano-satelit głównie te wykorzystujące skompresowany gaz ("_cold gas thrusters_"). Ich konstrukcja jest dzięki temu bardzo prosta - wymagają tylko zbiornika na gaz i zaworu.
+
+Są w stanie zapewnić szeroki zakres ciągu (10 #uN - 3.6 N), jednak mają bardzo mały impuls specyficzny w porównaniu z elektrycznymi (40 - 110 s) @nasaSoa2026.
+
+Przykładem zastosowania jest wspomniana wcześniej satelita Mars Cube One @jpl2018marco.
 
 === Silniki electro-spray
 
