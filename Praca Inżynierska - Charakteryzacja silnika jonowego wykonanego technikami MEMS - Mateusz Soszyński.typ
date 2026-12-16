@@ -92,7 +92,7 @@ Takie decyzje projektantów mogły być powodowane tym, że dotychczasowo nano s
 
 Niska oribta okołoziemska to obszar, w którym wciąż występuje szczątkowa atmosfera. Stawia ona opór na satelitach, i z czasem wytraca ich prędkość, tym samym obniżając orbite i prowadząc do upadku na ziemie.
 
-Zespołowi eksperymentalnej nano satelity Beihangkongshi-1 udało się, za pomocą silnika Halla, wykonać manewr podtrzymywania orbity:
+Zespołowi eksperymentalnej nano satelity Beihangkongshi-1 udało się, za pomocą silnika jonowego, wykonać manewr podtrzymywania orbity:
 
 #rys(
   "images/41586_2021_4015_Fig4_HTML.webp",
@@ -149,31 +149,66 @@ Kontrola nad deorbitacją umożliwiłaby więc planowanie dłuższych misji nano
 
 Znaczna większość misji nanosatelit jest na niskiej orbicie ziemskiej, ale zaczyna się dostrzegać ich potencjał na dalsze odległości - w 2018 roku satelita MarCO #footnote[Mars Cube One - nazwa wprost mówi, że jest to pierwszy _cubesat_ lecący na marsa.] wykonał z sukcesem pierwszą misje nanosatelity na marsie @jpl2018marco. Przy takich odległościach, napęd do korekcji trajektorii jest obowiązkowy.
 
-#rys("images/marco.jpg", [Satelita Mars Cube One.], width: 10cm)
+#rys("images/marco.jpg", [Satelita Mars Cube One @jpl2018marco.], width: 9cm)
 
 
 == Technologie silników
 
-Silniki stosownane w nano-satelitach można podzielić na dwie główne kategorie: chemiczne i elektryczne.
+Na dzień dzisiejszy dysponujemy wieloma rodzajami silników - każdy rodzaj cechuje się typowymi dla siebie parametrami. Najważniejsze z nich to:
+- ciąg - siła, którą silnik może wytwarzać (w niutonach),
+- impuls właściwy - stosunek wytwarzanego ciągu do masy zużywanego paliwa (w sekundach),
+- pobierana moc elektryczna - ile minimalnie/maksymalnie watów pobiera silnik w jednym momencie (w przypadku elektrycznych; w watach).
+
+Dla nano-satelit, najważniejszy z nich trzech jest impuls właściwy - im większy, tym więcej ciągu można wytworzyć z takiej samej ilości gazu, a tym samym zmniejszyć objętość konstrukcji. Pobierana moc również jest ważna, ponieważ nano-satelity typowo dysponują maksymalnie 100 W. Maksymalny ciąg jest drugorzędny, ponieważ silnik może działać przez kilka miesięcy, żeby uzyskać ten sam efekt jak mocnejszy silnik w krótszym czasie.
+
 
 === Chemiczne
 
-Silniki chemiczne to w przyadku nano-satelit głównie te wykorzystujące skompresowany gaz ("_cold gas thrusters_"). Ich konstrukcja jest dzięki temu bardzo prosta - wymagają tylko zbiornika na gaz i zaworu.
+Silniki chemiczne to w przypadku nano-satelit głównie te wykorzystujące skompresowany gaz ("_cold gas thrusters_"). Ich konstrukcja jest dzięki temu bardzo prosta - wymagają tylko zbiornika na gaz i zaworu.
 
-Są w stanie zapewnić szeroki zakres ciągu (10 #uN - 3.6 N), jednak mają bardzo mały impuls specyficzny w porównaniu z elektrycznymi (40 - 110 s) @nasaSoa2026.
+Są w stanie zapewnić szeroki zakres ciągu (10 #uN - 3.6 N), jednak mają bardzo mały impuls właściwy w porównaniu z elektrycznymi (40 - 110 s) @nasaSoa2026.
 
-Przykładem zastosowania jest wspomniana wcześniej satelita Mars Cube One @jpl2018marco.
+Przykładem zastosowania jest wspomniany wcześniej satelita Mars Cube One @jpl2018marco.
 
-=== Silniki electro-spray
+=== Elektryczne
 
-=== Silniki Jonowe
+W silnikach elektrycznych gaz rozpędzany jest energią elektryczną z ogniw słonecznych satelity, a nie energią paliwa. W silniku chemicznym prędkość wyrzutu ogranicza energia zgromadzona w paliwie, a w elektrycznym - jedynie budżet mocy. Dzięki temu impuls właściwy może być wielokrotnie wyższy niż w silnikach chemicznych.
 
-*Hal*
 
-*Radio-frequency*
+*Hall*
+
+// To mi napisał sztuczny, ale troche nie chce pisać o ich sposobie działania kiedy tego tak naprawde nie umiem:
+// Silniki Halla jonizują i przyspieszają gaz bezpośrednio w pierścieniowym kanale wyładowczym: elektrony emitowane z katody są przetrzymywane polem magnetycznym, jonizują przelatujące atomy, a powstałe jony są wyrzucane polem elektrycznym w stronę wylotu @nasaSoa2026.
+
+Silniki Halla osiągają ciąg 0.25 - 55 mN i impuls właściwy 200 - 1920 s @nasaSoa2026. W porównaniu do silników jonowych z siatkami dają większy ciąg przy tej samej mocy, ale kosztem niższego impulsu właściwego @krejci2018ieee.
+
+To najliczniej latający napęd elektryczny w kosmosie - napędza konstelacje Starlink i OneWeb @nasaSoa2026. Na nano-satelitach praktycznie się jednak nie pojawia - najmniejszy silnik Halla, który poleciał (BHT-200), wymagał aż 250 W. Przez swoją zasade działania są też trudne w miniaturyzacji @moskovitz2026lowpower.
+
+#rys("images/hall.jpg", [Przykładowy silnika Halla firmy SETS @hallThrusterSt100.], width: 7cm)
+
+*Electro-spray*
+
+> zrobić slop check
+
+Elektrosprej nie ma komory wyładowczej - pole elektryczne wyciąga jony (albo naładowane krople) prosto z powierzchni ciekłego paliwa, pokrywającego ostre końcówki emitorów @nasaSoa2026. Paliwem jest ciecz jonowa albo ciekły metal (np. ind), więc konstrukcja jest bardzo prosta: nie potrzeba zbiornika pod ciśnieniem ani zaworu, a zasilanie to zaledwie kilka watów @krejci2015siceps. Do tego gaz nie musi być jonizowany w objętości komory, co czyni tę technologię najłatwiejszą do miniaturyzacji @krejci2018ieee.
+
+Osiągają ciąg 20 #uN - 20 #mN i impuls właściwy 225 - 3000 s @nasaSoa2026. Ich słabym punktem jest sam strumień - rozpylane kropelki przewodzą prąd, więc mogą osadzać się na elementach satelity, zanieczyszczając je i powodując zwarcia @nasaSoa2026.
+
+Przykładem zastosowania są MEMS-owe tablice emitorów - S-iEPS na satelitach AeroCube-8 (od 2015) @krejci2015siceps, czy TILE na BeaverCube (2022) @alnaqbi2024review. Pokrewna odmiana na ciekłym metalu ("_FEEP_") jest w ogóle najczęściej latającym napędem elektrycznym w klasie nano-satelitów - 194 systemy firmy Enpulsion poleciały na 79 satelitach @enpulsionHeritage.
+
+#rys("images/electrospray.jpg", [Małe silniki elektrosprej testowane przez badaczy z MIT @electrosprayMitNews.], width: 7cm)
 
 *GIT - Gridded ion thrusters*
 
+> zrobić slop check
+
+Silniki jonowe z siatkami rozdzielają jonizację od przyspieszania: gaz jest najpierw jonizowany w komorze wyładowczej (wyładowaniem elektrycznym albo polem radiowym), a jony są wyciągane z plazmy i rozpędzane przez zestaw siatek pod wysokim napięciem @nasaSoa2026. Potrzebują też neutralizatora - katody, która emituje za wylotem elektrony, żeby wyrzucone jony nie zostawiały ładunku na satelicie @nasaSoa2026.
+
+Osiągają ciąg 0.1 - 20 #mN i jedne z najwyższych impulsów właściwych - 500 - 3000 s @nasaSoa2026, przy poborze mocy rzędu kilkudziesięciu watów @nasaSoa2026. Wadą jest sam mechanizm ekstrakcji: jony odpychają się nawzajem, co ogranicza maksymalny ciąg, a siatki - odległe od siebie o ułamki milimetra - z czasem erodują i potrafią się zwierać @nasaSoa2026.
+
+Przykładem zastosowania jest wspomniany wcześniej Beihangkongshi-1, którego silnik NPT30-I2 był pierwszym elektrycznym napędem zasilanym jodem na orbicie @rafalskyi2021iodine. Dla tej pracy istotna jest jeszcze jedna zaleta: skoro jonizacja i przyspieszanie są rozdzielone, prędkość wyrzutu wynika wprost z napięcia siatek, więc ciąg da się wyliczyć z prostych pomiarów elektrycznych @nasaSoa2026. Silnik będący tematem tej pracy jest silnikiem dokładnie tego typu, wykonanym w technologii MEMS.
+
+#rys("images/git.jpg", [Przykładowy silnik GIT firmy ThrustMe @thrustmeNpt30.], width: 7cm)
 
 // ABIE-X: On-orbit proof-of-concept experiment of air-breathing ion engine
 // Ziomki twierdzą że "Very low Earth orbit" jeszcze nie śmiga bo jest opór powietrza, a oni zrobią silnik co będzie na tym działał
@@ -196,72 +231,72 @@ Przykładem zastosowania jest wspomniana wcześniej satelita Mars Cube One @jpl2
 // https://iopscience.iop.org/article/10.1088/1742-6596/1326/1/012001
 
 
-==== *Jakie technologie napędu wykorzystują, jak często, i czemu takie a nie inne. Jakie są trendy wzrostowo-spadkowe wykorzystania*
-
-- co realnie lata na nanosatach (technologia → liczby):
-  - cold gas - liczbowo dominanta: "Among civilian applications, cold gas propulsion prevails over other chemical options" @shumeiko2026trends (s. 26, Fig. 20); MarCO (R236fa, 8 × 25 mN) @alnaqbi2024review (s. 11); MEMS: NanoProp 3U (butan; TW-1 2015, GOMX-4B 2018) @hsu2023compendium (s. 83-84)
-  - FEEP - najliczniejsza EP klasy nanosatelitarnej: 194 systemy Enpulsion (185 NANO + 2 MICRO R3 + 7 NANO AR3) na 79 satelitach od 2018 @enpulsionHeritage (abstrakt AIAA SciTech 2024)
-  - FEEP-MEMS na 1U: NanoFEEP (Ga, \<40 µN, \<3 W, 0,16 kg) @nasaSoa2026 (tab. 4-8)
-  - elektrospray MEMS: S-iEPS (MIT) - AeroCube-8A&B (2015); TILE (Accion) - BeaverCube (2022) @alnaqbi2024review (s. 29-30)
-  - jodowy GIT: NPT30-I2 - "As of July 2023, ThrustMe reported more than 100 systems on order" @nasaSoa2026 (s. 89); wg producenta 242 systemy wyniesione na >100 satelitów (2026) @thrustme2026hundred
-  - jod jako cold gas: I2T5 (0,2 mN) - pierwszy jodowy system w kosmosie (Xiaoxiang 1-08, 2019) @nasaSoa2026 (s. 22)
-  - PPT/VAT - dopiero wchodzi: DUPLEX (6U) dostarczony na ISS (IX 2025) @nasaSoa2026 (s. 27); w ocenie integracji smallsat: PPT 4/13 pkt, VAT "receiving zero points" @shumeiko2026trends (tab. 13, s. 33)
-  - Hall - na \<10 kg praktycznie nie lata: BHT-200 (13 mN, 250 W) - loty na mikrosatelitach (TacSat-2, FalconSat-5/6); mini-Hall 20 W (Aliena MUSIC-SI) dopiero status "engineering to flight" @nasaSoa2026 (tab. 4-10)
-  - chemiczne green: EPSS (ADN) - pierwszy chemiczny napęd na CubeSacie (LituanicaSAT-2, 2017) @hsu2023compendium (s. 131); woda + elektroliza: HYDROS-C (PTD-1, 2021) @alnaqbi2024review (s. 21-22)
-- czemu takie a nie inne:
-  - moc: nano-satelita 1-10 kg ma ~100 W na busa, CubeSat ~2 kg "few to tens of W" @hsu2023compendium (tab. 1, s. 4); przy EP \<75 mN/kW nawet 500 W daje tylko 38 mN @nasaSoa2026 (s. 65: "electric propulsion generally provides thrust-to-power levels below 75 mN/kW")
-  - → na napęd realnie zostaje kilka-kilkanaście W → FEEP/elektrospray (µN-sub-mN) albo cold gas; Hall (250 W+) odpada
-  - objętość i masa: "The miniaturization of propulsion technologies is challenging due to the limited volume available and limited power budget for propulsion systems in small satellites." @alnaqbi2024review (s. 2)
-  - przepisy wynoszenia: CDS - "Propulsion systems shall have at least 3 inhibits to activation" + zgodność z AFSPCMAN 91-710 @cdsRev14 (pkt 2.1.3-2.1.6, s. 10); hydrazyna toksyczna (SCAPE) → wysokie koszty integracji @nasaSoa2026
-  - paliwo: ksenon drogi i rzadki + presjonizowane zbiorniki vs jod stały niepresjonizowany: "propellant that can be stored unpressurized will help simplify satellite design and propulsion system integration and reduce the market demand for xenon" @rafalskyi2021iodine; ITAR-free @thrustmeNpt30
-- trendy:
-  - liczba systemów: 115 (2019) → 336 (2023) @hsu2023compendium (s. 15); elektryczne 155 vs chemiczne 167, ale TRL ≥ 7 ma ~37% chemicznych vs ~16% elektrycznych @hsu2023compendium (s. 9)
-  - EP dominuje w lotnych misjach smallsat: "predominance of electric propulsion technology, especially electrospray propulsion, accounting for 82% out of the 305 missions analyzed" @shumeiko2026trends (s. 25, Fig. 19) [zdanie wieloznaczne - przy pisaniu prozy sprawdzić Fig. 19]
-  - jod ↑ kosztem ksenonu: "the storage density of I2 is three times higher compared to xenon" @mazouffre2016ep (s. 22); popyt na ksenon może wyprzedzić podaż w ~10 lat @rafalskyi2021iodine
-  - FEEP i metalowe PPT ↑: "FEEPs and Metal PPTs are emerging, as they offer integration simplicity (no moving parts and solid propellant storage)" @hsu2023compendium (s. 16)
-  - MEMS/tablice emitorów ↑ @shumeiko2026trends (s. 12); green propellants i woda ↑ @hsu2023compendium (s. 17)
-  - na horyzoncie: ABEP dla VLEO - ABIE-X (proof-of-concept on-orbit) @yamamoto2026abiex
-
-// Tu koniec punktów, reszta notatek jest stara
-
-==== Dalsze notatki od Sztucznego
-
-// SZKIC - notatki, docelowo przerobić na pełną prozę.
-// Układ: potrzeba -> stan ogólny -> co lata -> kierunki -> wyzwania -> puenta.
-
-*Zakresy parametrów urządzeń dla smallsatów (NASA SOTA 2026):* @nasaSoa2026
-- cold gas: 10 µN - 3.6 N, I~sp~ 40-110 s
-- elektrotermiczne: 0.1 mN - 1 N, I~sp~ 20-350 s
-- elektrospray: 20 µN - 20 mN, I~sp~ 225-3000 s
-- silnik jonowy z siatkami (GIT): 0.1-20 mN, I~sp~ 500-3000 s
-- Hall: 0.25-55 mN, I~sp~ 200-1920 s
-- PPT/VAT: 4-500 µN, I~sp~ 87-3200 s
-
-*Co realnie lata (technologie + przykłady):*
-- cold gas - dominanta liczbowo; MarCO (2018): pierwsze międzyplanetarne napędzane CubeSaty, VACCO MiPS (mikrotechnologia ChEMS™), R236fa, 8 × 25 mN, 755 N·s, ΔV 40 m/s @vaccoMarco @hsu2023compendium (s. 110) @nasaSoa2026
-- jod jako zimny gaz: ThrustMe I2T5 (sublimacyjny) - pierwszy jod w kosmosie (Xiaoxiang 1-08, 2019; potem NAPA-2, Spire L3C, Robusta-3A) @nasaSoa2026
-- FEEP: Enpulsion Nano (IFM Nano, ind) - pierwszy lot 2018 (Flock 3P, \~220 µN); łącznie 185 syst. NANO (+9 innych) na 79 satelitach od 2018 - najbardziej rozpowszechniony EP klasy nanosatelitarnej @nasaSoa2026 @enpulsionHeritage
-- MEMS-FEEP: NanoFEEP (TU Dresden / Morpheus Space; głowica Ø13 × 21 mm, \< 6 g, gal) na UWE-4 - pierwsza EP na 1U; lecz 3 z 4 głowic anomalie, m.in. impingement strumienia na antenę @bock2018nanofeep @kramer2020uwe4 @nasaSoa2026
-- elektrospray: MIT iEPS / Accion TILE - tablice emitorów typu MEMS (loty: AeroCube-8A&B 2015, BeaverCube/TILE-2 2022 @alnaqbi2024review s. 29-30); impulsy \< 10 µN·s; precyzję dowiódł Busek CMNT na LISA Pathfinder @hsu2023compendium @nasaSoa2026
-- GIT na jodzie: ThrustMe NPT30-I2 (RF, 1U/1.5U, do \~5.5 kN·s w 1U) - pierwsza elektryczna EP na jodzie (Beihangkongshi-1, 2020/21, zmiana wysokości \~700 m, publikacja w Nature); > 100 szt. w zamówieniach @rafalskyi2021iodine @thrustmeNpt30 @nasaSoa2026
-- GIT: Busek BIT-3 (RF, jod stały) jako napęd główny Lunar IceCube i LunaH-Map (6U, Artemis I); LunaH-Map unieruchomił zablokowany zawór zbiornika - przykład ryzyka kwalifikacji @nasaSoa2026
-- Hall: na klasie \< 10 kg praktycznie nie lata (Busek BHT-200, 250 W - loty na mikrosatelitach TacSat-2, FalconSat-5/6; planowany jodowy Hall na 12U NASA iSat anulowany) @nasaSoa2026 (tab. 4-10) @hsu2023compendium
-- chemiczne miniaturyzowane: EPSS na ADN (NanoAvionics, LituanicaSAT-2; uwaga: LMP-103S to preparat ECAPS HPGP - latał na ArgoMoon), hybrydowy MiPS na ArgoMoon (Artemis I), elektroliza wody HYDROS-C (NASA PTD-1) - wysoki TRL, lecz toksyczność i masa zbiorników/przelotowych @nasaSoa2026 (s. 71, 73)
-
-*Kierunki badawcze (najbliżej tematu pracy):*
-- mikrofabrykacja/MEMS jako droga do "scalania" napędu: tablice elektrospray, NanoFEEP (Si), ChEMS - brak ruchomych części, produkcja seryjna, paliwo stałe w strukturze @levchenko2018micropropulsion @alnaqbi2024review
-- nanomateriały: emitory polowe (CNT itp.), poprawa wydajności i trwałości mikroźródeł jonów @levchenko2018nanomaterials
-- jod zamiast ksenonu: gęstość magazynowania \~3× większa, stały przy niskiej pr. pary; otwarte pytania: silny utleniacz, kompatybilność materiałowa, trwałość długoterminowa @nasaSoa2026 @rafalskyi2021iodine
-- ABEP do VLEO: pobieranie gazu atmosferycznego jako paliwa; ABIE-X (2026) - pierwsze on-orbit proof-of-concept @yamamoto2026abiex; Kreios Space + NanoAvionics (2026) - plan pierwszej orbitalnej demonstracji ABEP @kreios2026abep; przegląd mechanizmów @duppada2026abep
-- bezpaliwowe (propellantless): żagle, drag sails, plasma brake - tanie deorbitacje, ale bez kontroli trajektorii @nasaSoa2026
-
-*Wyzwania (luka, którą adresuje ta praca):*
-- moc: siła EP przy \< 75 mN/kW → sub-mN przy mocy nanosatelity; misje wymagają długich okien pracy @nasaSoa2026
-- pomiar: siły rzędu µN wymagają mikrowag i głębokiej próżni - charakteryzacja mikro-napędów to wąskie gardło @hsu2023compendium
-- trwałość: kondensacja metalu (In/Ga) na elektrodach, jod jako utleniacz, degradacja emitorów; mało długich testów życia @nasaSoa2026
-- integracja: impingement strumienia na panele/payload (przypadek UWE-4) - potrzeba dobrej charakterystyki plazmy @kramer2020uwe4 @nasaSoa2026
-- kwalifikacja: brak standardów TRL/kwalifikacji dedykowanych mikro-napędom @hsu2023compendium @nasaSoa2026
-- puenta: FEEP i GIT na jodzie przeszły z pokazów do operacyjnej fazy; silniki jonowe w technologii MEMS z siatkami dopiero wchodzą - stąd potrzeba charakterystyki prototypu (ta praca)
+// ==== *Jakie technologie napędu wykorzystują, jak często, i czemu takie a nie inne. Jakie są trendy wzrostowo-spadkowe wykorzystania*
+//
+// - co realnie lata na nanosatach (technologia → liczby):
+//   - cold gas - liczbowo dominanta: "Among civilian applications, cold gas propulsion prevails over other chemical options" @shumeiko2026trends (s. 26, Fig. 20); MarCO (R236fa, 8 × 25 mN) @alnaqbi2024review (s. 11); MEMS: NanoProp 3U (butan; TW-1 2015, GOMX-4B 2018) @hsu2023compendium (s. 83-84)
+//   - FEEP - najliczniejsza EP klasy nanosatelitarnej: 194 systemy Enpulsion (185 NANO + 2 MICRO R3 + 7 NANO AR3) na 79 satelitach od 2018 @enpulsionHeritage (abstrakt AIAA SciTech 2024)
+//   - FEEP-MEMS na 1U: NanoFEEP (Ga, \<40 µN, \<3 W, 0,16 kg) @nasaSoa2026 (tab. 4-8)
+//   - elektrospray MEMS: S-iEPS (MIT) - AeroCube-8A&B (2015); TILE (Accion) - BeaverCube (2022) @alnaqbi2024review (s. 29-30)
+//   - jodowy GIT: NPT30-I2 - "As of July 2023, ThrustMe reported more than 100 systems on order" @nasaSoa2026 (s. 89); wg producenta 242 systemy wyniesione na >100 satelitów (2026) @thrustme2026hundred
+//   - jod jako cold gas: I2T5 (0,2 mN) - pierwszy jodowy system w kosmosie (Xiaoxiang 1-08, 2019) @nasaSoa2026 (s. 22)
+//   - PPT/VAT - dopiero wchodzi: DUPLEX (6U) dostarczony na ISS (IX 2025) @nasaSoa2026 (s. 27); w ocenie integracji smallsat: PPT 4/13 pkt, VAT "receiving zero points" @shumeiko2026trends (tab. 13, s. 33)
+//   - Hall - na \<10 kg praktycznie nie lata: BHT-200 (13 mN, 250 W) - loty na mikrosatelitach (TacSat-2, FalconSat-5/6); mini-Hall 20 W (Aliena MUSIC-SI) dopiero status "engineering to flight" @nasaSoa2026 (tab. 4-10)
+//   - chemiczne green: EPSS (ADN) - pierwszy chemiczny napęd na CubeSacie (LituanicaSAT-2, 2017) @hsu2023compendium (s. 131); woda + elektroliza: HYDROS-C (PTD-1, 2021) @alnaqbi2024review (s. 21-22)
+// - czemu takie a nie inne:
+//   - moc: nano-satelita 1-10 kg ma ~100 W na busa, CubeSat ~2 kg "few to tens of W" @hsu2023compendium (tab. 1, s. 4); przy EP \<75 mN/kW nawet 500 W daje tylko 38 mN @nasaSoa2026 (s. 65: "electric propulsion generally provides thrust-to-power levels below 75 mN/kW")
+//   - → na napęd realnie zostaje kilka-kilkanaście W → FEEP/elektrospray (µN-sub-mN) albo cold gas; Hall (250 W+) odpada
+//   - objętość i masa: "The miniaturization of propulsion technologies is challenging due to the limited volume available and limited power budget for propulsion systems in small satellites." @alnaqbi2024review (s. 2)
+//   - przepisy wynoszenia: CDS - "Propulsion systems shall have at least 3 inhibits to activation" + zgodność z AFSPCMAN 91-710 @cdsRev14 (pkt 2.1.3-2.1.6, s. 10); hydrazyna toksyczna (SCAPE) → wysokie koszty integracji @nasaSoa2026
+//   - paliwo: ksenon drogi i rzadki + presjonizowane zbiorniki vs jod stały niepresjonizowany: "propellant that can be stored unpressurized will help simplify satellite design and propulsion system integration and reduce the market demand for xenon" @rafalskyi2021iodine; ITAR-free @thrustmeNpt30
+// - trendy:
+//   - liczba systemów: 115 (2019) → 336 (2023) @hsu2023compendium (s. 15); elektryczne 155 vs chemiczne 167, ale TRL ≥ 7 ma ~37% chemicznych vs ~16% elektrycznych @hsu2023compendium (s. 9)
+//   - EP dominuje w lotnych misjach smallsat: "predominance of electric propulsion technology, especially electrospray propulsion, accounting for 82% out of the 305 missions analyzed" @shumeiko2026trends (s. 25, Fig. 19) [zdanie wieloznaczne - przy pisaniu prozy sprawdzić Fig. 19]
+//   - jod ↑ kosztem ksenonu: "the storage density of I2 is three times higher compared to xenon" @mazouffre2016ep (s. 22); popyt na ksenon może wyprzedzić podaż w ~10 lat @rafalskyi2021iodine
+//   - FEEP i metalowe PPT ↑: "FEEPs and Metal PPTs are emerging, as they offer integration simplicity (no moving parts and solid propellant storage)" @hsu2023compendium (s. 16)
+//   - MEMS/tablice emitorów ↑ @shumeiko2026trends (s. 12); green propellants i woda ↑ @hsu2023compendium (s. 17)
+//   - na horyzoncie: ABEP dla VLEO - ABIE-X (proof-of-concept on-orbit) @yamamoto2026abiex
+//
+// // Tu koniec punktów, reszta notatek jest stara
+//
+// ==== Dalsze notatki od Sztucznego
+//
+// // SZKIC - notatki, docelowo przerobić na pełną prozę.
+// // Układ: potrzeba -> stan ogólny -> co lata -> kierunki -> wyzwania -> puenta.
+//
+// *Zakresy parametrów urządzeń dla smallsatów (NASA SOTA 2026):* @nasaSoa2026
+// - cold gas: 10 µN - 3.6 N, I~sp~ 40-110 s
+// - elektrotermiczne: 0.1 mN - 1 N, I~sp~ 20-350 s
+// - elektrospray: 20 µN - 20 mN, I~sp~ 225-3000 s
+// - silnik jonowy z siatkami (GIT): 0.1-20 mN, I~sp~ 500-3000 s
+// - Hall: 0.25-55 mN, I~sp~ 200-1920 s
+// - PPT/VAT: 4-500 µN, I~sp~ 87-3200 s
+//
+// *Co realnie lata (technologie + przykłady):*
+// - cold gas - dominanta liczbowo; MarCO (2018): pierwsze międzyplanetarne napędzane CubeSaty, VACCO MiPS (mikrotechnologia ChEMS™), R236fa, 8 × 25 mN, 755 N·s, ΔV 40 m/s @vaccoMarco @hsu2023compendium (s. 110) @nasaSoa2026
+// - jod jako zimny gaz: ThrustMe I2T5 (sublimacyjny) - pierwszy jod w kosmosie (Xiaoxiang 1-08, 2019; potem NAPA-2, Spire L3C, Robusta-3A) @nasaSoa2026
+// - FEEP: Enpulsion Nano (IFM Nano, ind) - pierwszy lot 2018 (Flock 3P, \~220 µN); łącznie 185 syst. NANO (+9 innych) na 79 satelitach od 2018 - najbardziej rozpowszechniony EP klasy nanosatelitarnej @nasaSoa2026 @enpulsionHeritage
+// - MEMS-FEEP: NanoFEEP (TU Dresden / Morpheus Space; głowica Ø13 × 21 mm, \< 6 g, gal) na UWE-4 - pierwsza EP na 1U; lecz 3 z 4 głowic anomalie, m.in. impingement strumienia na antenę @bock2018nanofeep @kramer2020uwe4 @nasaSoa2026
+// - elektrospray: MIT iEPS / Accion TILE - tablice emitorów typu MEMS (loty: AeroCube-8A&B 2015, BeaverCube/TILE-2 2022 @alnaqbi2024review s. 29-30); impulsy \< 10 µN·s; precyzję dowiódł Busek CMNT na LISA Pathfinder @hsu2023compendium @nasaSoa2026
+// - GIT na jodzie: ThrustMe NPT30-I2 (RF, 1U/1.5U, do \~5.5 kN·s w 1U) - pierwsza elektryczna EP na jodzie (Beihangkongshi-1, 2020/21, zmiana wysokości \~700 m, publikacja w Nature); > 100 szt. w zamówieniach @rafalskyi2021iodine @thrustmeNpt30 @nasaSoa2026
+// - GIT: Busek BIT-3 (RF, jod stały) jako napęd główny Lunar IceCube i LunaH-Map (6U, Artemis I); LunaH-Map unieruchomił zablokowany zawór zbiornika - przykład ryzyka kwalifikacji @nasaSoa2026
+// - Hall: na klasie \< 10 kg praktycznie nie lata (Busek BHT-200, 250 W - loty na mikrosatelitach TacSat-2, FalconSat-5/6; planowany jodowy Hall na 12U NASA iSat anulowany) @nasaSoa2026 (tab. 4-10) @hsu2023compendium
+// - chemiczne miniaturyzowane: EPSS na ADN (NanoAvionics, LituanicaSAT-2; uwaga: LMP-103S to preparat ECAPS HPGP - latał na ArgoMoon), hybrydowy MiPS na ArgoMoon (Artemis I), elektroliza wody HYDROS-C (NASA PTD-1) - wysoki TRL, lecz toksyczność i masa zbiorników/przelotowych @nasaSoa2026 (s. 71, 73)
+//
+// *Kierunki badawcze (najbliżej tematu pracy):*
+// - mikrofabrykacja/MEMS jako droga do "scalania" napędu: tablice elektrospray, NanoFEEP (Si), ChEMS - brak ruchomych części, produkcja seryjna, paliwo stałe w strukturze @levchenko2018micropropulsion @alnaqbi2024review
+// - nanomateriały: emitory polowe (CNT itp.), poprawa wydajności i trwałości mikroźródeł jonów @levchenko2018nanomaterials
+// - jod zamiast ksenonu: gęstość magazynowania \~3× większa, stały przy niskiej pr. pary; otwarte pytania: silny utleniacz, kompatybilność materiałowa, trwałość długoterminowa @nasaSoa2026 @rafalskyi2021iodine
+// - ABEP do VLEO: pobieranie gazu atmosferycznego jako paliwa; ABIE-X (2026) - pierwsze on-orbit proof-of-concept @yamamoto2026abiex; Kreios Space + NanoAvionics (2026) - plan pierwszej orbitalnej demonstracji ABEP @kreios2026abep; przegląd mechanizmów @duppada2026abep
+// - bezpaliwowe (propellantless): żagle, drag sails, plasma brake - tanie deorbitacje, ale bez kontroli trajektorii @nasaSoa2026
+//
+// *Wyzwania (luka, którą adresuje ta praca):*
+// - moc: siła EP przy \< 75 mN/kW → sub-mN przy mocy nanosatelity; misje wymagają długich okien pracy @nasaSoa2026
+// - pomiar: siły rzędu µN wymagają mikrowag i głębokiej próżni - charakteryzacja mikro-napędów to wąskie gardło @hsu2023compendium
+// - trwałość: kondensacja metalu (In/Ga) na elektrodach, jod jako utleniacz, degradacja emitorów; mało długich testów życia @nasaSoa2026
+// - integracja: impingement strumienia na panele/payload (przypadek UWE-4) - potrzeba dobrej charakterystyki plazmy @kramer2020uwe4 @nasaSoa2026
+// - kwalifikacja: brak standardów TRL/kwalifikacji dedykowanych mikro-napędom @hsu2023compendium @nasaSoa2026
+// - puenta: FEEP i GIT na jodzie przeszły z pokazów do operacyjnej fazy; silniki jonowe w technologii MEMS z siatkami dopiero wchodzą - stąd potrzeba charakterystyki prototypu (ta praca)
 
 
 === Badane rozwiązanie ?
