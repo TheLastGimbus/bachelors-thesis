@@ -824,4 +824,66 @@ Korzystając z pełnego wzoru, ciąg silnika to #underline($T = #calc.round(a.ci
 
 = Wnioski ogólne i podsumowanie
 
+> slop check całego tego rozdziału
+
+Ostatnim pytaniem jest, gdzie na tle innych napędów plasują się zmierzone parametry. @wykres-rodziny pokazuje ciąg w funkcji mocy elektrycznej dla dobrze udokumentowanych przedstawicieli czterech głównych rodzin napędów elektrycznych (GIT z jonizacją wyładowaniem DC, silniki Halla, elektrospraye i FEEP-y oraz GIT-y z jonizacją RF); punkty danych wraz ze źródłami zestawia @tab-rodziny. Obie osie są logarytmiczne, a każda rodzina tworzy charakterystyczne pasmo rozciągnięte wzdłuż przekątnej: silniki Halla i duże GIT-y zajmują rejon od setek watów do kilowatów i od kilkunastu do kilkuset mN, elektrospraye i FEEP-y schodzą do mikro-Newtonów przy pojedynczych watach, a silniki jonowe RF wypełniają pasmo od kilkudziesięciu do kilkuset watów.
+
+// Punkty danych: (x: moc [W], y: ciąg [mN]) - źródła w tabeli @tab-rodziny.
+#let rodziny = (
+  (label: [GIT (DC)], x: (421, 4300), y: (17.2, 166)),
+  (label: [Silniki Halla], x: (350, 700, 1350, 5000), y: (20, 40, 80, 300)),
+  (label: [Elektrospray/FEEP], x: (1, 1.5), y: (0.008, 0.074)),
+  (label: [GIT RF], x: (55, 459), y: (0.8, 15)),
+  (label: [Niniejsza praca], x: (0.851,), y: (0.001286,)),
+)
+
+#figure(
+  caption: [
+    Ciąg w funkcji mocy elektrycznej dla przedstawicieli głównych rodzin napędów elektrycznych
+    (punkty danych i źródła: @tab-rodziny) oraz zmierzony punkt pracy silnika
+    z niniejszej pracy (pomarańczowy krzyżyk). Obie osie logarytmiczne.
+  ],
+  graph(
+    none,
+    rodziny,
+    xscale: "log",
+    yscale: "log",
+    xlim: (0.1, 10000),
+    ylim: (0.0001, 1000),
+    xlabel: [Moc elektryczna [W]],
+    ylabel: [Ciąg [mN]],
+    legend-pos: top + left,
+    width: 12cm,
+    height: 9cm,
+  ),
+) <wykres-rodziny>
+
+#figure(
+  caption: [
+    Punkty danych z wykresu @wykres-rodziny wraz ze źródłami. Podane wartości to punkty
+    nominalne przy mocy wejściowej silnika podanej w źródle, a nie pełne mapy
+    przepustowości. S-iEPS to moduł ośmiu emiterów wraz z układem zasilania.
+  ],
+  table(
+    columns: 5,
+    align: (left, left, right, right, left),
+    inset: 4pt,
+    stroke: 0.5pt,
+    [*Silnik*], [*Rodzina*], [*Moc*], [*Ciąg*], [*Źródło*],
+    [13-cm XIPS], [GIT (DC)], [421 W], [17,2 mN], [@goebel2008fundamentals],
+    [25-cm XIPS], [GIT (DC)], [4,3 kW], [166 mN], [@goebel2008fundamentals],
+    [RIT-10 (Artemis)], [GIT RF], [459 W], [15 mN], [@goebel2008fundamentals],
+    [SPT-50], [Hall], [350 W], [20 mN], [@goebel2008fundamentals],
+    [SPT-70], [Hall], [700 W], [40 mN], [@goebel2008fundamentals],
+    [SPT-100], [Hall], [1,35 kW], [80 mN], [@goebel2008fundamentals],
+    [SPT-140], [Hall], [5 kW], [300 mN], [@goebel2008fundamentals],
+    [NPT30-I2 (jod)], [GIT RF], [55 W], [0,8 mN], [@rafalskyi2021iodine],
+    [NanoFEEP (UWE-4)], [FEEP], [1 W], [8 µN], [@bock2017nanofeep],
+    [S-iEPS (moduł 8 emiterów)], [elektrospray], [1,5 W], [74 µN], [@krejci2015siceps],
+    [Silnik z niniejszej pracy], [GIT MEMS], [0,851 W], [1,286 µN], [—],
+  ),
+) <tab-rodziny>
+
+Silnik z niniejszej pracy (851 mW, 1,286 µN) wypada dokładnie w rejonie elektrosprayów i FEEP-ów - najniższomocowym zakątku tej przestrzeni projektowej. W odróżnieniu od nich jest to jednak silnik jonowy z siatką, zasilany zwykłym gazem (azotem), a nie cieczą jonową lub ciekłym metalem. Z wykresu widać też, że poniżej jednego wata nie ma obecnie żadnego latającego silnika jonowego z siatką - to nisza, którą mogą zapełnić właśnie rozwiązania wykonane technikami MEMS, jak opisywany w pracy prototyp.
+
 #bibliography("bibliography.bib", style: "ieee", title: "Bibliografia", full: false)
