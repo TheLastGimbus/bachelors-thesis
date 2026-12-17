@@ -361,11 +361,11 @@ a następnie przeliczając mg/s na sccm.
 
 === Automatyczna kontrola zaworu
 
-Przepływ gazu do silnika regulowany jest zaworem z precyzyjnym pokrętłem. W celu uzyskania żądanego przepływu w teorii wystarczyłoby więc nastawić pokrętło w miejsce, w którym przepływomierz/próżniomierz wskaże dany pomiar.
+Przepływ gazu do silnika regulowany jest zaworem iglicowym. W celu uzyskania żądanego przepływu w teorii wystarczyłoby więc nastawić pokrętło w miejsce, w którym przepływomierz/próżniomierz wskaże dany pomiar.
 
-W praktyce jednak okazało się, że w całym układzie gazu wpływającego przez zawór, rozprężającego się w komorze, a następnie odpompowywanego przez pompę próżniową - występuje spora bezwładność. Często przeprowadzanie charakterystyki kończyło się z 80% przepływu początkowego, co czyniło go mało wiarygodnym.
+W praktyce jednak okazało się, że cały układ - gdzie gaz wpływa przez zawór, rozpręża się w komorze, a następnie jest odpompowywany przez pompę próżniową - ma duży okres stabilizacji. Często przeprowadzanie charakterystyki kończyło się z 80% przepływu początkowego, co czyniło go mało wiarygodnym.
 
-Zaprojektowałem więc "nakładkę" na pokrętło z silnikiem krokowym, sterowanym przez Arduino, które na bierząco monitoruje ciśnienie w komorze.
+Zaprojektowałem więc system aktywnej kontroli przepływu z regulatorem PID. Sygnał z próżniomierza jest bezpośrednio podłączony do Arduino, które steruje silnikiem krokowym aby utrzymywać przepływ na zadanym poziomie.
 
 ==== Projekt części mechanicznych
 
