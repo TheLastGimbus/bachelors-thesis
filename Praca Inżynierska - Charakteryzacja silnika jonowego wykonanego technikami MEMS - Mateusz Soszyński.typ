@@ -188,17 +188,15 @@ To najliczniej latający napęd elektryczny w kosmosie - napędza konstelacje St
 
 *Electro-spray*
 
-> zrobić slop check
+Elektrosprej nie ma komory wyładowczej jak silniki Halla i GIT - pole elektryczne wyciąga i wypycha zjonizowane krople paliwa z ostrych, mikroskopijnych końcówek połączonych ze zbiornikiem. Paliwem jest ciecz jonowa albo ciekły metal, a konstrukcja jest bardzo prosta: nie potrzeba zbiornika pod ciśnieniem ani zaworu, a zasilanie to rzędy kilku watów.
 
-Elektrosprej nie ma komory wyładowczej - pole elektryczne wyciąga jony (albo naładowane krople) prosto z powierzchni ciekłego paliwa, pokrywającego ostre końcówki emitorów @nasaSoa2026. Paliwem jest ciecz jonowa albo ciekły metal (np. ind), więc konstrukcja jest bardzo prosta: nie potrzeba zbiornika pod ciśnieniem ani zaworu, a zasilanie to zaledwie kilka watów @krejci2015siceps. Do tego gaz nie musi być jonizowany w objętości komory, co czyni tę technologię najłatwiejszą do miniaturyzacji @krejci2018ieee.
+Osiągają ciąg 20 #uN - 20 #mN i impuls właściwy 225 - 3000 s @nasaSoa2026. Ich  wadą jest sam strumień - rozpylane kropelki przewodzą prąd, i mogą osadzać się na elementach satelity, zanieczyszczając je i powodując zwarcia.
 
-Osiągają ciąg 20 #uN - 20 #mN i impuls właściwy 225 - 3000 s @nasaSoa2026. Ich słabym punktem jest sam strumień - rozpylane kropelki przewodzą prąd, więc mogą osadzać się na elementach satelity, zanieczyszczając je i powodując zwarcia @nasaSoa2026.
-
-Przykładem zastosowania są MEMS-owe tablice emitorów - S-iEPS na satelitach AeroCube-8 (od 2015) @krejci2015siceps, czy TILE na BeaverCube (2022) @alnaqbi2024review. Pokrewna odmiana na ciekłym metalu ("_FEEP_") jest w ogóle najczęściej latającym napędem elektrycznym w klasie nano-satelitów - 194 systemy firmy Enpulsion poleciały na 79 satelitach @enpulsionHeritage.
+Pokrewna odmiana na ciekłym metalu ("_FEEP_") jest najczęściej latającym napędem elektrycznym w klasie nano-satelitów - 194 systemy firmy Enpulsion poleciały na 79 satelitach @enpulsionHeritage.
 
 #rys("images/electrospray.jpg", [Małe silniki elektrosprej testowane przez badaczy z MIT @electrosprayMitNews.], width: 7cm)
 
-*GIT - Gridded ion thrusters*
+*Gridded ion thrusters (GIT)*
 
 > zrobić slop check
 
