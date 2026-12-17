@@ -70,10 +70,11 @@ Pomógł tu fakt, że miniaturyzacja dotyczy niemal wszystkich technologii któr
 
 Postępy w miniaturyzacji otworzyły droge tzw. "Nano Satelitom", czyli satelit do 10~kg. W ostatnich 10 latach wzniesiono na orbite już tysiące takich satelit, a w 2026 roku spodziewa się wzniesienia ponad 600 @nanosatsDatabase.
 
-#figure(caption: [Ilość wzniesionych "Nano Satelit" w ostatnich latach @nanosatsDatabase.], image(
+#rys(
   "images/Nanosats_years_2026-07-31.svg",
+  [Ilość wzniesionych "Nano Satelit" w ostatnich latach @nanosatsDatabase.],
   width: 95%,
-))
+)
 
 
 == Nano-satelity a nano-silniki
@@ -189,7 +190,11 @@ Osiągają ciąg 20 #uN - 20 #mN i impuls właściwy 225 - 3000 s @nasaSoa2026. 
 
 Pokrewna odmiana na ciekłym metalu ("_FEEP_") jest najczęściej latającym napędem elektrycznym w klasie nano-satelitów - 194 systemy firmy Enpulsion poleciały na 79 satelitach @enpulsionHeritage.
 
-#rys("images/electrospray.jpg", [Małe silniki elektrosprej testowane przez badaczy z MIT @electrosprayMitNews.], width: 7cm)
+#rys(
+  "images/electrospray.jpg",
+  [Małe silniki elektrosprej testowane przez badaczy z MIT @electrosprayMitNews.],
+  width: 7cm,
+)
 
 ==== Gridded ion thrusters (GIT)
 
