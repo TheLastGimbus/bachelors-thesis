@@ -371,11 +371,18 @@ Zaprojektowałem więc system aktywnej kontroli przepływu z regulatorem PID. Sy
 
 Analogicznie jak w przypadku obudowy silnika, w pierwszej kolejności zamodelowałem sam zawór, a następnie reszte części dookoła niego (@rys-kretacz-model).
 
-#rys("images/kretacz/all.png", [Model nakładki utrzymującej silnik krokowy na zaworze.], width: 10cm) <rys-kretacz-model>,
+
+#rys-oznaczony("images/kretacz/all.png", [Model nakładki utrzymującej silnik krokowy na zaworze:], radius: 7pt, width: 11cm, (
+  (x: 15%, y: 35%, opis: "zawór iglicowy (niebieski)"),
+  (x: 70%, y: 60%, opis: "silnik krokowy"),
+  (x: 40%, y: 40%, opis: "nakładka na pokrętło"),
+  (x: 55%, y: 30%, opis: "nakładka utrzymująca silnik"),
+)) <rys-kretacz-model>,
+
 
 > tu tak samo z dupy zdanie jak z obudową. może też w jakimś ogólnikowym rozdziale o "używanych narzędziach" będzie to?
 
-Model uchwytu, tak samo jak obudowy silnika, w całości zaprojektowałem w Onshape @onshape, i wydrukowałem go na własnej drukarce Prusa Mini (@rys-kretacz-irl).
+Model uchwytu, tak samo jak obudowy silnika, w całości zaprojektowałem w Onshape @onshape. Wydrukowałem go na własnej drukarce Prusa Mini, ponieważ wydruk FDM jest szybszy i wytrzymalszy od żywicznego (@rys-kretacz-irl).
 
 #rys("images/kretacz/irl.jpg", [Wydrukowana konstrukcja zamontowana na zaworze.], width: 70%) <rys-kretacz-irl>
 
