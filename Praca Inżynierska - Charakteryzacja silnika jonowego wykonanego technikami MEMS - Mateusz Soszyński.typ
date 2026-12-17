@@ -247,24 +247,14 @@ Aby umieścić silnik w komorze próżniowej oraz przeprowadzać na nim eksperym
 - doprawadzi gaz precyzyjnie do silnika
 - umożliwi szybką wymiane jego elementów
 
-Jako połączenie silnika ze światem zewnętrznym wykorzystaliśmy złącze, które było już wykorzystywane w innych projektach. Posiada ono płytkę PCB z otworem przepuszczającym gaz z zaworu, oraz goldpiny połączone ze szczelnymi wyprowadzeniami na zewnątrz (@rys-zlacze-foto). Jako pierwszy etap projektowania obudowy, zamodelowałem tą właśnie płytkę, a następdnie dodawałem wokół niej kolejne elementy.
+Jako połączenie silnika ze światem zewnętrznym wykorzystaliśmy złącze, które było już wykorzystywane w innych projektach (@rys-obudowa-druk). Posiada ono płytkę PCB z otworem przepuszczającym gaz z zaworu, oraz goldpiny połączone ze szczelnymi wyprowadzeniami na zewnątrz. Jako pierwszy etap projektowania obudowy, zamodelowałem tą właśnie płytkę, a następdnie dodawałem wokół niej kolejne elementy.
 
-Pierwszy element (@rys-obudowa-element1) jest złączem do otworu na gaz, oraz otacza listwę damskich goldpinów, dzięki czemu całość jest stabilna mechanicznie.
-
-#figure(caption: "Pierwszy element obudowy - połączenie z płytką PCB.", grid(
-  // columns: 3,
-  columns: 2,
-  image("images/3d-enc/goldpin_hs-angle.png", height: 6cm),
-  // image("images/3d-enc/goldpin_hs-angle-section.png"),
-  image("images/3d-enc/goldpin_hs-side-section.png", height: 6cm),
-)) <rys-obudowa-element1>
-
-Drugi element (@rys-obudowa-tyl-przekroj) zapewnia właściwą strukturę śilnika:
+Pierwszy element (@rys-obudowa-tyl-przekroj, niebieski) jest złączem do otworu na gaz, oraz otacza listwę damskich goldpinów, dzięki czemu całość jest stabilna mechanicznie. Drugi element (szary) zapewnia właściwą strukturę śilnika:
 - 5 szczelin na elementy, z otworami na pogo-piny do kontaktu elektrycznego
 - kanał przekierowujący gaz między anode a anty-katode
 - miejsce na magnes
 
-Ostatnim elementem obudowy jest zatyczka, którą nakłada się na otwartą część obudowy - zapobiega wydostawaniu się gazu bokiem.
+Ostatnim elementem obudowy jest zatyczka (biała), którą nakłada się na otwartą część obudowy - zapobiega wydostawaniu się gazu bokiem.
 
 #figure(caption: [Obudowa silnika z zatyczką i w przekroju.], {
   grid(
@@ -736,6 +726,13 @@ Ostatnim pytaniem jest, gdzie na tle innych napędów plasują się zmierzone pa
   ),
 ) <wykres-rodziny>
 
+
+
+Silnik z niniejszej pracy (851 mW, 1,286 µN) wypada dokładnie w rejonie elektrosprayów i FEEP-ów - najniższomocowym zakątku tej przestrzeni projektowej. W odróżnieniu od nich jest to jednak silnik jonowy z siatką, zasilany zwykłym gazem (azotem), a nie cieczą jonową lub ciekłym metalem. Z wykresu widać też, że poniżej jednego wata nie ma obecnie żadnego latającego silnika jonowego z siatką - to nisza, którą mogą zapełnić właśnie rozwiązania wykonane technikami MEMS, jak opisywany w pracy prototyp.
+
+
+= Dodatki
+
 #figure(
   caption: [
     Punkty danych z wykresu @wykres-rodziny wraz ze źródłami. Podane wartości to punkty
@@ -761,12 +758,5 @@ Ostatnim pytaniem jest, gdzie na tle innych napędów plasują się zmierzone pa
     [Silnik z niniejszej pracy], [GIT MEMS], [0,851 W], [1,286 µN], [—],
   ),
 ) <tab-rodziny>
-
-Silnik z niniejszej pracy (851 mW, 1,286 µN) wypada dokładnie w rejonie elektrosprayów i FEEP-ów - najniższomocowym zakątku tej przestrzeni projektowej. W odróżnieniu od nich jest to jednak silnik jonowy z siatką, zasilany zwykłym gazem (azotem), a nie cieczą jonową lub ciekłym metalem. Z wykresu widać też, że poniżej jednego wata nie ma obecnie żadnego latającego silnika jonowego z siatką - to nisza, którą mogą zapełnić właśnie rozwiązania wykonane technikami MEMS, jak opisywany w pracy prototyp.
-
-
-= Dodatki
-
-#rys("images/3d-enc/pic-pcb.jpg", [Złącze komory próżniowej.], height: 6cm) <rys-zlacze-foto>
 
 #bibliography("bibliography.bib", style: "ieee", title: "Bibliografia", full: false)
