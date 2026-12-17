@@ -183,7 +183,7 @@ Pokrewna odmiana na ciekłym metalu ("_FEEP_") jest najczęściej latającym nap
 ) <rys-electrospray>
 
 
-=== Badane rozwiązanie ?
+= Silnik MEMS i cel pracy
 
 STRUKTURA PUŁAPKI ELEKTRONOWEJ BAZUJĄCA NA KONSTRUKCJI PUŁAPKI PENNINGA
 
@@ -208,8 +208,6 @@ Geometrię poszczególnych płytek elektrod przedstawia @rys-elektrody.
   columns: 3,
   image("images/katoda.svg"), image("images/anoda.svg"), image("images/anty-katoda.svg"),
 )) <rys-elektrody>
-
-= Cel pracy
 
 Celem mojej pracy jest scharakteryzowanie prototypowego silnika jonowego zaprojektowanego przez dr inż. Piotra Szyszkę.
 
