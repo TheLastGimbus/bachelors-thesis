@@ -498,7 +498,7 @@ Wdrożenie tej kalibracji w kodzie sterownika pokazuje @kod-kalibracja.
 
 == Charakterystyki prądowo-napięciowe
 
-Charakterystyka prądowo-napięciowa to podstawowy pomiar który pozwoli np. znaleźć napięcie anody przy którym płynie największy prąd - a więc jest generowana największa ilość jonów (@wykres-iv-anody) .
+Charakterystyka prądowo-napięciowa to podstawowy pomiar który pozwoli np. znaleźć napięcie anody przy którym płynie największy prąd - a więc jest generowana największa ilość jonów (@wykres-iv-anody).
 
 #let sccm-list = ("0.12", "0.15", "0.17", "0.265")
 #let sccm-pl(sccm) = sccm.replace(".", ",")
