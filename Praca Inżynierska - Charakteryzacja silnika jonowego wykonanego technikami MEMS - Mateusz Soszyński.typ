@@ -80,11 +80,6 @@ Postępy w miniaturyzacji otworzyły droge tzw. "Nano Satelitom", czyli satelit 
 
 Mimo wspomnianych postępów miniaturyzacji, napęd wciąż jest dość kosztownym objętościowo elementem, z którego projektanci nano satelit często rezygnują. Wśród ponad trzech tysięcy łącznie wzniesionych nano satelit, jedyne \~280 posiada napęd @nanosatsDatabase.
 
-#rys(
-  "images/Nanosats_total_2026-07-31.svg",
-  [Łączna liczba nano satelit. Na jasno-zielono liczba satelit z napędem @nanosatsDatabase.],
-)
-
 Takie decyzje projektantów mogły być powodowane tym, że dotychczasowo nano satelity wykonywały bardzo proste, krótkoterminowe misje. To jednak się zmienia, a załączony napęd zapewnia szereg możliwości:
 
 
