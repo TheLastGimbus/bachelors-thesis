@@ -57,7 +57,7 @@ Abstract of the thesis.
 
 Branża kosmiczna przez ostatnie lata bardzo dojrzała, i stała się dynamicznym, bogatym w innowacje rynkiem. Przestała ona należeć do kilku największych organizacji rządowych świata, a rozmyła się na wiele nowych firm i start-up'ów, które szybko wprowadzają zmiany w tym, co leci na orbitę naszej planety. Powszechnie używa się terminu "New Space" na ten trend @newSpaceWiki.
 
-Jednym z najważniejszych aspektów tych innowacji jest miniaturyzacja - wznoszenie ładunku w kosmos to ogromne koszta, a każdy kilogram mniej to zaoszczędzone tysiące dolarów.
+Jednym z najważniejszych aspektów tych innowacji jest miniaturyzacja - wznoszenie ładunku w kosmos to ogromne koszta, a każdy kilogram mniej to zaoszczędzone tysiące dolarów (@rys-koszty-startow).
 Pomógł tu fakt, że miniaturyzacja dotyczy niemal wszystkich technologii których używamy - przykładowo, dzięki branży mobilnej, która naciskała na energooszczędność procesorów w telefonach, z tych samych wydajniejszych i mniejszych procesorów mogą korzystać firmy kosmiczne.
 
 #rys(
@@ -68,7 +68,7 @@ Pomógł tu fakt, że miniaturyzacja dotyczy niemal wszystkich technologii któr
 
 //> Czy takie "wnioski w podpisie zdj" to git pomysł? Czy powinienem tu też dopisać sam opis zdjecia (że "grafika z world in data") ?
 
-Postępy w miniaturyzacji otworzyły droge tzw. "Nano Satelitom", czyli satelit do 10~kg. W ostatnich 10 latach wzniesiono na orbite już tysiące takich satelit, a w 2026 roku spodziewa się wzniesienia ponad 600 @nanosatsDatabase.
+Postępy w miniaturyzacji otworzyły droge tzw. "Nano Satelitom", czyli satelit do 10~kg. W ostatnich 10 latach wzniesiono na orbite już tysiące takich satelit, a w 2026 roku spodziewa się wzniesienia ponad 600 (@rys-nanosaty).
 
 #rys(
   "images/Nanosats_years_2026-07-31.svg",
@@ -88,7 +88,7 @@ Takie decyzje projektantów mogły być powodowane tym, że dotychczasowo nano s
 
 Niska oribta okołoziemska to obszar, w którym wciąż występuje szczątkowa atmosfera. Stawia ona opór na satelitach, i z czasem wytraca ich prędkość, tym samym obniżając orbite i prowadząc do upadku na ziemie.
 
-Zespołowi eksperymentalnej nano satelity Beihangkongshi-1 udało się, za pomocą silnika jonowego, wykonać manewr podtrzymywania orbity:
+Zespołowi eksperymentalnej nano satelity Beihangkongshi-1 udało się, za pomocą silnika jonowego, wykonać manewr podtrzymywania orbity, widoczny na @rys-orbita-beihang.
 
 #rys(
   "images/41586_2021_4015_Fig4_HTML.webp",
@@ -143,7 +143,7 @@ Kontrola nad deorbitacją umożliwiłaby więc planowanie dłuższych misji nano
 // Notatki od sztucznego:
 // - Lunar IceCube i LunaH-Map (6U, Artemis I): BIT-3 (jod stały) jako napęd główny transferu księżycowego @nasaSoa2026 (s. 89-90); LunaH-Map padł przez zablokowany zawór zbiornika - lekcja dla kwalifikacji @nasa2023lunahmap
 
-Znaczna większość misji nanosatelit jest na niskiej orbicie ziemskiej, ale zaczyna się dostrzegać ich potencjał na dalsze odległości - w 2018 roku satelita MarCO #footnote[Mars Cube One - nazwa wprost mówi, że jest to pierwszy _cubesat_ lecący na marsa.] wykonał z sukcesem pierwszą misje nanosatelity na marsie @jpl2018marco. Przy takich odległościach, napęd do korekcji trajektorii jest obowiązkowy.
+Znaczna większość misji nanosatelit jest na niskiej orbicie ziemskiej, ale zaczyna się dostrzegać ich potencjał na dalsze odległości - w 2018 roku satelita MarCO #footnote[Mars Cube One - nazwa wprost mówi, że jest to pierwszy _cubesat_ lecący na marsa.] (@rys-marco) wykonał z sukcesem pierwszą misje nanosatelity na marsie @jpl2018marco. Przy takich odległościach, napęd do korekcji trajektorii jest obowiązkowy.
 
 #rys("images/marco.jpg", [Satelita Mars Cube One @jpl2018marco.], width: 9cm) <rys-marco>
 
@@ -178,13 +178,13 @@ W silnikach elektrycznych gaz rozpędzany jest energią elektryczną z ogniw sł
 
 Silniki Halla osiągają ciąg 0.25 - 55 mN i impuls właściwy 200 - 1920 s @nasaSoa2026. W porównaniu do silników jonowych z siatkami dają większy ciąg przy tej samej mocy, ale kosztem niższego impulsu właściwego @krejci2018ieee.
 
-To najliczniej latający napęd elektryczny w kosmosie - napędza konstelacje Starlink i OneWeb @nasaSoa2026. Na nano-satelitach praktycznie się jednak nie pojawia - najmniejszy silnik Halla, który poleciał (BHT-200), wymagał aż 250 W. Przez swoją zasade działania są też trudne w miniaturyzacji @moskovitz2026lowpower.
+To najliczniej latający napęd elektryczny w kosmosie - napędza konstelacje Starlink i OneWeb @nasaSoa2026. Na nano-satelitach praktycznie się jednak nie pojawia - najmniejszy silnik Halla, który poleciał (BHT-200), wymagał aż 250 W. Przez swoją zasade działania są też trudne w miniaturyzacji @moskovitz2026lowpower. Przykładowy model na @rys-hall.
 
 #rys("images/hall.jpg", [Przykładowy silnika Halla firmy SETS @hallThrusterSt100.], width: 7cm) <rys-hall>
 
 ==== Electro-spray
 
-Elektrosprej nie ma komory wyładowczej jak silniki Halla i GIT - pole elektryczne wyciąga i wypycha zjonizowane krople paliwa z ostrych, mikroskopijnych końcówek połączonych ze zbiornikiem. Paliwem jest ciecz jonowa albo ciekły metal, a konstrukcja jest bardzo prosta: nie potrzeba zbiornika pod ciśnieniem ani zaworu, a zasilanie to rzędy kilku watów.
+Elektrosprej nie ma komory wyładowczej jak silniki Halla i GIT - pole elektryczne wyciąga i wypycha zjonizowane krople paliwa z ostrych, mikroskopijnych końcówek połączonych ze zbiornikiem. Paliwem jest ciecz jonowa albo ciekły metal, a konstrukcja jest bardzo prosta: nie potrzeba zbiornika pod ciśnieniem ani zaworu, a zasilanie to rzędy kilku watów. Są też dzięki temu łatwe w miniaturyzacji, co widać na @rys-electrospray.
 
 Osiągają ciąg 20 #uN - 20 #mN i impuls właściwy 225 - 3000 s @nasaSoa2026. Ich  wadą jest sam strumień - rozpylane kropelki przewodzą prąd, i mogą osadzać się na elementach satelity, zanieczyszczając je i powodując zwarcia.
 
@@ -204,7 +204,7 @@ Silniki jonowe z siatkami rozdzielają jonizację od przyspieszania: gaz jest na
 
 Osiągają ciąg 0.1 - 20 #mN i jedne z najwyższych impulsów właściwych - 500 - 3000 s @nasaSoa2026, przy poborze mocy rzędu kilkudziesięciu watów @nasaSoa2026. Wadą jest sam mechanizm ekstrakcji: jony odpychają się nawzajem, co ogranicza maksymalny ciąg, a siatki - odległe od siebie o ułamki milimetra - z czasem erodują i potrafią się zwierać @nasaSoa2026.
 
-Przykładem zastosowania jest wspomniany wcześniej Beihangkongshi-1, którego silnik NPT30-I2 był pierwszym elektrycznym napędem zasilanym jodem na orbicie @rafalskyi2021iodine. Dla tej pracy istotna jest jeszcze jedna zaleta: skoro jonizacja i przyspieszanie są rozdzielone, prędkość wyrzutu wynika wprost z napięcia siatek, więc ciąg da się wyliczyć z prostych pomiarów elektrycznych @nasaSoa2026. Silnik będący tematem tej pracy jest silnikiem dokładnie tego typu, wykonanym w technologii MEMS.
+Przykładem zastosowania jest wspomniany wcześniej Beihangkongshi-1, którego silnik NPT30-I2 był pierwszym elektrycznym napędem zasilanym jodem na orbicie @rafalskyi2021iodine. Dla tej pracy istotna jest jeszcze jedna zaleta: skoro jonizacja i przyspieszanie są rozdzielone, prędkość wyrzutu wynika wprost z napięcia siatek, więc ciąg da się wyliczyć z prostych pomiarów elektrycznych @nasaSoa2026. Silnik będący tematem tej pracy jest silnikiem dokładnie tego typu, wykonanym w technologii MEMS. Przykładowy silnik tego typu pokazuje @rys-git.
 
 #rys("images/git.jpg", [Przykładowy silnik GIT firmy ThrustMe @thrustmeNpt30.], width: 7cm) <rys-git>
 
@@ -216,7 +216,7 @@ STRUKTURA PUŁAPKI ELEKTRONOWEJ BAZUJĄCA NA KONSTRUKCJI PUŁAPKI PENNINGA
 Znajdź sobie:
 - jak działają pompy jonowe
 
-Silnik działa na zasadzie ekstrakcji jonów przez siatkę po zjonizowaniu gazu przez wyładowanie typu Penninga. Sama jego konstrukcja jest nieskomplikowana - składa się na 3 równoległe płytki krzemowe, magnes, i kanalik doprowadzający gaz. Na zdjęciu poniżej widać również elektrody 4 i 5 - wychwytują one jony wyrzucone przez silnik, aby później dało się zmierzyć generowany przez niego ciąg.
+Silnik działa na zasadzie ekstrakcji jonów przez siatkę po zjonizowaniu gazu przez wyładowanie typu Penninga. Sama jego konstrukcja jest nieskomplikowana - składa się na 3 równoległe płytki krzemowe, magnes, i kanalik doprowadzający gaz. Na @rys-konstrukcja-silnika widać również elektrody 4 i 5 - wychwytują one jony wyrzucone przez silnik, aby później dało się zmierzyć generowany przez niego ciąg.
 
 #rys-oznaczony("images/3d-enc/pic-all-zoom.jpg", [Konstrukcja silnika:], radius: 7pt, width: 11cm, (
   (x: 75%, y: 60%, opis: "katoda"),
@@ -226,6 +226,8 @@ Silnik działa na zasadzie ekstrakcji jonów przez siatkę po zjonizowaniu gazu 
   (x: 75%, y: 27%, opis: "sonda wychwytująca jony"),
   (x: 55%, y: 75%, opis: "miejsce na magnes."),
 )) <rys-konstrukcja-silnika>,
+
+Geometrię poszczególnych płytek elektrod przedstawia @rys-elektrody.
 
 #figure(caption: [Obrys elektrod silnika - kolejno katoda, anoda, i anty-katoda.], grid(
   gutter: 2cm,
@@ -249,7 +251,7 @@ Przeprowadzenie charakteryzacji silnika wymagało od nas wpierw przygotowania st
 
 == Stanowisko pomiarowe
 
-Nasze stanowisko znajdowało się w budynku M6-bis na ul. Długiej.
+Nasze stanowisko znajdowało się w budynku M6-bis na ul. Długiej (@rys-stanowisko).
 
 #rys-oznaczony(
   "images/stanowisko.jpg",
@@ -273,17 +275,9 @@ Aby umieścić silnik w komorze próżniowej oraz przeprowadzać na nim eksperym
 - doprawadzi gaz precyzyjnie do silnika
 - umożliwi szybką wymiane jego elementów
 
-Jako połączenie silnika ze światem zewnętrznym wykorzystaliśmy złącze, które było już wykorzystywane w innych projektach. Posiada ono płytkę PCB z otworem przepuszczającym gaz z zaworu, oraz goldpiny połączone ze szczelnymi wyprowadzeniami na zewnątrz.
+Jako połączenie silnika ze światem zewnętrznym wykorzystaliśmy złącze, które było już wykorzystywane w innych projektach. Posiada ono płytkę PCB z otworem przepuszczającym gaz z zaworu, oraz goldpiny połączone ze szczelnymi wyprowadzeniami na zewnątrz (@rys-zlacze-foto). Jako pierwszy etap projektowania obudowy, zamodelowałem tą właśnie płytkę, a następdnie dodawałem wokół niej kolejne elementy.
 
-Jako pierwszy etap projektowania obudowy, zamodelowałem tą właśnie płytkę, a następdnie dodawałem wokół niej kolejne elementy.
-
-#grid(
-  columns: (40%, 60%),
-  [#rys("images/3d-enc/pic-pcb.jpg", [Złącze komory próżniowej.], height: 6cm) <rys-zlacze-foto>],
-  [#rys("images/3d-enc/pcb-angle.png", [Model płytki PCB.], height: 6cm) <rys-zlacze-pcb>],
-)
-
-Pierwszy element jest złączem do otworu na gaz, oraz otacza listwę damskich goldpinów, dzięki czemu całość jest stabilna mechanicznie.
+Pierwszy element (@rys-obudowa-element1) jest złączem do otworu na gaz, oraz otacza listwę damskich goldpinów, dzięki czemu całość jest stabilna mechanicznie.
 
 #figure(caption: "Pierwszy element obudowy - połączenie z płytką PCB.", grid(
   // columns: 3,
@@ -293,15 +287,18 @@ Pierwszy element jest złączem do otworu na gaz, oraz otacza listwę damskich g
   image("images/3d-enc/goldpin_hs-side-section.png", height: 6cm),
 )) <rys-obudowa-element1>
 
-Drugi element zapewnia właściwą strukturę śilnika:
+Drugi element (@rys-obudowa-tyl-przekroj) zapewnia właściwą strukturę śilnika:
 - 5 szczelin na elementy, z otworami na pogo-piny do kontaktu elektrycznego
 - kanał przekierowujący gaz między anode a anty-katode
 - miejsce na magnes
 
-#figure(caption: [Obudowa silnika od tylnej strony i w przekroju.], {
+Ostatnim elementem obudowy jest zatyczka, którą nakłada się na otwartą część obudowy - zapobiega wydostawaniu się gazu bokiem.
+
+#figure(caption: [Obudowa silnika z zatyczką i w przekroju.], {
   grid(
     columns: 2,
-    image("images/3d-enc/si_hs-angle-back.png"),
+    image("images/3d-enc/all-angle.png"),
+    // image("images/3d-enc/si_hs-angle-back.png"),
     // image("images/3d-enc/si_hs-angle.png"),
     // image("images/3d-enc/si_hs-side.png"),
     // image("images/3d-enc/si_hs-side-section.png"),
@@ -309,11 +306,7 @@ Drugi element zapewnia właściwą strukturę śilnika:
   )
 }) <rys-obudowa-tyl-przekroj>
 
-Ostatnim elementem obudowy jest zatyczka, którą nakłada się na otwartą część obudowy - zapobiega wydostawaniu się gazu bokiem.
-
-#rys("images/3d-enc/all-angle.png", "Wszystkie elementy obudowy razem.", width: 9cm) <rys-obudowa-elementy>,
-
-Zaprojektowaną obudowę wydrukowałem na drukarce żywicznej Asiga. Posiada ona bardzo dużą precyzję, dzięki czemu wszystkie elementy idealnie do siebie pasowały - jest to szczególnie ważne w miejscach łączeń, przez które będzie przepływał gaz.
+Zaprojektowaną obudowę wydrukowałem na drukarce żywicznej Asiga (@rys-obudowa-druk). Posiada ona bardzo dużą precyzję, dzięki czemu wszystkie elementy idealnie do siebie pasowały - jest to szczególnie ważne w miejscach łączeń, przez które będzie przepływał gaz.
 
 Drugim powodem wykorzystania drukarki żywicznej jest fakt, że w wydruku nie będzie gromadzić i wydostawać się powietrze i wilogoć - tak dzieje się z wydrukami FDM przez ich porowate warstwy.
 
@@ -335,7 +328,7 @@ Cały model wykonałem w programie Onshape @onshape.
 
 Przeprowadzanie pomiarów na silniku wymaga powiązania odczytów z wielu urządzeń (często różnych marek) - napięcie głównego zasilacza, prąd przepływający przez silnik, czy ciśnienie w komorze. Większosć nowoczesnych przyżądów posiada jakiś rodzaj interfejsu z komputerem i dedykowane oprogramowanie - interfejsy te różnią się, jednak są stosunkowo proste.
 
-Okazało się, że w laboratorium dostrzeżono już ten problem, i powstało oprogramowanie "quadrupole" @quadrupole. Posiada ono zbiór skryptów, które sprowadzają komunikację z każdym przyżądem do wspólnej bazy, co umożliwia wykreślanie danych z nich na wspólnym wykresie i zapis do pomiarów pliku.
+Okazało się, że w laboratorium dostrzeżono już ten problem, i powstało oprogramowanie "quadrupole" (@rys-quadrupole) @quadrupole. Posiada ono zbiór skryptów, które sprowadzają komunikację z każdym przyżądem do wspólnej bazy, co umożliwia wykreślanie danych z nich na wspólnym wykresie i zapis do pomiarów pliku.
 
 W quadrupole'u nie było obsługi mierników z których korzystałem, dlatego zacząłem je impolementować we własnej kopii programu @quadrupoleFork.
 
@@ -355,9 +348,9 @@ Wykorzystując program OpenCode @opencode zadawałem LLM'owi następujące zadan
 #[
   #set par(first-line-indent: 0pt)
 
-  > "Do tego komputera podłączony jest miernik _XYZ_, który obecnie odczytuje _ABC_. Skomunikuj się z nim oraz napisz jego implementacje w quadrupole.
+  > "Do tego komputera podłączony jest miernik _XYZ_, który obecnie odczytuje _ABC_. Skomunikuj się z nim oraz napisz jego implementacje w quadrupole. (@rys-oc-qp-ut61-1)
 
-  LLM następnie wyszukiwał dokumentacjie producenta (lub wręcz samemu dekodował komunikaty USB jeśli jej nie znalazł), pisał implementacje na wzór już istniejących, oraz sprawdzał, czy poprawnie odczytuje ona spodziewane "_ABC_".
+  LLM następnie wyszukiwał dokumentacjie producenta (lub wręcz samemu dekodował komunikaty USB jeśli jej nie znalazł - @rys-oc-qp-ut61-2), pisał implementacje na wzór już istniejących, oraz sprawdzał, czy poprawnie odczytuje ona spodziewane "_ABC_".
 ]
 #figure(terminal(read("images/oc-qp-ut61-1.txt"), font-size: terminal-oc-font-size), kind: image, caption: [Zapytanie o implementacje komunikacji z miernikiem UT61E+ w quadrupole.]) <rys-oc-qp-ut61-1>,
 
@@ -371,7 +364,7 @@ Wykorzystując program OpenCode @opencode zadawałem LLM'owi następujące zadan
 
 Początkowo, do pomiaru przepływu gazu używaliśmy przepływomierza "Alicat Mass Flow Meter M". Okazało się jednak, że zakresy w których poprawnie pracuje (>0,5 sccm) nie wystarczają dla przepływów na których chcemy testować silnik ($0.1 ~ 1.0 sccm$).
 
-Założyliśmy, że skoro pompa próżniowa cały czas odprowadza tyle samo gazu, to po ustabilizowaniu się próżni, musi występować korelacja miedzy przepływem doprowadzanym do komory, a ciśnieniem. Zebrane pomiary potwierdziły tą teorie.
+Założyliśmy, że skoro pompa próżniowa cały czas odprowadza tyle samo gazu, to po ustabilizowaniu się próżni, musi występować korelacja miedzy przepływem doprowadzanym do komory, a ciśnieniem. Zebrane pomiary potwierdziły tą teorie (@wykres-przeplyw-cisnienie).
 
 #let (pressure-pa, mass-flow) = lq.load-txt(
   read("sccm equals f(U_prozniomiez)/filter/steady_points.csv"),
@@ -414,27 +407,27 @@ Zaprojektowałem więc "nakładkę" na pokrętło z silnikiem krokowym, sterowan
 
 ==== Projekt części mechanicznych
 
-Analogicznie jak w przypadku obudowy silnika, w pierwszej kolejności zamodelowałem sam zawór, a następnie reszte części dookoła niego.
+Analogicznie jak w przypadku obudowy silnika, w pierwszej kolejności zamodelowałem sam zawór, a następnie reszte części dookoła niego (@rys-kretacz-model).
 
 #rys("images/kretacz/all.png", [Model nakładki utrzymującej silnik krokowy na zaworze.], width: 10cm) <rys-kretacz-model>,
 
 > tu tak samo z dupy zdanie jak z obudową. może też w jakimś ogólnikowym rozdziale o "używanych narzędziach" będzie to?
 
-Model uchwytu, tak samo jak obudowy silnika, w całości zaprojektowałem w Onshape @onshape.
+Model uchwytu, tak samo jak obudowy silnika, w całości zaprojektowałem w Onshape @onshape, i wydrukowałem go na własnej drukarce Prusa Mini (@rys-kretacz-irl).
 
 #rys("images/kretacz/irl.jpg", [Wydrukowana konstrukcja zamontowana na zaworze.], width: 70%) <rys-kretacz-irl>
 
 ==== Kod sterownika
 
-Analogicznie jak w przypadku obsługi mierników w quadrupole, cały kod do sterownika został napisany przez LLM'a. W zapytaniu wyjaśniłem dokładnie, jaka jest rola sterownika, w jakim środowisku pracuje, i na jakich jego funkcjach mi zależy. Wskazałem również swoje notatki na komputerze z obsługi próżniomierza. W ciągu 30 sekund LLM napisał klarowny kod który spełniał wszystkie założenia.
+Analogicznie jak w przypadku obsługi mierników w quadrupole, cały kod do sterownika został napisany przez LLM'a. W zapytaniu wyjaśniłem dokładnie, jaka jest rola sterownika, w jakim środowisku pracuje, i na jakich jego funkcjach mi zależy (@rys-oc-kretacz). Wskazałem również swoje notatki na komputerze z obsługi próżniomierza. W ciągu 30 sekund LLM napisał klarowny kod który spełniał wszystkie założenia.
 
 #figure(
-  terminal(read("images/oc-kretacz-1-2.txt"), font-size: 8pt),
+  terminal(read("images/oc-kretacz-1-2.txt"), font-size: 8.7pt),
   kind: image,
   caption: [Zapytanie do OpenCode o sterownik do automatycznej kontroli zaworu, oraz odpowiedź LLM'a z opisem funkcji i instrukcjami użycia.],
 ) <rys-oc-kretacz>
 
-Analogicznie jak z profesjonalnymi miernikami, poprosiłem LLM'a o zaimplementowanie obsługi sterownika zaworu w quadrupole.
+Analogicznie jak z profesjonalnymi miernikami, poprosiłem LLM'a o zaimplementowanie obsługi sterownika zaworu w quadrupole (@rys-oc-qp-kretacz).
 
 #figure(
   terminal(read("images/oc-qp-kretacz-1.txt"), font-size: terminal-oc-font-size),
@@ -449,7 +442,7 @@ Dzięki odczytowi próżniomierza przez sterownik zaworu, mogliśmy oszczędzić
 - przetwornik ADC w Arduino jest niższej jakości
 - sygnał z próżniomierza 0-10 V jest przepuszczany przeż dzielnik napięcia 1:2, a następnie mnożony razy 2 - tolerancja rezystorów może dodać odchyłek
 
-Przygotowałem więc charakterystyke napięciowo-napięciową między wskazaniem Arduino a miernika EuroMeasure, który jest najdokładniejszym w laboratorium.
+Przygotowałem więc charakterystyke napięciowo-napięciową między wskazaniem Arduino a miernika EuroMeasure, który jest najdokładniejszym w laboratorium (@wykres-kalibracja-adc).
 
 #let (arduino-v, em-v) = lq.load-txt(
   read("kretacz/euromeasure_vs_arduino.csv"),
@@ -479,6 +472,8 @@ Wynika z niego, że odczyt z Arduino należy przeliczyć funkcją:
 
 $ y = x*1.02 - 0.0236 $
 
+Wdrożenie tej kalibracji w kodzie sterownika pokazuje @kod-kalibracja.
+
 #figure(supplement: "Kod", caption: [Skalibrowana funkcja odczytu napięcia.], [
   ```cpp
   // Składniki A i B
@@ -503,7 +498,7 @@ $ y = x*1.02 - 0.0236 $
 
 == Charakterystyki prądowo-napięciowe
 
-Charakterystyka prądowo-napięciowa to podstawowy pomiar który pozwoli np. znaleźć napięcie anody przy którym płynie największy prąd - a więc jest generowana największa ilość jonów.
+Charakterystyka prądowo-napięciowa to podstawowy pomiar który pozwoli np. znaleźć napięcie anody przy którym płynie największy prąd - a więc jest generowana największa ilość jonów (@wykres-iv-anody) .
 
 #let sccm-list = ("0.12", "0.15", "0.17", "0.265")
 #let sccm-pl(sccm) = sccm.replace(".", ",")
@@ -546,7 +541,7 @@ Optymalne napięcie dla anody przypada na 1000 V, i właśnie z takim parametrem
 
 == Wygrzewanie silnika
 
-Poczas przeprowadzania pomiarów zauważyłem, że pierwsze zawsze wychodziły bardzo niespójne, za to po paru próbach później wyglądały znacznie lepiej. Sprawdziłem więc jak silnik zachowuje się od pierwszego uruchomienia danego dnia, pozostawiony na dłużej, ze stałym zasilaniem:
+Poczas przeprowadzania pomiarów zauważyłem, że pierwsze zawsze wychodziły bardzo niespójne, za to po paru próbach później wyglądały znacznie lepiej. Sprawdziłem więc jak silnik zachowuje się od pierwszego uruchomienia danego dnia, pozostawiony na dłużej, ze stałym zasilaniem (@wykres-wygrzewanie):
 
 #let firstTime = -1.0
 #let (time, I_a) = lq.load-txt(
@@ -580,7 +575,7 @@ Poczas przeprowadzania pomiarów zauważyłem, że pierwsze zawsze wychodziły b
   ),
 ) <wykres-wygrzewanie>
 
-Jak widać nie wygrzany silnik dodawał aż 140 #uAmp do prądu anody. Źródłem tego jest najpewniej wilgoć i wszelakie cząsteczki które osiadły na powierzchni silnika podczas nieobecności w laboratorium.
+Jak widać nie wygrzany silnik dodawał aż 140 #uAmp do prądu anody. Źródłem tego jest najpewniej wilgoć i wszelakie cząsteczki które osiadły na powierzchni silnika podczas nieobecności w laboratorium. Różnicę w charakterystyce przed i po pokazuje @wykres-wygrzanie-porownanie.
 
 #figure(
   caption: [
@@ -637,7 +632,7 @@ Jak widać nie wygrzany silnik dodawał aż 140 #uAmp do prądu anody. Źródłe
 
 Ponieważ silnik generuje ciąg rzędów #(sym.mu)N, mierzenie go standardowymi metodami (np. tensometrami) byłoby bardzo problematyczne. Zdecydowałem więc mierzyć go pośrednio - wyłapując jony wylatujące z silnika i obliczając ich energie.
 
-Jony to dodatnio naładowane atomy/molekuły (pozbawione jednego lub więcej elektronów) - są zatem nieobojętne elektrycznie, i to właśnie wykorzystałem. Naprzeciwko silnika jest umieszczona sonda~(5), na której zbierane jony będą generować prąd. Do tego przed sondą znajduje się siatka~(4) podłączona do masy, która wyłapuje elektrony wyrzucone z jonów. Nie generują prawie żadnego ciągu, a wpływałyby mocno na pomiar.
+Jony to dodatnio naładowane atomy/molekuły (pozbawione jednego lub więcej elektronów) - są zatem nieobojętne elektrycznie, i to właśnie wykorzystałem. Naprzeciwko silnika jest umieszczona sonda~(5), na której zbierane jony będą generować prąd (@rys-konstrukcja-sondy). Do tego przed sondą znajduje się siatka~(4) podłączona do masy, która wyłapuje elektrony wyrzucone z jonów. Nie generują prawie żadnego ciągu, a wpływałyby mocno na pomiar.
 
 #rys-oznaczony("images/3d-enc/pic-all-zoom.jpg", [Konstrukcja silnika:], radius: 7pt, width: 11cm, (
   (x: 75%, y: 60%, opis: "katoda"),
@@ -717,11 +712,11 @@ Pomiar ciągu wykonałem w warunkach, w których silnik pracował jak dotąd z n
 
 #let a = ciag-analiza(pomiary-ciagu.find(p => p.plik == "azot2.5e-4"))
 
-Na wykresie prądowo-napięciowym widać, jak prąd rośnie najbardziej w okolicach 300 V, i zaczyna się stabilizować po 500 V:
+Na @wykres-ciag-prad widać, jak prąd rośnie najbardziej w okolicach 300 V, i zaczyna się stabilizować po 500 V:
 
 #ciag-wykres-pradu(a, width: 12cm, height: 6cm) <wykres-ciag-prad>
 
-Po przeliczeniu każdego z punków pomiarowych na prędkość jonów i otrzymywany z nich ciąg, widać jak całościowy ciąg silnika składa się z rozkładu gausa o środku \~48 km/s:
+Po przeliczeniu każdego z punków pomiarowych na prędkość jonów i otrzymywany z nich ciąg, widać, jak całościowy ciąg silnika składa się z rozkładu gausa o środku \~48 km/s (@wykres-ciag-gestosc).
 
 #ciag-wykres-gestosci(a, width: 12cm, height: 6cm) <wykres-ciag-gestosc>
 
@@ -796,5 +791,10 @@ Ostatnim pytaniem jest, gdzie na tle innych napędów plasują się zmierzone pa
 ) <tab-rodziny>
 
 Silnik z niniejszej pracy (851 mW, 1,286 µN) wypada dokładnie w rejonie elektrosprayów i FEEP-ów - najniższomocowym zakątku tej przestrzeni projektowej. W odróżnieniu od nich jest to jednak silnik jonowy z siatką, zasilany zwykłym gazem (azotem), a nie cieczą jonową lub ciekłym metalem. Z wykresu widać też, że poniżej jednego wata nie ma obecnie żadnego latającego silnika jonowego z siatką - to nisza, którą mogą zapełnić właśnie rozwiązania wykonane technikami MEMS, jak opisywany w pracy prototyp.
+
+
+= Dodatki
+
+#rys("images/3d-enc/pic-pcb.jpg", [Złącze komory próżniowej.], height: 6cm) <rys-zlacze-foto>
 
 #bibliography("bibliography.bib", style: "ieee", title: "Bibliografia", full: false)
