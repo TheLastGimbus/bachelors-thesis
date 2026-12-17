@@ -47,7 +47,7 @@ Abstract of the thesis.
 
 #pagebreak()
 
-#outline(title: "Spis treści")
+#outline(title: "Spis treści", depth: 3)
 
 
 
@@ -175,7 +175,7 @@ Przykładem zastosowania jest wspomniany wcześniej satelita Mars Cube One @jpl2
 W silnikach elektrycznych gaz rozpędzany jest energią elektryczną z ogniw słonecznych satelity, a nie energią paliwa. W silniku chemicznym prędkość wyrzutu ogranicza energia zgromadzona w paliwie, a w elektrycznym - jedynie budżet mocy. Dzięki temu impuls właściwy może być wielokrotnie wyższy niż w silnikach chemicznych.
 
 
-*Hall*
+==== Hall
 
 // To mi napisał sztuczny, ale troche nie chce pisać o ich sposobie działania kiedy tego tak naprawde nie umiem:
 // Silniki Halla jonizują i przyspieszają gaz bezpośrednio w pierścieniowym kanale wyładowczym: elektrony emitowane z katody są przetrzymywane polem magnetycznym, jonizują przelatujące atomy, a powstałe jony są wyrzucane polem elektrycznym w stronę wylotu @nasaSoa2026.
@@ -186,7 +186,7 @@ To najliczniej latający napęd elektryczny w kosmosie - napędza konstelacje St
 
 #rys("images/hall.jpg", [Przykładowy silnika Halla firmy SETS @hallThrusterSt100.], width: 7cm)
 
-*Electro-spray*
+==== Electro-spray
 
 Elektrosprej nie ma komory wyładowczej jak silniki Halla i GIT - pole elektryczne wyciąga i wypycha zjonizowane krople paliwa z ostrych, mikroskopijnych końcówek połączonych ze zbiornikiem. Paliwem jest ciecz jonowa albo ciekły metal, a konstrukcja jest bardzo prosta: nie potrzeba zbiornika pod ciśnieniem ani zaworu, a zasilanie to rzędy kilku watów.
 
@@ -196,7 +196,7 @@ Pokrewna odmiana na ciekłym metalu ("_FEEP_") jest najczęściej latającym nap
 
 #rys("images/electrospray.jpg", [Małe silniki elektrosprej testowane przez badaczy z MIT @electrosprayMitNews.], width: 7cm)
 
-*Gridded ion thrusters (GIT)*
+==== Gridded ion thrusters (GIT)
 
 > zrobić slop check
 

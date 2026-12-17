@@ -16,7 +16,12 @@
   )
 
   set par(justify: true, first-line-indent: (amount: 1.2em, all: true), spacing: 0.8em)
-  set heading(numbering: "1.")
+  // numeracja tylko do 3. poziomu; głębsze nagłówki bez numeru
+  set heading(numbering: (..nums) => {
+    let n = nums.pos()
+    if n.len() > 3 { return none }
+    numbering("1.1.1.", ..n)
+  })
   set figure(supplement: "Rys.")
   set math.equation(numbering: "(1)")
   set grid(gutter: 16pt)
@@ -88,10 +93,11 @@
 
   // rozmiary nagłówków wg zaleceń; rozdziały od nowej strony
   show heading: set par(first-line-indent: 0pt)
+  // poziom 3 i głębsze (>=4, bez numeru, poza spisem treści) mają 14pt
+  show heading: set text(size: 14pt)
   show heading.where(level: 1): set text(size: 25pt)
   show heading.where(level: 1): it => pagebreak(weak: true) + it
   show heading.where(level: 2): set text(size: 17pt)
-  show heading.where(level: 3): set text(size: 14pt)
 
   // tabele: podpis nad tabelą
   show figure.where(kind: table): set figure(supplement: "Tab.")
