@@ -213,7 +213,7 @@ Celem mojej pracy jest scharakteryzowanie prototypowego silnika jonowego zaproje
 
 Ponieważ projekt jest w bardzo wczesnej fazie, większość mojej pracy polegała na zaprojektowaniu całego stanowiska pomiarowego, a sama charakteryzacja zajęła mniejszą część pracy.
 
-= Charakteryzacja
+= Materiały i metody
 
 Przeprowadzenie charakteryzacji silnika wymagało od nas wpierw przygotowania stanowiska pomiarowego. Większość standardowych przyrządów była dostępna na miejscu, jednak żeby z nimi pracować, musiałem opracować autorskie rozwiązania:
 - obudowę silnika, drukowaną w 3D
