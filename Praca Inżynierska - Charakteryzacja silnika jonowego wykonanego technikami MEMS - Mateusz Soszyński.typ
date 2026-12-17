@@ -286,11 +286,11 @@ Cały model wykonałem w programie Onshape @onshape.
 
 === Urządzenia do pomiarów i ich automatyzacja
 
-==== Oprogramowanie "quadrupole"
+==== Wspólne oprogramowanie - "quadrupole"
 
 Przeprowadzanie pomiarów na silniku wymaga powiązania odczytów z wielu urządzeń (często różnych marek) - napięcie głównego zasilacza, prąd przepływający przez silnik, czy ciśnienie w komorze. Większosć nowoczesnych przyżądów posiada jakiś rodzaj interfejsu z komputerem i dedykowane oprogramowanie - interfejsy te różnią się, jednak są stosunkowo proste.
 
-Okazało się, że w laboratorium dostrzeżono już ten problem, i powstało oprogramowanie "quadrupole" (@rys-quadrupole) @quadrupole. Posiada ono zbiór skryptów, które sprowadzają komunikację z każdym przyżądem do wspólnej bazy, co umożliwia wykreślanie danych z nich na wspólnym wykresie i zapis do pomiarów pliku.
+Okazało się, że w laboratorium dostrzeżono już ten problem, i powstało oprogramowanie "quadrupole"#footnote[Nazwa pochodzi od pierwszego projektu, w którym był stosowany - stanowiska pomiarowego kwadrupolowych spektrometrów mas. Jest jednak dalej rozwijany do innych projektów.] (@rys-quadrupole) @quadrupole. Posiada ono zbiór skryptów, które sprowadzają komunikację z każdym przyżądem do wspólnej bazy, co umożliwia wykreślanie danych z nich na wspólnym wykresie i zapis do pomiarów pliku.
 
 W quadrupole'u nie było obsługi mierników z których korzystałem, dlatego zacząłem je impolementować we własnej kopii programu @quadrupoleFork.
 
