@@ -513,7 +513,7 @@ Charakterystykę przeprowadziłem dla różnych przepływów gazu, żeby zobaczy
 Optymalne napięcie dla anody przypada na 1000 V, i właśnie z takim parametrem była przeprowadzana reszta pomiarów.
 
 
-== Wygrzewanie silnika
+== Kondycjonowanie silnika
 
 Poczas przeprowadzania pomiarów zauważyłem, że pierwsze zawsze wychodziły bardzo niespójne, za to po paru próbach później wyglądały znacznie lepiej. Sprawdziłem więc jak silnik zachowuje się od pierwszego uruchomienia danego dnia, pozostawiony na dłużej, ze stałym zasilaniem (@wykres-wygrzewanie):
 
@@ -549,7 +549,7 @@ Poczas przeprowadzania pomiarów zauważyłem, że pierwsze zawsze wychodziły b
   ),
 ) <wykres-wygrzewanie>
 
-Jak widać nie wygrzany silnik dodawał aż 140 #uAmp do prądu anody. Źródłem tego jest najpewniej wilgoć i wszelakie cząsteczki które osiadły na powierzchni silnika podczas nieobecności w laboratorium. Różnicę w charakterystyce przed i po pokazuje @wykres-wygrzanie-porownanie.
+Jak widać nieustabilizowany silnik dodawał aż 140 #uAmp do prądu anody. Źródłem tego jest najpewniej wilgoć i wszelakie cząsteczki które osiadły na powierzchni silnika podczas nieobecności w laboratorium. Różnicę w charakterystyce przed i po pokazuje @wykres-wygrzanie-porownanie.
 
 #figure(
   caption: [
