@@ -133,7 +133,7 @@ Na dzień dzisiejszy dysponujemy wieloma rodzajami silników - każdy rodzaj cec
 Dla nano-satelit, najważniejszy z nich trzech jest impuls właściwy - im większy, tym więcej ciągu można wytworzyć z takiej samej ilości gazu, a tym samym zmniejszyć objętość konstrukcji. Pobierana moc również jest ważna, ponieważ nano-satelity typowo dysponują maksymalnie 100 W. Maksymalny ciąg jest drugorzędny, ponieważ silnik może działać przez kilka miesięcy, żeby uzyskać ten sam efekt jak mocnejszy silnik w krótszym czasie.
 
 
-=== Chemiczne
+*Chemiczne*
 
 Silniki chemiczne to w przypadku nano-satelit głównie te wykorzystujące skompresowany gaz ("_cold gas thrusters_"). Ich konstrukcja jest dzięki temu bardzo prosta - wymagają tylko zbiornika na gaz i zaworu.
 
@@ -141,35 +141,10 @@ Są w stanie zapewnić szeroki zakres ciągu (10 #uN - 3.6 N), jednak mają bard
 
 Przykładem zastosowania jest wspomniany wcześniej satelita Mars Cube One @jpl2018marco.
 
-=== Elektryczne
+*Elektryczne*
 
 W silnikach elektrycznych gaz rozpędzany jest energią elektryczną z ogniw słonecznych satelity, a nie energią paliwa. W silniku chemicznym prędkość wyrzutu ogranicza energia zgromadzona w paliwie, a w elektrycznym - jedynie budżet mocy. Dzięki temu impuls właściwy może być wielokrotnie wyższy niż w silnikach chemicznych.
 
-
-==== Hall
-
-// To mi napisał sztuczny, ale troche nie chce pisać o ich sposobie działania kiedy tego tak naprawde nie umiem:
-// Silniki Halla jonizują i przyspieszają gaz bezpośrednio w pierścieniowym kanale wyładowczym: elektrony emitowane z katody są przetrzymywane polem magnetycznym, jonizują przelatujące atomy, a powstałe jony są wyrzucane polem elektrycznym w stronę wylotu @nasaSoa2026.
-
-Silniki Halla osiągają ciąg 0.25 - 55 mN i impuls właściwy 200 - 1920 s @nasaSoa2026. W porównaniu do silników jonowych z siatkami dają większy ciąg przy tej samej mocy, ale kosztem niższego impulsu właściwego @krejci2018ieee.
-
-To najliczniej latający napęd elektryczny w kosmosie - napędza konstelacje Starlink i OneWeb @nasaSoa2026. Na nano-satelitach praktycznie się jednak nie pojawia - najmniejszy silnik Halla, który poleciał (BHT-200), wymagał aż 250 W. Przez swoją zasade działania są też trudne w miniaturyzacji @moskovitz2026lowpower. Przykładowy model na @rys-hall.
-
-#rys("images/hall.jpg", [Przykładowy silnika Halla firmy SETS @hallThrusterSt100.], width: 7cm) <rys-hall>
-
-==== Electro-spray
-
-Elektrosprej nie ma komory wyładowczej jak silniki Halla i GIT - pole elektryczne wyciąga i wypycha zjonizowane krople paliwa z ostrych, mikroskopijnych końcówek połączonych ze zbiornikiem. Paliwem jest ciecz jonowa albo ciekły metal, a konstrukcja jest bardzo prosta: nie potrzeba zbiornika pod ciśnieniem ani zaworu, a zasilanie to rzędy kilku watów. Są też dzięki temu łatwe w miniaturyzacji, co widać na @rys-electrospray.
-
-Osiągają ciąg 20 #uN - 20 #mN i impuls właściwy 225 - 3000 s @nasaSoa2026. Ich  wadą jest sam strumień - rozpylane kropelki przewodzą prąd, i mogą osadzać się na elementach satelity, zanieczyszczając je i powodując zwarcia.
-
-Pokrewna odmiana na ciekłym metalu ("_FEEP_") jest najczęściej latającym napędem elektrycznym w klasie nano-satelitów - 194 systemy firmy Enpulsion poleciały na 79 satelitach @enpulsionHeritage.
-
-#rys(
-  "images/electrospray.jpg",
-  [Małe silniki elektrosprej testowane przez badaczy z MIT @electrosprayMitNews.],
-  width: 7cm,
-) <rys-electrospray>
 
 ==== Gridded ion thrusters (GIT)
 
@@ -182,6 +157,30 @@ Osiągają ciąg 0.1 - 20 #mN i jedne z najwyższych impulsów właściwych - 50
 Przykładem zastosowania jest wspomniany wcześniej Beihangkongshi-1, którego silnik NPT30-I2 był pierwszym elektrycznym napędem zasilanym jodem na orbicie @rafalskyi2021iodine. Dla tej pracy istotna jest jeszcze jedna zaleta: skoro jonizacja i przyspieszanie są rozdzielone, prędkość wyrzutu wynika wprost z napięcia siatek, więc ciąg da się wyliczyć z prostych pomiarów elektrycznych @nasaSoa2026. Silnik będący tematem tej pracy jest silnikiem dokładnie tego typu, wykonanym w technologii MEMS. Przykładowy silnik tego typu pokazuje @rys-git.
 
 #rys("images/git.jpg", [Przykładowy silnik GIT firmy ThrustMe @thrustmeNpt30.], width: 7cm) <rys-git>
+
+
+==== Hall effect thrusters (HET)
+
+Silniki z efektem Halla działają na podobnej zasadzie co GIT, ale ale zamiast siatek wykorzystują skrzyżowane pola elektryczne i magnetyczne. Osiągają ciąg 0.25 - 55 mN i impuls właściwy 200 - 1920 s @nasaSoa2026. W porównaniu do silników jonowych z siatkami dają większy ciąg przy tej samej mocy, ale kosztem niższego impulsu właściwego @krejci2018ieee.
+
+To najliczniej latający napęd elektryczny w kosmosie - napędza konstelacje Starlink i OneWeb @nasaSoa2026. Na nano-satelitach praktycznie się jednak nie pojawia - najmniejszy silnik Halla, który poleciał (BHT-200), wymagał aż 250 W. Przez swoją zasade działania są też trudne w miniaturyzacji @moskovitz2026lowpower. Przykładowy model na @rys-hall.
+
+#rys("images/hall.jpg", [Przykładowy silnika Halla firmy SETS @hallThrusterSt100.], width: 7cm) <rys-hall>
+
+
+==== Electro-spray
+
+Silniki elektro-sprej nie mają komory wyładowczej jak silniki Halla i GIT - pole elektryczne wyciąga i wypycha zjonizowane krople paliwa z ostrych, mikroskopijnych końcówek połączonych ze zbiornikiem. Paliwem jest ciecz jonowa albo ciekły metal, a konstrukcja jest bardzo prosta: nie potrzeba zbiornika pod ciśnieniem ani zaworu, a zasilanie to rzędy kilku watów. Są też dzięki temu łatwe w miniaturyzacji, co widać na @rys-electrospray.
+
+Osiągają ciąg 20 #uN - 20 #mN i impuls właściwy 225 - 3000 s @nasaSoa2026. Ich  wadą jest sam strumień - rozpylane kropelki przewodzą prąd, i mogą osadzać się na elementach satelity, zanieczyszczając je i powodując zwarcia.
+
+Pokrewna odmiana na ciekłym metalu ("_FEEP_") jest najczęściej latającym napędem elektrycznym w klasie nano-satelitów - 194 systemy firmy Enpulsion poleciały na 79 satelitach @enpulsionHeritage.
+
+#rys(
+  "images/electrospray.jpg",
+  [Małe silniki elektrosprej testowane przez badaczy z MIT @electrosprayMitNews.],
+  width: 7cm,
+) <rys-electrospray>
 
 
 === Badane rozwiązanie ?
