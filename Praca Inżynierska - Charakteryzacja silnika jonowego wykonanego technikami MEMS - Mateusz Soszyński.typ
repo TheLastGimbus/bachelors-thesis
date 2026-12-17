@@ -1,5 +1,6 @@
 #import "template.typ": *
 #import "graphs.typ": *
+#import "schematy.typ": *
 #import "ciag.typ": *
 #import "mathUnits.typ": *
 #import "@preview/lilaq:0.6.0" as lq
@@ -223,7 +224,18 @@ Przeprowadzenie charakteryzacji silnika wymagało od nas wpierw przygotowania st
 
 == Stanowisko pomiarowe
 
-Nasze stanowisko znajdowało się w budynku M6-bis na ul. Długiej (@rys-stanowisko).
+Nasze stanowisko znajdowało się w budynku M6-bis na ul. Długiej. Jego budowę przedstawia schemat blokowy na @rys-stanowisko, a wygląd - zdjęcie na @rys-stanowisko-zdjecie.
+
+// > slop: Silnik znajduje się wewnątrz komory próżniowej, która jest cały czas odpompowywana pompą próżniową. Ciśnienie w komorze mierzy próżniomierz, a gaz roboczy (azot lub powietrze) trafia do silnika ze źródła gazu przez zawór iglicowy. Zawór obraca silnik krokowy, sterowany przez Arduino - to ono odczytuje sygnał z próżniomierza i utrzymuje zadany przepływ (rozdział o automatycznej kontroli zaworu).
+//
+// > Elektrody silnika zasilane są z zasilacza wysokonapięciowego, ustawianego ręcznie: anoda napięciem $U_"a"$, anty-katoda $U_"ak"$, a sonda wychwytująca jony napięciem $U_"d"$. Prąd anody oraz napięcia $U_"a"$ i $U_"ak"$ mierzą trzy multimetry. Wszystkie odczyty (multimetry i Arduino) zbiera komputer z programem quadrupole.
+
+#figure(
+  schemat-stanowiska(),
+  caption: [
+    Schemat blokowy stanowiska pomiarowego. Numery elektrod według @rys-konstrukcja-silnika.
+  ],
+) <rys-stanowisko>
 
 #rys-oznaczony(
   "images/stanowisko.jpg",
@@ -237,7 +249,7 @@ Nasze stanowisko znajdowało się w budynku M6-bis na ul. Długiej (@rys-stanowi
     (x: 18%, y: 18%, opis: "Woltomierz EuroMeasure"),
     (x: 40%, y: 18%, opis: "Zailacz do EuroMeasure"),
   ),
-) <rys-stanowisko>
+) <rys-stanowisko-zdjecie>
 
 === Obudowa silnika
 
