@@ -1,6 +1,6 @@
 # Notatki: wykres ciąg-moc (rozdział "Wnioski") - pełny zbiór danych
 
-Wersja w pracy została **celowo zredukowana do 4 wspólnych źródeł** (10 punktów), żeby
+Wersja w pracy została **celowo zredukowana do 5 wspólnych źródeł** (12 punktów), żeby
 wykres wyglądał jak reprezentacja skali, a nie jak produkt LLM-a. Ten plik zachowuje
 CAŁY zebrany i **zweryfikowany** materiał, żeby nie poszedł na marne - do rozszerzenia
 wykresu, odpowiedzi recenzenta albo innego tekstu.
@@ -8,9 +8,12 @@ wykresu, odpowiedzi recenzenta albo innego tekstu.
 Stan w pracy (`Praca Inżynierska - ... .typ`, sekcja `Wnioski ogólne i podsumowanie`):
 GIT DC (13-cm XIPS 421 W/17,2 mN; 25-cm XIPS 4,3 kW/166 mN), Hall (SPT-50/70/100/140
 350→5000 W, 20→300 mN), RF (RIT-10 459 W/15 mN; NPT30-I2 55 W/0,8 mN),
-elektrospray/FEEP (NanoFEEP 1 W/8 µN; S-iEPS 1,5 W/74 µN) + silnik z pracy
-(0,851 W / 1,286 µN). Wszystkie 4 źródła: Goebel & Katz 2008, Rafalskyi 2021 (Nature),
-Bock 2017 (IEPC-2017-391), Krejci 2015 (IEPC-2015-149).
+elektrospray/FEEP (AIS ILIS <0,1 W/3 µN wg przeglądu O'Reilly'ego 2021; NanoFEEP 1 W/8 µN;
+S-iEPS 1,5 W/74 µN) + silnik z pracy
+(0,851 W / 1,286 µN). Wszystkie 5 źródeł: Goebel & Katz 2008, Rafalskyi 2021 (Nature),
+Bock 2017 (IEPC-2017-391), Krejci 2015 (IEPC-2015-149), O'Reilly 2021 (Aerospace,
+przegląd - tylko AIS ILIS; `oreilly2021review` w bib). Oś x wykresu zaczyna się od
+0,05 W, żeby punkt ILIS nie siedział na osi.
 
 Oryginalny "wzorcowy" wykres ze screenshota (elipsy: Gridded/Hall/Electrospray/RF)
 pochodził z innego czatu - jego "dane" nie mają źródła; poniższy zbiór odtwarza
