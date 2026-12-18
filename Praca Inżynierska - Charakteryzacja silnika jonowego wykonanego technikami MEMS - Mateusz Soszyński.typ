@@ -306,7 +306,7 @@ Okazało się, że w laboratorium dostrzeżono już ten problem, i powstało opr
 
 W quadrupole'u nie było obsługi mierników z których korzystałem, dlatego zacząłem je impolementować we własnej kopii programu @quadrupoleFork.
 
-#rys("images/quadrupole-ss.png", [Program quadrupole połączony z przepływomierzem Alicat.], width: 85%) <rys-quadrupole>
+#rys("images/quadrupole-ss.png", [Program quadrupole połączony z przepływomierzem Alicat.], width: 12cm) <rys-quadrupole>
 
 ==== Wykorzystanie sztucznej inteligencji do implementacji
 
@@ -315,17 +315,18 @@ Zadanie implementacji komunikacji przyżądów jest zadaniem zasadniczo powtarza
 - napisać kod który odczyta komendy wysyłane po USB
 - dostosować odczyt do formatu wymaganego przez quadrupole
 
-Na dzień dzisiejszy, modele sztucznej inteligencji (precyzyjniej "LLM-y" #footnote["Large Language Model" - "Duży Model Językowy", czyli model uczenia maszynowego który posługuje się naturalnym językiem.]) radzą sobie świetnie z takimi zadaniami. Uruchomione w odpowiednim programie potrafią już nie tylko pisać kod, ale też uruchamiać komendy na komputerze, testować własny kod z rzeczywistością i poprawiać go aż do uzyskania zarządanego efektu.
-
-Wykorzystując program OpenCode @opencode zadawałem LLM'owi następujące zadanie:
+Wykorzystałem w tym celu środowisko programistyczne oparte o LLM'y#footnote["Large Language Model" - "Duży Model Językowy", czyli model uczenia maszynowego który posługuje się naturalnym językiem.] "OpenCode" @opencode, a w nim modele "DeepSeek V4.1 Flash" @deepseekai2026deepseekv41flash oraz "GLM-5.3-Flash" @glm5team2026glm5vibecodingagentic, z racji na ich niski koszt i prędkość. Otrzymywały one następujące zadanie:
 
 #[
   #set par(first-line-indent: 0pt)
 
   > "Do tego komputera podłączony jest miernik _XYZ_, który obecnie odczytuje _ABC_. Skomunikuj się z nim oraz napisz jego implementacje w quadrupole. (@rys-oc-qp-ut61-1)
 
-  LLM następnie wyszukiwał dokumentacjie producenta (lub wręcz samemu dekodował komunikaty USB jeśli jej nie znalazł - @rys-oc-qp-ut61-2), pisał implementacje na wzór już istniejących, oraz sprawdzał, czy poprawnie odczytuje ona spodziewane "_ABC_".
+  LLM następnie wyszukiwał dokumentacjie producenta (lub wręcz samemu dekodował komunikaty USB jeśli jej nie znalazł - @rys-oc-qp-ut61-2), pisał implementacje na wzór już istniejących, oraz uruchamiał napisany kod i sprawdzał, czy poprawnie odczytuje spodziewane "_ABC_".
 ]
+
+Po wykonaniu zadania sprawdzałem wygenerowany kod i jego działanie - w znacznej więksozści przypadków nie wymagał poprawek.
+
 #figure(terminal(read("images/oc-qp-ut61-1.txt"), font-size: terminal-oc-font-size), kind: image, caption: [Zapytanie o implementacje komunikacji z miernikiem UT61E+ w quadrupole.]) <rys-oc-qp-ut61-1>,
 
 #figure(
@@ -405,7 +406,20 @@ Model uchwytu, tak samo jak obudowy silnika, w całości zaprojektowałem w Onsh
 
 ==== Kod sterownika
 
-Analogicznie jak w przypadku obsługi mierników w quadrupole, cały kod do sterownika został napisany przez LLM'a. W zapytaniu wyjaśniłem dokładnie, jaka jest rola sterownika, w jakim środowisku pracuje, i na jakich jego funkcjach mi zależy (@rys-oc-kretacz). Wskazałem również swoje notatki na komputerze z obsługi próżniomierza. W ciągu 30 sekund LLM napisał klarowny kod który spełniał wszystkie założenia.
+Analogicznie jak w przypadku obsługi mierników w quadrupole, cały kod do sterownika został napisany przez LLM'a - tym razem wykorzystałem większy model "Claude Sonnet 5.5" @anthropic2026sonnet55 z racji na jego wysokie wyniki w testach naukowych @openrouter2026compare_sonnet55_v41flash. W zapytaniu (@rys-oc-kretacz) wyszczególniłem:
+- docelowy mikrokontroler (Arduino Nano)
+- przyżądy, z którymi sterownik będzie pracował:
+  - komora próżniowa z zaworem
+  - sterownik silnika krokowego
+  - próżniomierz i jego sygnał wyjściowy
+- notatki z wcześniejszymi obliczeniami dla próżniomierza
+- wymagane tryby działania, sterowane przez USB:
+  - ręczny, podając stopnie obrotu zaworu
+  - automatyczny, stabilizujący do ciśnienia
+  - automatyczny, stabilizujący do przepływu
+- odczyt ciśnienia i przepływu po USB.
+
+W otrzymanym kodzie dostosowałem prędkości obrotów silnika, oraz parametry PID do rzeczywistych warunków.
 
 #figure(
   terminal(read("images/oc-kretacz-1-2.txt"), font-size: 8.7pt),
@@ -413,7 +427,7 @@ Analogicznie jak w przypadku obsługi mierników w quadrupole, cały kod do ster
   caption: [Zapytanie do OpenCode o sterownik do automatycznej kontroli zaworu, oraz odpowiedź LLM'a z opisem funkcji i instrukcjami użycia.],
 ) <rys-oc-kretacz>
 
-Analogicznie jak z profesjonalnymi miernikami, poprosiłem LLM'a o zaimplementowanie obsługi sterownika zaworu w quadrupole (@rys-oc-qp-kretacz).
+Analogicznie jak z profesjonalnymi miernikami, poprosiłem LLM'a o zaimplementowanie obsługi sterownika zaworu w quadrupole (@rys-oc-qp-kretacz) - zadawania docelowego ciśnienia oraz jego odczytu.
 
 #figure(
   terminal(read("images/oc-qp-kretacz-1.txt"), font-size: terminal-oc-font-size),
