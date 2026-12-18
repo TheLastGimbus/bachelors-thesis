@@ -157,7 +157,16 @@ Osiągają ciąg 0.1 - 20 #mN i jedne z najwyższych impulsów właściwych - 50
 
 Przykładem zastosowania jest wspomniany wcześniej Beihangkongshi-1, którego silnik NPT30-I2 był pierwszym elektrycznym napędem zasilanym jodem na orbicie @rafalskyi2021iodine. Dla tej pracy istotna jest jeszcze jedna zaleta: skoro jonizacja i przyspieszanie są rozdzielone, prędkość wyrzutu wynika wprost z napięcia siatek, więc ciąg da się wyliczyć z prostych pomiarów elektrycznych @nasaSoa2026. Silnik będący tematem tej pracy jest silnikiem dokładnie tego typu, wykonanym w technologii MEMS. Przykładowy silnik tego typu pokazuje @rys-git.
 
-#rys("images/git.jpg", [Przykładowy silnik GIT firmy ThrustMe @thrustmeNpt30.], width: 7cm) <rys-git>
+#let h = 5cm
+#grid(
+  columns: 2,
+  [#rys(
+    "images/Electrostatic_ion_thruster-en.svg",
+    [Schemat silnika GIT @raisanen_electrostatic_ion_thruster.],
+    height: h,
+  ) <rys-git-schemat>],
+  [#rys("images/git.jpg", [Przykładowy silnik GIT firmy ThrustMe @thrustmeNpt30.], height: h)<rys-git>],
+)
 
 
 ==== Hall effect thrusters (HET)
@@ -166,7 +175,12 @@ Silniki z efektem Halla działają na podobnej zasadzie co GIT, ale ale zamiast 
 
 To najliczniej latający napęd elektryczny w kosmosie - napędza konstelacje Starlink i OneWeb @nasaSoa2026. Na nano-satelitach praktycznie się jednak nie pojawia - najmniejszy silnik Halla, który poleciał (BHT-200), wymagał aż 250 W. Przez swoją zasade działania są też trudne w miniaturyzacji @moskovitz2026lowpower. Przykładowy model na @rys-hall.
 
-#rys("images/hall.jpg", [Przykładowy silnika Halla firmy SETS @hallThrusterSt100.], width: 7cm) <rys-hall>
+#let h = 5cm
+#grid(
+  columns: 2,
+  [#rys("images/hall-thruster-diagram.jpg", [Schemat silnika HET @staack_wfm_hall_thruster.], height: h)<rys-hall-schemat>],
+  [#rys("images/hall.jpg", [Przykładowy silnika Halla firmy SETS @hallThrusterSt100.], height: h) <rys-hall>],
+)
 
 
 ==== Electro-spray
@@ -177,11 +191,16 @@ Osiągają ciąg 20 #uN - 20 #mN i impuls właściwy 225 - 3000 s @nasaSoa2026. 
 
 Pokrewna odmiana na ciekłym metalu ("_FEEP_") jest najczęściej latającym napędem elektrycznym w klasie nano-satelitów - 194 systemy firmy Enpulsion poleciały na 79 satelitach @enpulsionHeritage.
 
-#rys(
-  "images/electrospray.jpg",
-  [Małe silniki elektrosprej testowane przez badaczy z MIT @electrosprayMitNews.],
-  width: 7cm,
-) <rys-electrospray>
+#let h = 7cm
+#grid(
+  columns: (45%, 55%),
+  [#rys("images/spray-diagram.jpg", [Schemat silnika elektrosprej @ackerman2015ion.], height: h)<rys-electrospray-schemat> ],
+  [#rys(
+    "images/electrospray.jpg",
+    [Małe silniki elektrosprej testowane przez badaczy z MIT @electrosprayMitNews.],
+    height: h,
+  ) <rys-electrospray>],
+)
 
 
 = Silnik MEMS i cel pracy
@@ -306,7 +325,11 @@ Okazało się, że w laboratorium dostrzeżono już ten problem, i powstało opr
 
 W quadrupole'u nie było obsługi mierników z których korzystałem, dlatego zacząłem je impolementować we własnej kopii programu @quadrupoleFork.
 
-#rys("images/quadrupole-ss.png", [Program quadrupole połączony z przepływomierzem Alicat.], width: 12cm) <rys-quadrupole>
+#rys(
+  "images/quadrupole-ss.png",
+  [Program quadrupole połączony z przepływomierzem Alicat.],
+  width: 12cm,
+) <rys-quadrupole>
 
 ==== Wykorzystanie sztucznej inteligencji do implementacji
 
@@ -721,10 +744,6 @@ Po przeliczeniu każdego z punków pomiarowych na prędkość jonów i otrzymywa
 #ciag-wykres-gestosci(a, width: 12cm, height: 6cm) <wykres-ciag-gestosc>
 
 Korzystając z pełnego wzoru, ciąg silnika to #underline($T = #calc.round(a.ciag * 1e6, digits: 3) uN$). Moc silnika wynosiła w tym przypadku $P = #a.m.u-a "V" * #calc.round(a.i-a * 1e6, digits: 0) uAmp = #calc.round(a.moc * 1e3) "mW"$, a więc sprawność silnika to #underline($eta = T/P = #calc.round((a.ciag * 1e6) / a.moc, digits: 3) uN/W$).
-
-
-== Wnioski z pomiarów
-
 
 
 = Wnioski ogólne i podsumowanie
