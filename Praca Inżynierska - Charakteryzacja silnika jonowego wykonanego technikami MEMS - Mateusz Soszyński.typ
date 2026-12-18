@@ -755,6 +755,22 @@ Ponieważ trzeba policzyć indywidualnie ilość jonów o danej prędkości, uż
 $ T = integral (d I)/(d U) sqrt((2 m U)/e) d U approx sum_k Delta I_k sqrt(frac(2 m U_k, e)) $
 
 
+=== Obliczenia impulsu właściwego
+
+Impuls właściwy to ciąg przypadający na ciężar paliwa zużywanego w ciągu sekundy:
+
+$ I_"sp" = T / (dot(m)_"gaz" * g_0) $
+Gdzie:
+- $T$ - ciąg [N],
+- $dot(m)_"gaz"$ - masa gazu doprowadzanego do silnika [kg/s],
+- $g_0$ - przyspieszenie ziemskie (9,81 m/s²).
+
+Przepływ w sccm przelicza się na masę mnożąc go przez gęstość gazu $rho$:
+
+$ dot(m)_"gaz" = Q * rho $
+
+Przykładowo gęstość azotu w 25 °C i pod ciśnieniem 1 atm to $rho = #fmt-pl(gasDensities.n2, digits: 3) "kg/m"^3 = #fmt-pl(gasDensities.n2, digits: 3) "mg/cm"^3$, więc 1 sccm ($1 "cm"^3$ na minutę) to #fmt-pl(gasDensities.n2, digits: 3) mg na minutę, czyli #fmt-sci(gasDensities.n2 / 60 * 1e-6) kg/s.
+
 === Pomiary
 
 Pomiar ciągu wykonałem w warunkach, w których silnik pracował jak dotąd z największą mocą - napięcie anody 1000 V, anty-katody -90 V, oraz duży przepływ 0,842 sccm.
@@ -769,7 +785,46 @@ Po przeliczeniu każdego z punków pomiarowych na prędkość jonów i otrzymywa
 
 #ciag-wykres-gestosci(a, width: 12cm, height: 6cm) <wykres-ciag-gestosc>
 
+*Ciąg*
+
 Korzystając z pełnego wzoru, ciąg silnika to #underline($T = #calc.round(a.ciag * 1e6, digits: 3) uN$). Moc silnika wynosiła w tym przypadku $P = #a.m.u-a "V" * #calc.round(a.i-a * 1e6, digits: 0) uAmp = #calc.round(a.moc * 1e3) "mW"$, a więc sprawność silnika to #underline($eta = T/P = #calc.round((a.ciag * 1e6) / a.moc, digits: 3) uN/W$).
+
+*Impuls właściwy*
+
+#let g0 = 9.80665
+#let mdot-gaz = a.przeplyw * gasDensities.at(a.m.gaz) / 60 * 1e-6 // sccm * mg/cm3 -> kg/s
+#let mdot-jon = a.di-wiazki / elementaryCharge * a.masa
+#let isp = a.ciag / (mdot-gaz * g0)
+
+$
+  dot(m)_"gaz" = #fmt-pl(a.przeplyw, digits: 3) "cm"^3"/min" * #fmt-pl(gasDensities.at(a.m.gaz), digits: 3) "mg/cm"^3
+  = #fmt-pl(a.przeplyw * gasDensities.at(a.m.gaz), digits: 3) "mg/min"
+  = #fmt-sci(mdot-gaz) "kg/s"
+$
+
+$
+  I_"sp" = T / (dot(m)_"gaz" * g_0)
+  = (#fmt-sci(a.ciag) "N") / (#fmt-sci(mdot-gaz) "kg/s" * #fmt-pl(g0, digits: 2) "m/s"^2)
+  = #underline($#fmt-pl(isp, digits: 1) "s"$)
+$
+
+To bardzo mało w porównaniu z klasycznymi silnikami jonowymi (500 - 3000 s). Żeby sprawdzić dlaczego, policzmy ile z tego gazu faktycznie wylatuje jako jony:
+
+$
+  dot(m)_"jon" = (Delta I) / e * m
+  = (#fmt-pl(a.di-wiazki * 1e6, digits: 1) "µA") / (#fmt-sci(elementaryCharge) "C") * #fmt-sci(a.masa) "kg"
+  = #fmt-sci(mdot-jon) "kg/s"
+$
+
+Jest to tylko #fmt-pl(mdot-jon / mdot-gaz * 100, digits: 2)% masy dopływającego gazu - reszta jest niezjonizowana i ulatnia się bez udziału w ciągu. Gdyby liczyć impuls właściwy tylko z jonów, wyszłoby:
+
+$
+  I_"sp,jon" = T / (dot(m)_"jon" * g_0)
+  = (#fmt-sci(a.ciag) "N") / (#fmt-sci(mdot-jon) "kg/s" * #fmt-pl(g0, digits: 2) "m/s"^2)
+  = #fmt-pl(a.ciag / (mdot-jon * g0), digits: 0) "s"
+$
+
+Tyle osiągnąłby silnik, który zamienia na jony cały gaz. Poprawa sprawności jonizacji jest więc głównym sposobem na zwiększenie impulsu właściwego.
 
 
 = Wnioski ogólne i podsumowanie
