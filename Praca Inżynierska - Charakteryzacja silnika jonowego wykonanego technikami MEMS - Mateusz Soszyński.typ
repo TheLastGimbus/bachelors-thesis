@@ -216,15 +216,15 @@ Ponieważ projekt jest w bardzo wczesnej fazie, większość mojej pracy polega�
 
 = Materiały i metody
 
-Przeprowadzenie charakteryzacji silnika wymagało od nas wpierw przygotowania stanowiska pomiarowego. Większość standardowych przyrządów była dostępna na miejscu, jednak żeby z nimi pracować, musiałem opracować autorskie rozwiązania:
-- obudowę silnika, drukowaną w 3D
-- oprogramowanie do zbierania pomiarów z mierników
-- automatyczną kontrole zaworu komory próżniowej
+Przeprowadzenie charakteryzacji silnika wymagało przygotowania stanowiska pomiarowego (@rys-stanowisko, @rys-stanowisko-zdjecie), zdolnego odtworzyć warunki kosmiczne i zasilać silnik. Przypada na to:
+- komora próżniowa,
+- zasilacz wysokonapięciowy,
+- aparatura pomiarowa.
 
-
-== Stanowisko pomiarowe
-
-Nasze stanowisko znajdowało się w budynku M6-bis na ul. Długiej. Jego budowę przedstawia schemat blokowy na @rys-stanowisko, a wygląd - zdjęcie na @rys-stanowisko-zdjecie.
+Większość standardowych przyrządów była dostępna na miejscu, jednak żeby wpisać w nie silnik, musiałem opracować autorskie rozwiązania:
+- obudowę silnika, drukowaną w 3D,
+- oprogramowanie do zbierania pomiarów z mierników,
+- automatyczną kontrole zaworu komory próżniowej.
 
 // > slop: Silnik znajduje się wewnątrz komory próżniowej, która jest cały czas odpompowywana pompą próżniową. Ciśnienie w komorze mierzy próżniomierz, a gaz roboczy (azot lub powietrze) trafia do silnika ze źródła gazu przez zawór iglicowy. Zawór obraca silnik krokowy, sterowany przez Arduino - to ono odczytuje sygnał z próżniomierza i utrzymuje zadany przepływ (rozdział o automatycznej kontroli zaworu).
 //
@@ -239,7 +239,7 @@ Nasze stanowisko znajdowało się w budynku M6-bis na ul. Długiej. Jego budowę
 
 #rys-oznaczony(
   "images/stanowisko.jpg",
-  "Całe stanowisko pomiarowe",
+  [Stanowisko pomiarowe:],
   (
     (x: 50%, y: 45%, opis: "Komora próżniowa"),
     (x: 9%, y: 53%, opis: "Próżniomierz"),
@@ -251,7 +251,7 @@ Nasze stanowisko znajdowało się w budynku M6-bis na ul. Długiej. Jego budowę
   ),
 ) <rys-stanowisko-zdjecie>
 
-=== Obudowa silnika
+== Obudowa silnika
 
 Aby umieścić silnik w komorze próżniowej oraz przeprowadzać na nim eksperymenty, konieczne było zaprojektowanie obudowy, która:
 - zmieści się w wąskiej tubie komory
@@ -296,9 +296,9 @@ Drugim powodem wykorzystania drukarki żywicznej jest fakt, że w wydruku nie b�
 
 Cały model wykonałem w programie Onshape @onshape.
 
-=== Urządzenia do pomiarów i ich automatyzacja
+== Urządzenia do pomiarów i ich automatyzacja
 
-==== Wspólne oprogramowanie - "quadrupole"
+=== Wspólne oprogramowanie - "quadrupole"
 
 Przeprowadzanie pomiarów na silniku wymaga powiązania odczytów z wielu urządzeń (często różnych marek) - napięcie głównego zasilacza, prąd przepływający przez silnik, czy ciśnienie w komorze. Większosć nowoczesnych przyżądów posiada jakiś rodzaj interfejsu z komputerem i dedykowane oprogramowanie - interfejsy te różnią się, jednak są stosunkowo proste.
 
@@ -334,7 +334,7 @@ Wykorzystując program OpenCode @opencode zadawałem LLM'owi następujące zadan
   caption: [LLM samodzielnie odkodowujący protokół komunikacji z miernikiem.],
 ) <rys-oc-qp-ut61-2>
 
-==== Próżniomierz jako alternatywa dla przepływomierza
+=== Próżniomierz jako alternatywa dla przepływomierza
 
 Początkowo, do pomiaru przepływu gazu używaliśmy przepływomierza "Alicat Mass Flow Meter M". Okazało się jednak, że zakresy w których poprawnie pracuje (>0,5 sccm) nie wystarczają dla przepływów na których chcemy testować silnik ($0.1 ~ 1.0 sccm$).
 
@@ -371,7 +371,7 @@ $ y["mg/s"] = f(x["Pa"]) = -81.755 * x^3 + 12.655 * x^2 + 0.29 * x + 2.17 * 10^(
 
 a następnie przeliczając mg/s na sccm.
 
-=== Automatyczna kontrola zaworu
+== Automatyczna kontrola zaworu
 
 Przepływ gazu do silnika regulowany jest zaworem iglicowym. W celu uzyskania żądanego przepływu w teorii wystarczyłoby więc nastawić pokrętło w miejsce, w którym przepływomierz/próżniomierz wskaże dany pomiar.
 
