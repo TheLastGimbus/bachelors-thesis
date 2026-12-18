@@ -345,10 +345,6 @@ Drugim powodem wykorzystania drukarki żywicznej jest fakt, że w wydruku nie b�
   caption: [Wydrukowana obudowa na płytce PCB.],
 ) <rys-obudowa-druk>
 
-// > bardzo z dupy zdanie które nie wiem gdzie indziej wepchnąć xd a myśle że powinno sie pojawić, chociażby żeby klepać cytowania
-
-Cały model wykonałem w programie Onshape @onshape.
-
 == Urządzenia do pomiarów i ich automatyzacja
 
 === Wspólne oprogramowanie - "quadrupole"
@@ -453,10 +449,7 @@ Analogicznie jak w przypadku obudowy silnika, w pierwszej kolejności zamodelowa
   (x: 55%, y: 30%, opis: "nakładka utrzymująca silnik"),
 )) <rys-kretacz-model>
 
-
-// > tu tak samo z dupy zdanie jak z obudową. może też w jakimś ogólnikowym rozdziale o "używanych narzędziach" będzie to?
-
-Model uchwytu, tak samo jak obudowy silnika, w całości zaprojektowałem w Onshape @onshape. Wydrukowałem go na własnej drukarce Prusa Mini, ponieważ wydruk FDM jest szybszy i wytrzymalszy od żywicznego (@rys-kretacz-irl).
+Model uchwytu wydrukowałem na własnej drukarce Prusa Mini, ponieważ wydruk FDM jest szybszy i wytrzymalszy od żywicznego (@rys-kretacz-irl).
 
 #rys-oznaczony("images/kretacz/irl.jpg", [Wydrukowana konstrukcja zamontowana na zaworze.], radius: 8pt, width: 11cm, (
   (x: 10%, y: 20%, opis: "komora próżniowa"),
