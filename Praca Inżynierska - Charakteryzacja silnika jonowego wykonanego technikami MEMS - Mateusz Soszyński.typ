@@ -829,6 +829,14 @@ Tyle osiągnąłby silnik, który zamienia na jony cały gaz. Poprawa sprawnośc
 
 = Wnioski ogólne i podsumowanie
 
+== Ciąg i sprawność
+
+Pomiary wykazały, że silnik generuje ciąg rzędu 1 #uN, używając przy tym \~1 W. Porównując to z dzisiejszymi konstrukcjami (@wykres-rodziny), widać, że jest to obszar zajmowany przez silniki typu elektrosprej. Może więc okazać się użytecznym, ponieważ nie niesie za sobą ryzyka osiadania kropelek cieczy, jak w silnikach elektrosprej.
+
+W kolejnych eksperymentach możemy sprawdzić minimalne i maksymalne granice silnika - zarówno jeśli chodzi o pobór mocy, jak i przepływ gazu. Szeroki zakres mocy pozwalałby stosować go w różnych warunkach, i skalach satelit.
+
+Widać natomiast, że przez małą sprawność wyraźnie odstaje od lini na której leży większość silników. Może być to częściowo powodowane prez bardzo niski stopień jonizacji gazu (#fmt-pl(mdot-jon / mdot-gaz * 100, digits: 2)%). Ten natomiast możnaby poprawić np. dodając kanaliki które doprowadzałyby gaz bezpośrednio do otworów w elektrodach, zamiast pozwalać mu swobodnie dryfować między nimi.
+
 // Punkty danych: (x: moc [W], y: ciąg [mN]) - źródła w tabeli @tab-rodziny.
 #let bigMark = 6pt
 #let rodziny = (
@@ -839,11 +847,7 @@ Tyle osiągnąłby silnik, który zamienia na jony cały gaz. Poprawa sprawnośc
 )
 
 #figure(
-  caption: [
-    Ciąg w funkcji mocy elektrycznej dla przedstawicieli głównych rodzin napędów elektrycznych
-    (punkty danych i źródła: @tab-rodziny) oraz zmierzony punkt pracy silnika
-    z niniejszej pracy (pomarańczowy krzyżyk). Obie osie logarytmiczne.
-  ],
+  caption: [Porównanie sprawności badanego silnika na tle trzech rodzin napędów (źródła danych: @tab-rodziny).],
   graph(
     none,
     rodziny,
@@ -854,11 +858,37 @@ Tyle osiągnąłby silnik, który zamienia na jony cały gaz. Poprawa sprawnośc
     xlabel: [Moc elektryczna [W]],
     ylabel: [Ciąg [mN]],
     legend-pos: top + left,
-    width: 12cm,
-    height: 9cm,
+    width: 10cm,
+    height: 8cm,
   ),
 ) <wykres-rodziny>
 
+== Wykorzystanie LLM'ów w laboratorium
+
+Praca w laboratorium wiąże się z nieustannym rozwiązywaniem problemów, często na kreatywne sposoby. LLM'y okazały się być szczególnie pomocne w pisaniu drobnych, niszowych dla mojej pracy programów. Taką niszą jest przykładowo oprogramowanie mierników: te dostarczane przez producenta mają szereg funkcji, ale obsługują tylko własne produkty. Do mojej pracy potrzebne było tylko zapisywanie odczytów, ale z różnych przyżądów.
+
+Wykorzystanie LLM'ów znacznie przyśpieszyło pracę i pomogło mi skupić się na ważniejszych aspektach.
+
+== Ograniczenia
+
+Najwolniejszym etapem pracy było zaprojektowanie i wydrukowanie obudowy silnika. Konieczność idealnego dopasowania elementów połączona z długim czasem wydruku na drukarce Asiga spowodowały, że iterowanie kolejnych rozwiązań było bardzo problematyczne, a jednocześnie blokowało dalszą prace.
+
+
+== Dalsza praca nad projektem
+
+Pomiary wykazały, że silnik nie cechuje się jeszcze wydajnością w skali przemysłu, ale ma do tego potencjał - warto więc kontynuować nad nim pracę. Z pewnością się tego podejme, ponieważ dotychczas praca nad nim pozwoliła mi:
+- zyskać nową wiedze w dziedzinie zastosowań kosmicznych,
+- doświadczyć pracy w laboratorium badawczym,
+- wykorzystać w praktyce umiejętności nabyte na studiach.
+
+Dalsze badania które można przeprowadzić nad silnikiem to przykładowo:
+- poprawienie dopływu gazu do otworów w elektrodach
+- przetestowanie wydajności z różnymi gazami
+- przystosowanie oprogramowania i aparatury do autonomicznego przeprowadzania eksperymentów.
+
+== Podziękowania
+
+Biorąc pod uwage całość mojej pracy w laboratorium, chciałbym serdecznie podziękować mojemu opiekunowi dr inż. Piotrowi Szyszce, oraz wszystkim pracownikom i doktorantom Katedry Mikrosystemów za _szczególną_ otwartośc i pomocność podczas wdrażania się w prace w laboratorium oraz rozwiązywania wszelakich problemów napotkanych na drodze.
 
 
 = Dodatki

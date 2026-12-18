@@ -6,4 +6,5 @@ to są notatki co trzeba sprawdzić w pracy:
 - w finalnym pdf'ie wszystkie liczby muszą mieć polski przecinek zamiast kropki we float'ach
 - jednolite użycie wyrażenia "nano-satelity" a nie razem "nanosatelity"
 - cubesat razem
+- wszystkie obrazki muszą gdzieś być odniesione
 - 
