@@ -119,7 +119,7 @@
     blok((2, 0), [głowica \ próżniomierza], name: <glowica>, fill: kol-pomiar),
     blok((2, 1), [sonda (5)], name: <sonda>, fill: kol-el),
     blok((2, 2), [siatka (4) \ _połączona z masą_], name: <siatka>, fill: kol-el),
-    blok((2, 3), [anty-katoda (3)], name: <antykatoda>, fill: kol-el),
+    blok((2, 3), [antykatoda (3)], name: <antykatoda>, fill: kol-el),
     blok((2, 4), [anoda (2)], name: <anoda>, fill: kol-el),
     blok((2, 5), [katoda (1) \ _połączona z masą_], name: <katoda>, fill: kol-el),
     blok((2, 6), [magnes (6)], name: <magnes>, fill: kol-el),
