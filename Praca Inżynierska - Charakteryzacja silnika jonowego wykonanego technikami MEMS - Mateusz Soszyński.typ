@@ -35,17 +35,25 @@
   2026,
 )
 
-#heading(numbering: none)[Wstęp]
-Streszczenie pracy.
+#heading(numbering: none)[Streszczenie]
+Rozwój małych satelitów stwarza zapotrzebowanie na zminiaturyzowane układy napędowe, które umożliwiają manewrowanie przy ograniczonej dostępnej przestrzeni i mocy. Odpowiedzią na te potrzeby ma być badany w pracy prototypowy silnik jonowy wykonany technikami MEMS. Wykorzystuje on pułapkę elektronową do jonizacji gazu oraz ekstrakcję jonów do wytwarzania ciągu.
 
-*Słowa kluczowe:* silnik jonowy, MEMS
+Celem pracy była charakteryzacja silnika. Ze względu na prototypowy charakter konstrukcji istotną jej częścią było przygotowanie stanowiska próżniowego oraz rozwiązań umożliwiających pomiary i kontrolę warunków pracy. Przeprowadzono badania parametrów elektrycznych i generowanego ciągu, uwzględniając wpływ wybranych warunków pracy silnika.
+
+Przeprowadzone badania pozwoliły określić wybrane właściwości silnika oraz zidentyfikować ograniczenia jego obecnej konstrukcji. Uzyskane wyniki stanowią punkt wyjścia do dalszych pomiarów i prac nad poprawą wykorzystania gazu roboczego. Przygotowane stanowisko umożliwia prowadzenie dalszych badań prototypu.
+
+*Słowa kluczowe:* silnik jonowy, MEMS, napęd kosmiczny, charakteryzacja, ciąg, próżnia, jonizacja, przepływ gazu
 
 #pagebreak()
 
 #heading(numbering: none)[Abstract]
-Abstract of the thesis.
+The development of small satellites creates a demand for miniaturized propulsion systems capable of maneuvering within limited space and power constraints. The prototype ion thruster fabricated using MEMS techniques and studied in this thesis is intended to address these needs. It uses an electron trap to ionize gas and extracts the resulting ions to generate thrust.
 
-*Keywords:* ion thruster, MEMS
+The aim of this thesis was to characterize the thruster. Due to the prototype nature of the design, an important part of the work was the preparation of a vacuum test setup and solutions for measurement and control of operating conditions. The thruster's electrical parameters and generated thrust were investigated, taking into account the influence of selected operating conditions.
+
+The study made it possible to determine selected characteristics of the thruster and identify limitations of its current design. The results provide a starting point for further measurements and work on improving propellant utilization. The test setup enables further investigation of the prototype.
+
+*Keywords:* ion thruster, MEMS, spacecraft propulsion, characterization, thrust, vacuum, ionization, gas flow
 
 #pagebreak()
 
