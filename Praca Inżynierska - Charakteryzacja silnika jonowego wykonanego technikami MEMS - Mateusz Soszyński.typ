@@ -243,9 +243,14 @@ Sama jego konstrukcja jest nieskomplikowana - składa się na 3 równoległe pł
   image("images/katoda.svg"), image("images/anoda.svg"), image("images/anty-katoda.svg"),
 )) <rys-elektrody>
 
-Podczas pracy wylatujące z silnika jony tworzą plazme, która świeci na niebiesko (@rys-plazma).
+Podczas pracy wylatujące z silnika jony tworzą plazme, która świeci na niebiesko (@rys-plazma). Skale rozmiaru silnika widać na @rys-mems-lapa.
 
-#rys("images/iron-man.jpg", [Silnik świecący plazmą podczas pracy.], width: 10cm) <rys-plazma>
+#let h = 4.5cm
+#grid(
+  columns: (70%, 30%),
+  [#rys("images/iron-man.jpg", [Silnik świecący plazmą podczas pracy.], height: h) <rys-plazma>],
+  [#rys("images/mems-w-lapie.jpg", [Silnik w dłoni.], height: h) <rys-mems-lapa>],
+)
 
 *Cel pracy*
 
