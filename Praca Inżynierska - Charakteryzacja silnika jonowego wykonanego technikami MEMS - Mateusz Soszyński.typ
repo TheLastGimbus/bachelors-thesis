@@ -7,6 +7,7 @@
 // UWAGA: ta sama wersja co w Lilaqu (0.6.0) - zero trzyma ustawienia w globalnym stanie
 // "num-state", więc obie paczki muszą używać jednej instancji. Więcej w graphs.typ.
 #import "@preview/zero:0.6.1": num
+#import "@preview/wrap-it:0.1.1": wrap-content
 
 #show: thesis
 
@@ -112,16 +113,16 @@ Mimo ogromu przestrzeni na orbicie ziemi, unikanie kolizji może być konieczne 
 
 *Deorbitacja końca misji*
 
-Wraz z rosnącą ilością satelit na orbicie pojawia się konieczność kontroli ich deorbitacji - w 2022 roku Amerykańska komisja FCC narzuciła zasade o obowiązkowej deorbitacji satelity do 5 lat po zakończeniu jej misji @fcc2022deorbit. Dla satelit bez napędu jest to wyzwanie - "Jak się zdeorbitować, kiedy nie ma nad tym kontroli?". *Muszą* więc tak modelować ich trajektorie, żeby same mimowolnie opadały niżej.
-
-Kontrola nad deorbitacją umożliwiłaby więc planowanie dłuższych misji nanosatelit.
+Wraz z rosnącą ilością satelit na orbicie pojawia się konieczność kontroli ich deorbitacji - w 2022 roku Amerykańska komisja FCC narzuciła zasade o obowiązkowej deorbitacji satelity do 5 lat po zakończeniu jej misji @fcc2022deorbit. Dla satelit bez napędu jest to wyzwanie - "Jak się zdeorbitować, kiedy nie ma nad tym kontroli?". *Muszą* więc tak modelować ich trajektorie, żeby same mimowolnie opadały niżej. Kontrola nad deorbitacją umożliwiłaby więc planowanie dłuższych misji nanosatelit.
 
 
 *Misje poza niską orbitą ziemi*
 
-Znaczna większość misji nanosatelit jest na niskiej orbicie ziemskiej, ale zaczyna się dostrzegać ich potencjał na dalsze odległości - w 2018 roku satelita MarCO #footnote[Mars Cube One - nazwa wprost mówi, że jest to pierwszy _cubesat_ lecący na marsa.] (@rys-marco) wykonał z sukcesem pierwszą misje nanosatelity na marsie @jpl2018marco. Przy takich odległościach, napęd do korekcji trajektorii jest obowiązkowy.
+#let marcoText = par[Znaczna większość misji nanosatelit jest na niskiej orbicie ziemskiej, ale zaczyna się dostrzegać ich potencjał na dalsze odległości - w 2018 roku satelita MarCO #footnote[Mars Cube One - nazwa wprost mówi, że jest to pierwszy _cubesat_ lecący na marsa.] (@rys-marco) wykonał z sukcesem pierwszą misje nanosatelity na marsie @jpl2018marco. Przy takich odległościach, napęd do korekcji trajektorii jest obowiązkowy.]
 
-#rys("images/marco.jpg", [Satelita Mars Cube One @jpl2018marco.], width: 9cm) <rys-marco>
+#let marcoImg = [#rys("images/marco.jpg", [Satelita Mars Cube One @jpl2018marco.], width: 6cm) <rys-marco>]
+
+#wrap-content(marcoImg, marcoText, align: bottom + right)
 
 
 == Technologie silników
@@ -178,7 +179,11 @@ To najliczniej latający napęd elektryczny w kosmosie - napędza konstelacje St
 #let h = 5cm
 #grid(
   columns: 2,
-  [#rys("images/hall-thruster-diagram.jpg", [Schemat silnika HET @staack_wfm_hall_thruster.], height: h)<rys-hall-schemat>],
+  [#rys(
+    "images/hall-thruster-diagram.jpg",
+    [Schemat silnika HET @staack_wfm_hall_thruster.],
+    height: h,
+  )<rys-hall-schemat>],
   [#rys("images/hall.jpg", [Przykładowy silnika Halla firmy SETS @hallThrusterSt100.], height: h) <rys-hall>],
 )
 
@@ -194,7 +199,11 @@ Pokrewna odmiana na ciekłym metalu ("_FEEP_") jest najczęściej latającym nap
 #let h = 7cm
 #grid(
   columns: (45%, 55%),
-  [#rys("images/spray-diagram.jpg", [Schemat silnika elektrosprej @ackerman2015ion.], height: h)<rys-electrospray-schemat> ],
+  [#rys(
+    "images/spray-diagram.jpg",
+    [Schemat silnika elektrosprej @ackerman2015ion.],
+    height: h,
+  )<rys-electrospray-schemat> ],
   [#rys(
     "images/electrospray.jpg",
     [Małe silniki elektrosprej testowane przez badaczy z MIT @electrosprayMitNews.],
