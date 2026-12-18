@@ -214,12 +214,18 @@ Pokrewna odmiana na ciekłym metalu ("_FEEP_") jest najczęściej latającym nap
 
 = Silnik MEMS i cel pracy
 
-STRUKTURA PUŁAPKI ELEKTRONOWEJ BAZUJĄCA NA KONSTRUKCJI PUŁAPKI PENNINGA
+// STRUKTURA PUŁAPKI ELEKTRONOWEJ BAZUJĄCA NA KONSTRUKCJI PUŁAPKI PENNINGA
 
-Znajdź sobie:
-- jak działają pompy jonowe
+// Znajdź sobie:
+// - jak działają pompy jonowe
 
-Silnik działa na zasadzie ekstrakcji jonów przez siatkę po zjonizowaniu gazu przez wyładowanie typu Penninga. Sama jego konstrukcja jest nieskomplikowana - składa się na 3 równoległe płytki krzemowe, magnes, i kanalik doprowadzający gaz. Na @rys-konstrukcja-silnika widać również elektrody 4 i 5 - wychwytują one jony wyrzucone przez silnik, aby później dało się zmierzyć generowany przez niego ciąg.
+Odpowiedzią na brak małych silników GIT jest zaprojektowany przez dr inż. Piotra Szyszkę prototypowy silnik jonowy MEMS - działa on na podobnej zasadzie co silniki GIT, jednak rozmiarem i mocą konkuruje z silnikami elektrosprej.
+
+Silnik działa na zasadzie ekstrakcji jonów przez apertury po zjonizowaniu gazu w pupłapce elektronowej, bazującej na konstrukcji pułapki Penninga (@rys-sym).
+
+#rys("images/mems-symulacja-1.jpg", [Symulacja działania silnika.], width: 12cm) <rys-sym>
+
+Sama jego konstrukcja jest nieskomplikowana - składa się na 3 równoległe płytki krzemowe, magnes, i kanalik doprowadzający gaz. Na @rys-konstrukcja-silnika widać również elektrode 5 - służy ona do pomiaru ciągu silnika poprzez wychwytywanie jonów. Siatka przed elektrodą (4) wyłapuje latające elektrony aby nie zakłucały pomiaru. Geometrię poszczególnych płytek elektrod przedstawia @rys-elektrody.
 
 #rys-oznaczony("images/3d-enc/pic-all-zoom.jpg", [Konstrukcja silnika:], radius: 7pt, width: 11cm, (
   (x: 75%, y: 60%, opis: "katoda"),
@@ -230,7 +236,6 @@ Silnik działa na zasadzie ekstrakcji jonów przez siatkę po zjonizowaniu gazu 
   (x: 55%, y: 75%, opis: "miejsce na magnes."),
 )) <rys-konstrukcja-silnika>,
 
-Geometrię poszczególnych płytek elektrod przedstawia @rys-elektrody.
 
 #figure(caption: [Obrys elektrod silnika - kolejno katoda, anoda, i anty-katoda.], grid(
   gutter: 2cm,
@@ -238,9 +243,16 @@ Geometrię poszczególnych płytek elektrod przedstawia @rys-elektrody.
   image("images/katoda.svg"), image("images/anoda.svg"), image("images/anty-katoda.svg"),
 )) <rys-elektrody>
 
-Celem mojej pracy jest scharakteryzowanie prototypowego silnika jonowego zaprojektowanego przez dr inż. Piotra Szyszkę.
+Podczas pracy wylatujące z silnika jony tworzą plazme, która świeci na niebiesko (@rys-plazma).
 
-Ponieważ projekt jest w bardzo wczesnej fazie, większość mojej pracy polegała na zaprojektowaniu całego stanowiska pomiarowego, a sama charakteryzacja zajęła mniejszą część pracy.
+#rys("images/iron-man.jpg", [Silnik świecący plazmą podczas pracy.], width: 10cm) <rys-plazma>
+
+*Cel pracy*
+
+Celem mojej pracy jest scharakteryzowanie owego silnika - jego parametrów elektrycznych (np. charakterystyki prądowo-napięciowej), oraz fizycznych (np. generowanego ciągu). Z racji prototypowego etapu projektu, oraz koniecznośći pracy w próżni, duża część pracy została poświęcona przygotowaniu stanowiska pomiarowego, oraz zaprojektowaniu jego autorskich elementów.
+
+Charakterystyki pozwolą na określenie użyteczności i potencjalnych obszarów zastosowań rozwiązania, a przygotowane stanowisko pozwoli na dalszy, sprawniejszy rozwój projektu.
+
 
 = Materiały i metody
 
