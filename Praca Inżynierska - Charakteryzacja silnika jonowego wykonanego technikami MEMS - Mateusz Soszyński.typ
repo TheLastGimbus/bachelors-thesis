@@ -354,7 +354,7 @@ Zadanie implementacji komunikacji z przyrządami jest zadaniem zasadniczo powtar
 - napisać kod, który odczyta komendy wysyłane po USB,
 - dostosować odczyt do formatu wymaganego przez quadrupole.
 
-Wykorzystałem w tym celu środowisko programistyczne wykorzystujące modele LLM#footnote["Large Language Model" - "Duży Model Językowy", czyli model uczenia maszynowego, który posługuje się naturalnym językiem.] "OpenCode" @opencode, a w nim modele "DeepSeek V4.1 Flash" @deepseekai2026deepseekv41flash oraz "GLM-5.3-Flash" @glm5team2026glm5vibecodingagentic, z racji ich niskiego kosztu i prędkości. Otrzymywały one następujące zadanie:
+Wykorzystałem w tym celu środowisko programistyczne wykorzystujące LLM-y#footnote["Large Language Model" - "Duży Model Językowy", czyli model uczenia maszynowego, który posługuje się naturalnym językiem.] "OpenCode" @opencode, a w nim modele "DeepSeek V4.1 Flash" @deepseekai2026deepseekv41flash oraz "GLM-5.3-Flash" @glm5team2026glm5vibecodingagentic, z racji ich niskiego kosztu i prędkości. Otrzymywały one następujące zadanie:
 
 #[
   #set par(first-line-indent: 0pt)
@@ -446,7 +446,7 @@ Model uchwytu wydrukowałem na własnej drukarce Prusa Mini, ponieważ wydruk FD
 
 ==== Kod sterownika
 
-Analogicznie jak w przypadku obsługi mierników w quadrupole, cały kod do sterownika został napisany przez model LLM - tym razem wykorzystałem większy model "Claude Sonnet 5.5" @anthropic2026sonnet55 z racji jego wysokich wyników w testach naukowych @openrouter2026compare_sonnet55_v41flash. W zapytaniu (@rys-oc-kretacz) wyszczególniłem:
+Analogicznie jak w przypadku obsługi mierników w quadrupole, cały kod do sterownika został napisany przez LLM'a - tym razem wykorzystałem większy model "Claude Sonnet 5.5" @anthropic2026sonnet55 z racji jego wysokich wyników w testach naukowych @openrouter2026compare_sonnet55_v41flash. W zapytaniu (@rys-oc-kretacz) wyszczególniłem:
 - docelowy mikrokontroler (Arduino Nano),
 - urządzenia, z którymi sterownik będzie pracował:
   - komorę próżniową z zaworem,
