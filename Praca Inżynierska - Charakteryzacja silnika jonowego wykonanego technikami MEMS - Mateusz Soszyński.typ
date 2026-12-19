@@ -301,7 +301,7 @@ Aby umieścić silnik w komorze próżniowej oraz przeprowadzać na nim eksperym
 - doprowadzi gaz precyzyjnie do silnika,
 - umożliwi szybką wymianę jego elementów.
 
-Jako połączenie silnika ze światem zewnętrznym wykorzystaliśmy złącze, które było już wykorzystywane w innych projektach (@rys-obudowa-druk). Posiada ono płytkę PCB z otworem przepuszczającym gaz z zaworu oraz goldpiny połączone ze szczelnymi wyprowadzeniami na zewnątrz. Jako pierwszy etap projektowania obudowy zamodelowałem tę właśnie płytkę, a następnie dodawałem wokół niej kolejne elementy.
+Jako połączenie silnika ze światem zewnętrznym wykorzystałem złącze, które było już wykorzystywane w innych projektach (@rys-obudowa-druk). Posiada ono płytkę PCB z otworem przepuszczającym gaz z zaworu oraz goldpiny połączone ze szczelnymi wyprowadzeniami na zewnątrz. Jako pierwszy etap projektowania obudowy zamodelowałem tę właśnie płytkę, a następnie dodawałem wokół niej kolejne elementy.
 
 #pagebreak()
 
@@ -380,9 +380,9 @@ Po wykonaniu zadania sprawdzałem wygenerowany kod i jego działanie - w znaczne
 
 === Próżniomierz jako alternatywa dla przepływomierza
 
-Początkowo do pomiaru przepływu gazu używaliśmy przepływomierza "Alicat Mass Flow Meter M". Okazało się jednak, że zakresy, w których poprawnie pracuje (>0,5 sccm), nie wystarczają dla przepływów, przy których chcemy testować silnik ($0.1 ~ 1.0 sccm$).
+Początkowo do pomiaru przepływu gazu używałem przepływomierza "Alicat Mass Flow Meter M". Okazało się jednak, że zakresy, w których poprawnie pracuje (>0,5 sccm), nie wystarczają dla przepływów, przy których chcę testować silnik ($0.1 ~ 1.0 sccm$).
 
-Założyliśmy, że skoro pompa próżniowa cały czas odprowadza tyle samo gazu, to po ustabilizowaniu się próżni musi występować korelacja między przepływem doprowadzanym do komory a ciśnieniem. Zebrane pomiary potwierdziły tę teorię (@wykres-przeplyw-cisnienie).
+Założyłem, że skoro pompa próżniowa cały czas odprowadza tyle samo gazu, to po ustabilizowaniu się próżni musi występować korelacja między przepływem doprowadzanym do komory a ciśnieniem. Zebrane pomiary potwierdziły tę teorię (@wykres-przeplyw-cisnienie).
 
 #let (pressure-pa, mass-flow) = lq.load-txt(
   read("sccm equals f(U_prozniomiez)/filter/steady_points.csv"),
@@ -409,7 +409,7 @@ Założyliśmy, że skoro pompa próżniowa cały czas odprowadza tyle samo gazu
   caption: [Funkcja strumienia masy w zależności od ciśnienia w komorze.],
 ) <wykres-przeplyw-cisnienie>
 
-Stosunkowo dobrze pasująca okazała się funkcja sześcienna. Tak więc odczyty z próżniomierza we wszystkich pomiarach traktowaliśmy jako odczyt przepływu po przeliczeniu przez:
+Stosunkowo dobrze pasująca okazała się funkcja sześcienna. Tak więc odczyty z próżniomierza we wszystkich pomiarach traktowałem jako odczyt przepływu po przeliczeniu przez:
 
 $ y["mg/s"] = f(x["Pa"]) = -81.755 * x^3 + 12.655 * x^2 + 0.29 * x + 2.17 * 10^(-3) $
 
@@ -479,7 +479,7 @@ Analogicznie jak z profesjonalnymi miernikami, poprosiłem LLM'a o zaimplementow
 
 ==== Kalibracja ADC w Arduino
 
-Dzięki odczytowi próżniomierza przez sterownik zaworu mogliśmy oszczędzić sobie dodatkowych mierników na stanowisku. Obniżałoby to jednak precyzję tego odczytu, ponieważ:
+Dzięki odczytowi próżniomierza przez sterownik zaworu mogłem oszczędzić sobie dodatkowych mierników na stanowisku. Obniżałoby to jednak precyzję tego odczytu, ponieważ:
 - przetwornik ADC w Arduino jest niższej jakości,
 - sygnał z próżniomierza 0-10 V jest przepuszczany przez dzielnik napięcia 1:2, a następnie mnożony razy 2 - tolerancja rezystorów może dodać odchyłek.
 
@@ -822,7 +822,7 @@ Tyle osiągnąłby silnik, który zamienia na jony cały gaz. Poprawa sprawnośc
 
 Pomiary wykazały, że silnik generuje ciąg rzędu 1 #uN, używając przy tym \~1 W. Porównując to z dzisiejszymi konstrukcjami (@wykres-rodziny), widać, że jest to obszar zajmowany przez silniki typu elektrosprej. Może więc okazać się użyteczny, ponieważ nie niesie za sobą ryzyka osiadania kropelek cieczy, jak w silnikach elektrosprej.
 
-W kolejnych eksperymentach możemy sprawdzić minimalne i maksymalne granice silnika - zarówno jeśli chodzi o pobór mocy, jak i przepływ gazu. Szeroki zakres mocy pozwalałby stosować go w różnych warunkach i skalach satelitów.
+W kolejnych eksperymentach można sprawdzić minimalne i maksymalne granice silnika - zarówno jeśli chodzi o pobór mocy, jak i przepływ gazu. Szeroki zakres mocy pozwalałby stosować go w różnych warunkach i skalach satelitów.
 
 Widać natomiast, że przez małą sprawność wyraźnie odstaje od linii, na której leży większość silników. Może to być częściowo spowodowane przez bardzo niski stopień jonizacji gazu (#fmt-pl(mdot-jon / mdot-gaz * 100, digits: 2)%). Ten natomiast można by poprawić, np. dodając kanaliki, które doprowadzałyby gaz bezpośrednio do otworów w elektrodach, zamiast pozwalać mu swobodnie dryfować między nimi.
 
