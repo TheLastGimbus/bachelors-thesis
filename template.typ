@@ -199,10 +199,22 @@
   caption: cap
     + {
       set par(justify: false)
-      oznaczenia
+      let legenda = oznaczenia
         .enumerate(start: 1)
         .filter(((i, o)) => "opis" in o)
-        .map(((i, o)) => box(str(i) + " – " + o.opis))
+      legenda
+        .enumerate()
+        .map(((j, (i, o))) => {
+          let kropka = if (
+            j == legenda.len() - 1
+              and (type(o.opis) != str or not o.opis.ends-with("."))
+          ) {
+            "."
+          } else {
+            ""
+          }
+          box(str(i) + " – " + o.opis + kropka)
+        })
         .join(legend-separator)
     },
 )

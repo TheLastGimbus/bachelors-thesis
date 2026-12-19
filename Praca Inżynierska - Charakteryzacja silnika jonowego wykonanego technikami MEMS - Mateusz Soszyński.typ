@@ -76,14 +76,12 @@ Pomógł tu fakt, że miniaturyzacja dotyczy niemal wszystkich technologii, któ
   width: 90%,
 ) <rys-koszty-startow>
 
-//> Czy takie "wnioski w podpisie zdj" to git pomysł? Czy powinienem tu też dopisać sam opis zdjecia (że "grafika z world in data") ?
-
 Postępy w miniaturyzacji otworzyły drogę tzw. nanosatelitom, czyli satelitom do 10~kg. W ostatnich 10 latach wzniesiono na orbitę już tysiące takich satelitów, a w 2026 roku spodziewa się wzniesienia ponad 600 (@rys-nanosaty).
 
 #rys(
   "images/Nanosats_years_2026-07-31.svg",
   [Liczba wzniesionych nanosatelitów w ostatnich latach @nanosatsDatabase.],
-  width: 95%,
+  width: 90%,
 ) <rys-nanosaty>
 
 
@@ -105,8 +103,6 @@ Zespołowi eksperymentalnego nanosatelity Beihangkongshi-1 udało się za pomoc�
   [a) Wysokość orbity satelity w ciągu trzech miesięcy - manewry 1A i 1B pokazują powrót do pierwotnej wysokości @rafalskyi2021iodine.],
   width: 90%,
 ) <rys-orbita-beihang>
-
-W innym przypadku napęd bazujący na wodzie pozwolił satelicie Star Sphere 1 przedłużyć swoją misję o 2,5 roku @nasaSoa2026 (s. 83).
 
 
 *Podnoszenie orbity*
@@ -142,6 +138,7 @@ Na dzień dzisiejszy dysponujemy wieloma rodzajami silników - każdy rodzaj cec
 
 Dla nanosatelitów najważniejszy z nich trzech jest impuls właściwy - im większy, tym więcej ciągu można wytworzyć z takiej samej ilości gazu, a tym samym zmniejszyć objętość konstrukcji. Pobierana moc również jest ważna, ponieważ nanosatelity typowo dysponują maksymalnie 100 W. Maksymalny ciąg jest drugorzędny, ponieważ silnik może działać przez kilka miesięcy, żeby uzyskać ten sam efekt co mocniejszy silnik w krótszym czasie.
 
+#pagebreak()
 
 *Chemiczne*
 
@@ -184,7 +181,7 @@ Silniki z efektem Halla działają na podobnej zasadzie co GIT, ale zamiast siat
 
 To najliczniej latający napęd elektryczny w kosmosie - napędza konstelacje Starlink i OneWeb @nasaSoa2026. Na nanosatelitach praktycznie się jednak nie pojawia - najmniejszy silnik Halla, który poleciał (BHT-200), wymagał aż 250 W. Przez swoją zasadę działania są też trudne w miniaturyzacji @moskovitz2026lowpower. Przykładowy model na @rys-hall.
 
-#let h = 5cm
+#let h = 4.7cm
 #grid(
   columns: 2,
   [#rys(
@@ -198,13 +195,11 @@ To najliczniej latający napęd elektryczny w kosmosie - napędza konstelacje St
 
 ==== Electro-spray
 
-Silniki elektrosprej nie mają komory wyładowczej jak silniki Halla i GIT - pole elektryczne wyciąga i wypycha zjonizowane krople paliwa z ostrych, mikroskopijnych końcówek połączonych ze zbiornikiem. Paliwem jest ciecz jonowa albo ciekły metal, a konstrukcja jest bardzo prosta: nie potrzeba zbiornika pod ciśnieniem ani zaworu, a zasilanie jest rzędu kilku watów. Są też dzięki temu łatwe w miniaturyzacji, co widać na @rys-electrospray.
+Silniki elektrosprej nie mają komory wyładowczej jak silniki Halla i GIT - pole elektryczne wyciąga i wypycha zjonizowane krople paliwa z ostrych, mikroskopijnych końcówek połączonych ze zbiornikiem. Konstrukcja jest nieskomplikowana, a zasilanie jest rzędu kilku watów. Są też dzięki temu łatwe w miniaturyzacji, co widać na @rys-electrospray.
 
 Osiągają ciąg 20 #uN - 20 #mN i impuls właściwy 225 - 3000 s @nasaSoa2026. Ich wadą jest sam strumień - rozpylane kropelki przewodzą prąd i mogą osadzać się na elementach satelity, zanieczyszczając je i powodując zwarcia.
 
-Pokrewna odmiana na ciekłym metalu ("_FEEP_") jest najczęściej latającym napędem elektrycznym w klasie nanosatelitów - 194 systemy firmy Enpulsion poleciały na 79 satelitach @enpulsionHeritage.
-
-#let h = 7cm
+#let h = 6.7cm
 #grid(
   columns: (45%, 55%),
   [#rys(
@@ -241,9 +236,8 @@ Sama jego konstrukcja jest nieskomplikowana - składa się z 3 równoległych p�
   (x: 33%, y: 50%, opis: "antykatoda"),
   (x: 80%, y: 33%, opis: "siatka filtrująca jony"),
   (x: 75%, y: 27%, opis: "sonda wychwytująca jony"),
-  (x: 55%, y: 75%, opis: "miejsce na magnes."),
+  (x: 55%, y: 75%, opis: "miejsce na magnes"),
 )) <rys-konstrukcja-silnika>
-
 
 #figure(caption: [Obrys elektrod silnika - kolejno katoda, anoda i antykatoda.], grid(
   gutter: 2cm,
@@ -251,14 +245,14 @@ Sama jego konstrukcja jest nieskomplikowana - składa się z 3 równoległych p�
   image("images/katoda.svg"), image("images/anoda.svg"), image("images/anty-katoda.svg"),
 )) <rys-elektrody>
 
-Podczas pracy wylatujące z silnika jony tworzą plazmę, która świeci na niebiesko (@rys-plazma). Skalę rozmiarów silnika widać na @rys-mems-lapa.
-
 #let h = 4.5cm
 #grid(
   columns: (70%, 30%),
   [#rys("images/iron-man.jpg", [Silnik świecący plazmą podczas pracy.], height: h) <rys-plazma>],
   [#rys("images/mems-w-lapie.jpg", [Silnik w dłoni.], height: h) <rys-mems-lapa>],
 )
+
+Podczas pracy wylatujące z silnika jony tworzą plazmę, która świeci na niebiesko (@rys-plazma). Skalę rozmiarów silnika widać na @rys-mems-lapa.
 
 *Cel pracy*
 
@@ -269,7 +263,7 @@ Charakterystyki pozwolą na określenie użyteczności i potencjalnych obszarów
 
 = Materiały i metody
 
-Przeprowadzenie charakteryzacji silnika wymagało przygotowania stanowiska pomiarowego (@rys-stanowisko, @rys-stanowisko-zdjecie), zdolnego odtworzyć warunki kosmiczne i zasilać silnik. Składają się na nie:
+Przeprowadzenie charakteryzacji wymagało przygotowania stanowiska pomiarowego (@rys-stanowisko, @rys-stanowisko-zdjecie), zdolnego odtworzyć warunki kosmiczne i zasilać silnik. Składają się na nie:
 - komora próżniowa,
 - zasilacz wysokonapięciowy,
 - aparatura pomiarowa.
@@ -294,13 +288,13 @@ Większość standardowych przyrządów była dostępna na miejscu, jednak żeby
   "images/stanowisko.jpg",
   [Stanowisko pomiarowe:],
   (
-    (x: 50%, y: 45%, opis: "Komora próżniowa"),
-    (x: 9%, y: 53%, opis: "Próżniomierz"),
-    (x: 78%, y: 14%, opis: "Zasilacz wysokonapięciowy"),
-    (x: 75%, y: 75%, opis: "Multimetry"),
-    (x: 18%, y: 70%, opis: "Komputer"),
-    (x: 18%, y: 18%, opis: "Woltomierz EuroMeasure"),
-    (x: 40%, y: 18%, opis: "Zasilacz do EuroMeasure"),
+    (x: 50%, y: 45%, opis: "komora próżniowa"),
+    (x: 9%, y: 53%, opis: "próżniomierz"),
+    (x: 78%, y: 14%, opis: "zasilacz wysokonapięciowy"),
+    (x: 75%, y: 75%, opis: "multimetry"),
+    (x: 18%, y: 70%, opis: "komputer"),
+    (x: 18%, y: 18%, opis: "woltomierz EuroMeasure"),
+    (x: 40%, y: 18%, opis: "zasilacz do EuroMeasure"),
   ),
 ) <rys-stanowisko-zdjecie>
 
@@ -313,6 +307,8 @@ Aby umieścić silnik w komorze próżniowej oraz przeprowadzać na nim eksperym
 - umożliwi szybką wymianę jego elementów.
 
 Jako połączenie silnika ze światem zewnętrznym wykorzystaliśmy złącze, które było już wykorzystywane w innych projektach (@rys-obudowa-druk). Posiada ono płytkę PCB z otworem przepuszczającym gaz z zaworu oraz goldpiny połączone ze szczelnymi wyprowadzeniami na zewnątrz. Jako pierwszy etap projektowania obudowy zamodelowałem tę właśnie płytkę, a następnie dodawałem wokół niej kolejne elementy.
+
+#pagebreak()
 
 Pierwszy element (@rys-obudowa-tyl-przekroj, niebieski) jest złączem do otworu na gaz oraz otacza listwę żeńskich goldpinów, dzięki czemu całość jest stabilna mechanicznie. Drugi element (szary) zapewnia właściwą strukturę silnika:
 - 5 szczelin na elementy, z otworami na pogo-piny do kontaktu elektrycznego,
@@ -355,11 +351,6 @@ Okazało się, że w laboratorium dostrzeżono już ten problem i powstało opro
 
 W quadrupole'u nie było obsługi mierników, z których korzystałem, dlatego zacząłem ją implementować we własnej kopii programu @quadrupoleFork.
 
-#rys(
-  "images/quadrupole-ss.png",
-  [Program quadrupole połączony z przepływomierzem Alicat.],
-  width: 12cm,
-) <rys-quadrupole>
 
 ==== Wykorzystanie sztucznej inteligencji do implementacji
 
@@ -451,11 +442,11 @@ Analogicznie jak w przypadku obudowy silnika, w pierwszej kolejności zamodelowa
 
 Model uchwytu wydrukowałem na własnej drukarce Prusa Mini, ponieważ wydruk FDM jest szybszy i wytrzymalszy od żywicznego (@rys-kretacz-irl).
 
-#rys-oznaczony("images/kretacz/irl.jpg", [Wydrukowana konstrukcja zamontowana na zaworze.], radius: 8pt, width: 11cm, (
+#rys-oznaczony("images/kretacz/irl.jpg", [Wydrukowana konstrukcja zamontowana na zaworze:], radius: 8pt, width: 11cm, (
   (x: 10%, y: 20%, opis: "komora próżniowa"),
   (x: 50%, y: 25%, opis: "zawór iglicowy (niebieski)"),
   (x: 85%, y: 25%, opis: "silnik krokowy przymocowany nakładką"),
-  (x: 30%, y: 80%, opis: "Arduino sterujące systemem"),
+  (x: 30%, y: 80%, opis: "układ Arduino sterujący systemem"),
 )) <rys-kretacz-irl>
 
 ==== Kod sterownika
@@ -489,6 +480,7 @@ Analogicznie jak z profesjonalnymi miernikami, poprosiłem LLM'a o zaimplementow
   caption: [Zapytanie do OpenCode o implementację sterownika zaworu w quadrupole.],
 ) <rys-oc-qp-kretacz>
 
+#pagebreak()
 
 ==== Kalibracja ADC w Arduino
 
@@ -592,6 +584,7 @@ Charakterystykę przeprowadziłem dla różnych przepływów gazu, żeby zobaczy
 
 Optymalne napięcie dla anody przypada na 1000 V i właśnie z takim parametrem była przeprowadzana reszta pomiarów.
 
+#pagebreak()
 
 == Kondycjonowanie silnika
 
@@ -678,6 +671,7 @@ Jak widać, nieustabilizowany silnik dodawał aż 140 #uAmp do prądu anody. Źr
   ),
 ) <wykres-wygrzanie-porownanie>
 
+#pagebreak()
 
 == Ciąg
 
@@ -686,16 +680,7 @@ Jak widać, nieustabilizowany silnik dodawał aż 140 #uAmp do prądu anody. Źr
 
 Ponieważ silnik generuje ciąg rzędu #(sym.mu)N, mierzenie go standardowymi metodami (np. tensometrami) byłoby bardzo problematyczne. Zdecydowałem więc mierzyć go pośrednio - wyłapując jony wylatujące z silnika i obliczając ich energię.
 
-Jony to dodatnio naładowane atomy/molekuły (pozbawione jednego lub więcej elektronów) - są zatem nieobojętne elektrycznie i to właśnie wykorzystałem. Naprzeciwko silnika jest umieszczona sonda~(5), na której zbierane jony będą generować prąd (@rys-konstrukcja-sondy). Do tego przed sondą znajduje się siatka~(4) podłączona do masy, która wyłapuje elektrony wyrzucone z jonów. Nie generują prawie żadnego ciągu, a wpływałyby mocno na pomiar.
-
-#rys-oznaczony("images/3d-enc/pic-all-zoom.jpg", [Konstrukcja silnika:], radius: 7pt, width: 11cm, (
-  (x: 75%, y: 60%, opis: "katoda"),
-  (x: 55%, y: 55%, opis: "anoda"),
-  (x: 33%, y: 50%, opis: "antykatoda"),
-  (x: 80%, y: 33%, opis: "siatka filtrująca jony"),
-  (x: 75%, y: 27%, opis: "sonda wychwytująca jony"),
-  (x: 55%, y: 75%, opis: "miejsce na magnes."),
-)) <rys-konstrukcja-sondy>
+Jony to dodatnio naładowane atomy/molekuły (pozbawione jednego lub więcej elektronów) - są zatem nieobojętne elektrycznie i to właśnie wykorzystałem. Naprzeciwko silnika (@rys-konstrukcja-silnika) jest umieszczona sonda~(5), na której zbierane jony będą generować prąd. Do tego przed sondą znajduje się siatka~(4) podłączona do masy, która wyłapuje elektrony wyrzucone z jonów. Nie generują prawie żadnego ciągu, a wpływałyby mocno na pomiar.
 
 Ciąg \[N\] to iloczyn masy wyrzucanej na sekundę \[kg/s\] i jej prędkości \[m/s\]. Będziemy zatem potrzebować obu tych składników.
 
@@ -732,6 +717,8 @@ gdzie:
 === Obliczenia prędkości jonów
 
 Wylatujące jony będą miały różne prędkości i trzeba zmierzyć, jaka ich liczba przypada na jaką prędkość. Dokonałem tego podziału poprzez ustawianie coraz wyższego napięcia na sondzie.
+
+#pagebreak()
 
 Ta metoda wykorzystuje fakt, że jon, który przejdzie przez napięcie $U$, musi mieć energię co najmniej $e * U$, a to można zrównać ze wzorem na energię kinetyczną: $1/2 m v^2$ - jest zależna od masy (którą znamy) i prędkości, której szukamy:
 
@@ -784,15 +771,17 @@ Pomiar ciągu wykonałem w warunkach, w których silnik pracował jak dotąd z n
 
 Na @wykres-ciag-prad widać, jak prąd rośnie najbardziej w okolicach 300 V i zaczyna się stabilizować po 500 V:
 
-#ciag-wykres-pradu(a, width: 12cm, height: 6cm) <wykres-ciag-prad>
+#ciag-wykres-pradu(a, width: 10cm, height: 5cm) <wykres-ciag-prad>
 
 Po przeliczeniu każdego z punktów pomiarowych na prędkość jonów i otrzymywany z nich ciąg widać, jak całościowy ciąg silnika składa się z rozkładu Gaussa o środku \~48 km/s (@wykres-ciag-gestosc).
 
-#ciag-wykres-gestosci(a, width: 12cm, height: 6cm) <wykres-ciag-gestosc>
+#ciag-wykres-gestosci(a, width: 10cm, height: 5cm) <wykres-ciag-gestosc>
 
 *Ciąg*
 
 Korzystając z pełnego wzoru, ciąg silnika to #underline($T = #calc.round(a.ciag * 1e6, digits: 3) uN$). Moc silnika wynosiła w tym przypadku $P = #a.m.u-a "V" * #calc.round(a.i-a * 1e6, digits: 0) uAmp = #calc.round(a.moc * 1e3) "mW"$, a więc sprawność silnika to #underline($eta = T/P = #calc.round((a.ciag * 1e6) / a.moc, digits: 3) uN/W$).
+
+#pagebreak()
 
 *Impuls właściwy*
 
@@ -920,5 +909,12 @@ Biorąc pod uwagę całość mojej pracy w laboratorium, chciałbym serdecznie p
     [Silnik z niniejszej pracy], [GIT MEMS], [0,851 W], [1,286 µN], [—],
   ),
 ) <tab-rodziny>
+
+#rys(
+  "images/quadrupole-ss.png",
+  [Program quadrupole połączony z przepływomierzem Alicat.],
+  width: 14cm,
+) <rys-quadrupole>
+
 
 #bibliography("bibliography.bib", style: "ieee", title: "Bibliografia", full: false)
