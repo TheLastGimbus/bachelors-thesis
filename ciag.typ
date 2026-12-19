@@ -262,7 +262,7 @@
   )),
 )
 
-// Tabela z masami gazów (źródło podaj w podpisie, np. @standardAtomicWeightWiki)
+// Tabela z masami gazów (źródło podaj w podpisie, np. https://en.wikipedia.org/wiki/Standard_atomic_weight)
 #let ciag-tabela-gazow(caption: [Masy cząsteczek i jonów gazów.]) = _tabela(
   (auto, auto, auto, auto, auto),
   ([Gaz], [Cząsteczka], [Jon], [$m$ \[u\]], [$m$ \[$10^(-26)$ kg\]]),
