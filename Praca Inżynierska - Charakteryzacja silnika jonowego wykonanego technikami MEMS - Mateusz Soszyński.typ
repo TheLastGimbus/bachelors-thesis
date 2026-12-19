@@ -256,7 +256,7 @@ Podczas pracy wylatujące z silnika jony tworzą plazmę, która świeci na nieb
 
 *Cel pracy*
 
-Celem mojej pracy jest scharakteryzowanie owego silnika - jego parametrów elektrycznych (np. charakterystyki prądowo-napięciowej) oraz fizycznych (np. generowanego ciągu). Z racji prototypowego etapu projektu oraz konieczności pracy w próżni duża część pracy została poświęcona przygotowaniu stanowiska pomiarowego oraz zaprojektowaniu jego autorskich elementów.
+Celem mojej pracy jest scharakteryzowanie owego silnika - jego właściwości elektrycznych oraz parametrów fizycznych (np. generowanego ciągu) - oraz przygotowanie stanowiska pomiarowego, które to umożliwi, w tym autorskich elementów, takich jak obudowa pomiarowa silnika.
 
 Charakterystyki pozwolą na określenie użyteczności i potencjalnych obszarów zastosowań rozwiązania, a przygotowane stanowisko pozwoli na dalszy, sprawniejszy rozwój projektu.
 
