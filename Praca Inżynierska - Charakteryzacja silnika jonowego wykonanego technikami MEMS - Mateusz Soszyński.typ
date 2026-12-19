@@ -221,7 +221,7 @@ Osiągają ciąg 20 #uN - 20 #mN i impuls właściwy 225 - 3000 s @nasaSoa2026. 
 // Znajdź sobie:
 // - jak działają pompy jonowe
 
-Odpowiedzią na brak małych silników GIT jest zaprojektowany przez dr inż. Piotra Szyszkę prototypowy silnik jonowy MEMS - działa on na podobnej zasadzie co silniki GIT, jednak rozmiarem i mocą konkuruje z silnikami elektrosprej.
+Odpowiedzią na brak małych silników GIT jest zaprojektowany przez dr. inż. Piotra Szyszkę prototypowy silnik jonowy MEMS - działa on na podobnej zasadzie co silniki GIT, jednak rozmiarem i mocą konkuruje z silnikami elektrosprej.
 
 Silnik działa na zasadzie ekstrakcji jonów przez apertury po zjonizowaniu gazu w pułapce elektronowej, bazującej na konstrukcji pułapki Penninga (@rys-sym).
 
