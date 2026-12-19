@@ -36,7 +36,7 @@
 )
 
 #heading(numbering: none)[Streszczenie]
-Rozwój małych satelitów stwarza zapotrzebowanie na zminiaturyzowane układy napędowe, które umożliwiają manewrowanie przy ograniczonej dostępnej przestrzeni i mocy. Odpowiedzią na te potrzeby ma być badany w pracy prototypowy silnik jonowy wykonany technikami MEMS. Wykorzystuje on pułapkę elektronową do jonizacji gazu oraz ekstrakcję jonów do wytwarzania ciągu.
+Rozwój małych satelitów stwarza zapotrzebowanie na zminiaturyzowane układy napędowe, które umożliwiają manewrowanie przy ograniczonej przestrzeni i mocy na pokładzie. Odpowiedzią na te potrzeby ma być badany w pracy prototypowy silnik jonowy wykonany technikami MEMS. Wykorzystuje on pułapkę elektronową do jonizacji gazu oraz ekstrakcję jonów do wytwarzania ciągu.
 
 Celem pracy była charakteryzacja silnika. Ze względu na prototypowy charakter konstrukcji istotną jej częścią było przygotowanie stanowiska próżniowego oraz rozwiązań umożliwiających pomiary i kontrolę warunków pracy. Przeprowadzono badania parametrów elektrycznych i generowanego ciągu, uwzględniając wpływ wybranych warunków pracy silnika.
 
