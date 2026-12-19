@@ -155,13 +155,11 @@ W silnikach elektrycznych gaz rozpędzany jest energią elektryczną z ogniw sł
 
 ==== Gridded ion thrusters (GIT)
 
-// > zrobić slop check
+Silniki jonowe z siatką jonizują gaz w komorze wyładowczej, a następnie rozpędzają je przez zestaw siatek pod wysokim napięciem (@rys-git-schemat, przykład @rys-git).
 
-Silniki jonowe z siatkami rozdzielają jonizację od przyspieszania: gaz jest najpierw jonizowany w komorze wyładowczej (wyładowaniem elektrycznym albo polem radiowym), a jony są wyciągane z plazmy i rozpędzane przez zestaw siatek pod wysokim napięciem @nasaSoa2026. Potrzebują też neutralizatora - katody, która emituje za wylotem elektrony, żeby wyrzucone jony nie zostawiały ładunku na satelicie @nasaSoa2026.
+Osiągają ciąg 0,1 - 20 #mN i jedne z najwyższych impulsów właściwych - 500 - 3000 s @nasaSoa2026, przy poborze mocy rzędu kilkudziesięciu watów @nasaSoa2026.
 
-Osiągają ciąg 0,1 - 20 #mN i jedne z najwyższych impulsów właściwych - 500 - 3000 s @nasaSoa2026, przy poborze mocy rzędu kilkudziesięciu watów @nasaSoa2026. Wadą jest sam mechanizm ekstrakcji: jony odpychają się nawzajem, co ogranicza maksymalny ciąg, a siatki - odległe od siebie o ułamki milimetra - z czasem erodują i potrafią się zwierać @nasaSoa2026.
-
-Przykładem zastosowania jest wspomniany wcześniej Beihangkongshi-1, którego silnik NPT30-I2 był pierwszym elektrycznym napędem zasilanym jodem na orbicie @rafalskyi2021iodine. Dla tej pracy istotna jest jeszcze jedna zaleta: skoro jonizacja i przyspieszanie są rozdzielone, prędkość wyrzutu wynika wprost z napięcia siatek, więc ciąg da się wyliczyć z prostych pomiarów elektrycznych @nasaSoa2026. Silnik będący tematem tej pracy jest silnikiem dokładnie tego typu, wykonanym w technologii MEMS. Przykładowy silnik tego typu pokazuje @rys-git.
+Przykładem zastosowania jest wspomniany wcześniej Beihangkongshi-1 @rafalskyi2021iodine. Silnik będący tematem tej pracy jest silnikiem dokładnie tego typu, ale wykonanym w technologii MEMS.
 
 #let h = 5cm
 #grid(
@@ -174,6 +172,7 @@ Przykładem zastosowania jest wspomniany wcześniej Beihangkongshi-1, którego s
   [#rys("images/git.jpg", [Przykładowy silnik GIT firmy ThrustMe @thrustmeNpt30.], height: h)<rys-git>],
 )
 
+#pagebreak()
 
 ==== Hall effect thrusters (HET)
 
