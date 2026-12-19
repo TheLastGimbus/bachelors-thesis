@@ -272,10 +272,6 @@ Większość standardowych przyrządów była dostępna na miejscu, jednak żeby
 - oprogramowanie do zbierania pomiarów z mierników,
 - automatyczną kontrolę zaworu komory próżniowej.
 
-// > slop: Silnik znajduje się wewnątrz komory próżniowej, która jest cały czas odpompowywana pompą próżniową. Ciśnienie w komorze mierzy próżniomierz, a gaz roboczy (azot lub powietrze) trafia do silnika ze źródła gazu przez zawór iglicowy. Zawór obraca silnik krokowy, sterowany przez Arduino - to ono odczytuje sygnał z próżniomierza i utrzymuje zadany przepływ (rozdział o automatycznej kontroli zaworu).
-//
-// > Elektrody silnika zasilane są z zasilacza wysokonapięciowego, ustawianego ręcznie: anoda napięciem $U_"a"$, anty-katoda $U_"ak"$, a sonda wychwytująca jony napięciem $U_"d"$. Prąd anody oraz napięcia $U_"a"$ i $U_"ak"$ mierzą trzy multimetry. Wszystkie odczyty (multimetry i Arduino) zbiera komputer z programem quadrupole.
-
 #figure(
   schemat-stanowiska(),
   caption: [
