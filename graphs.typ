@@ -18,8 +18,10 @@
 //   neighbouring segment slopes at interior points, the nearest segment slope at the edges.
 //   Without `xs`, the element index of `ys` is used as the x coordinate.
 // - Numbers in the fit table and the axis tick labels are formatted by the `zero` package
-//   (same version as Lilaq 0.6.0 uses, so they share settings). For a decimal comma
-//   across the whole thesis: `#zero.set-num(decimal-separator: ",")`. Zero's settings
+//   (same version as Lilaq 0.6.0 uses, so they share settings). Decimal commas across the
+//   whole thesis (fit tables, tick labels, `num`) come from `decimal-separator: ","` -
+//   set BOTH in `doc-num` below AND in the neutral state inside `graph(...)`, otherwise
+//   the fit table and the axes would disagree. Zero's settings
 //   live in a GLOBAL state ("num-state"), so document-wide `set-num`/`set-round` (e.g.
 //   sci notation) leak into the tick labels - `graph(...)` neutralizes them for the
 //   duration of the diagram and restores the document settings right after it.
@@ -35,7 +37,7 @@
 // ticki Lilaqa: `graph(...)` na czas diagramu podmienia stan na neutralny, a po nim
 // przywraca właśnie te wartości. Wersja zero = wersja wewnątrz Lilaqa 0.6.0 (jedna
 // wspólna instancja paczki!).
-#let doc-num = (product: math.dot, exponent: "sci")
+#let doc-num = (product: math.dot, decimal-separator: ",", exponent: "sci")
 #let doc-round = (precision: 3)
 
 // Rozwiązuje układ równań A·x = b (eliminacja Gaussa z wyborem elementu głównego).
@@ -306,6 +308,7 @@
   [
     #zero.set-num(
       exponent: auto,
+      decimal-separator: ",",
       round: (mode: "places", precision: none, pad: true, direction: "nearest", ties: "away-from-zero"),
     )
     #lq.diagram(

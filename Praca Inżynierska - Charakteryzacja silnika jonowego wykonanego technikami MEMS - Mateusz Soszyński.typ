@@ -155,7 +155,7 @@ W silnikach elektrycznych gaz rozpędzany jest energią elektryczną z ogniw sł
 
 ==== Gridded ion thrusters (GIT)
 
-Silniki jonowe z siatką jonizują gaz w komorze wyładowczej, a następnie rozpędzają je przez zestaw siatek pod wysokim napięciem (@rys-git-schemat, przykład @rys-git).
+Silniki jonowe z siatką jonizują gaz w komorze wyładowczej, a następnie rozpędzają jony przez zestaw siatek pod wysokim napięciem (@rys-git-schemat, przykład @rys-git).
 
 Osiągają ciąg 0,1 - 20 #mN i jedne z najwyższych impulsów właściwych - 500 - 3000 s @nasaSoa2026, przy poborze mocy rzędu kilkudziesięciu watów @nasaSoa2026.
 
@@ -227,7 +227,7 @@ Silnik działa na zasadzie ekstrakcji jonów przez apertury po zjonizowaniu gazu
 
 #rys("images/mems-symulacja-1.jpg", [Symulacja działania silnika.], width: 12cm) <rys-sym>
 
-Sama jego konstrukcja jest nieskomplikowana - składa się z 3 równoległych płytek krzemowych, magnesu i kanalika doprowadzającego gaz. Na @rys-konstrukcja-silnika widać również elektrodę 5 - służy ona do pomiaru ciągu silnika poprzez wychwytywanie jonów. Siatka przed elektrodą (4) wyłapuje latające elektrony, aby nie zakłócały pomiaru. Geometrię poszczególnych płytek elektrod przedstawia @rys-elektrody.
+Sama jego konstrukcja jest nieskomplikowana - składa się z 3 równoległych płytek krzemowych, magnesu i kanalika doprowadzającego gaz. Na @rys-konstrukcja-silnika widać również sondę (5) - służy ona do pomiaru ciągu silnika poprzez wychwytywanie jonów. Siatka (4) przed sondą wyłapuje latające elektrony, aby nie zakłócały pomiaru. Geometrię poszczególnych płytek elektrod przedstawia @rys-elektrody.
 
 #rys-oznaczony("images/3d-enc/pic-all-zoom.jpg", [Konstrukcja silnika:], radius: 7pt, width: 11cm, (
   (x: 75%, y: 60%, opis: "katoda"),
@@ -483,7 +483,7 @@ Dzięki odczytowi próżniomierza przez sterownik zaworu mogliśmy oszczędzić 
 - przetwornik ADC w Arduino jest niższej jakości,
 - sygnał z próżniomierza 0-10 V jest przepuszczany przez dzielnik napięcia 1:2, a następnie mnożony razy 2 - tolerancja rezystorów może dodać odchyłek.
 
-Przygotowałem więc charakterystykę napięciowo-napięciową między wskazaniem Arduino a miernika EuroMeasure, który jest najdokładniejszym w laboratorium (@wykres-kalibracja-adc).
+Przygotowałem więc charakterystykę napięciowo-napięciową między wskazaniem Arduino a miernikiem EuroMeasure, który jest najdokładniejszym w laboratorium (@wykres-kalibracja-adc).
 
 #let (arduino-v, em-v) = lq.load-txt(
   read("kretacz/euromeasure_vs_arduino.csv"),
@@ -824,7 +824,7 @@ Pomiary wykazały, że silnik generuje ciąg rzędu 1 #uN, używając przy tym \
 
 W kolejnych eksperymentach możemy sprawdzić minimalne i maksymalne granice silnika - zarówno jeśli chodzi o pobór mocy, jak i przepływ gazu. Szeroki zakres mocy pozwalałby stosować go w różnych warunkach i skalach satelitów.
 
-Widać natomiast, że przez małą sprawność wyraźnie odstaje od linii, na której leży większość silników. Może być to częściowo spowodowane przez bardzo niski stopień jonizacji gazu (#fmt-pl(mdot-jon / mdot-gaz * 100, digits: 2)%). Ten natomiast można by poprawić, np. dodając kanaliki, które doprowadzałyby gaz bezpośrednio do otworów w elektrodach, zamiast pozwalać mu swobodnie dryfować między nimi.
+Widać natomiast, że przez małą sprawność wyraźnie odstaje od linii, na której leży większość silników. Może to być częściowo spowodowane przez bardzo niski stopień jonizacji gazu (#fmt-pl(mdot-jon / mdot-gaz * 100, digits: 2)%). Ten natomiast można by poprawić, np. dodając kanaliki, które doprowadzałyby gaz bezpośrednio do otworów w elektrodach, zamiast pozwalać mu swobodnie dryfować między nimi.
 
 // Punkty danych: (x: moc [W], y: ciąg [mN]) - źródła w tabeli @tab-rodziny.
 #let bigMark = 6pt
